@@ -3,7 +3,7 @@ type: session
 session_number: 36
 title: "Session 36 — Most Discreet Ambush Ever"
 played: 2026-08-29
-in_game_date: 16 Jahrdrung 2512 (midday to sundown)
+in_game_date: 15 Jahrdrung 2512 (midday to sundown)
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Berin Garibaldi]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

@@ -3,7 +3,7 @@ type: session
 session_number: 27
 title: "Session 27 — Fight!"
 played: 2026-06-20
-in_game_date: "10 Jahrdrung 2512 (noon)"
+in_game_date: "9 Jahrdrung 2512 (noon)"
 location_start: "[[Wayside Shrine]] (road between [[Hasselhund]] and [[Dassel]])"
 location_end: "Road between [[Hasselhund]] and [[Dassel]] — mid-battle, approaching the escape bridge"
 pcs_present:
@@ -20,7 +20,7 @@ aliases: [Session 27]
 # Session 27 — Fight!
 
 **Played:** 20 June 2026
-**In-game date:** 10 Jahrdrung 2512 (noon)
+**In-game date:** 9 Jahrdrung 2512 (noon)
 
 ## Summary
 

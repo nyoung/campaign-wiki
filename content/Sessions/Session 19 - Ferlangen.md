@@ -3,7 +3,7 @@ type: session
 session_number: 19
 title: "Session 19 — Ferlangen"
 played: 2026-04-25
-in_game_date: "3–4 Jahrdrung 2512"
+in_game_date: "2–3 Jahrdrung 2512"
 location_start: "[[Hemp Merchant]]"
 location_end: "[[Ferlangen]]"
 pcs_present:
@@ -19,7 +19,7 @@ aliases: [Session 19]
 # Session 19 — Ferlangen
 
 **Played:** 25 April 2026
-**In-game date:** 3–4 Jahrdrung 2512
+**In-game date:** 2–3 Jahrdrung 2512
 
 ## Summary
 

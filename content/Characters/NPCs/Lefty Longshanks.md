@@ -30,12 +30,12 @@ Coach driver in the employ of **[[Gromril van Aelst]]**.
 ## Known Information
 - Halfling
 - Drives [[Gromril van Aelst|Gromril]]'s coach
-- Will be at the south gate of [[Ferlangen]] at dawn on **7 Jahrdrung 2512**
+- Will be at the south gate of [[Ferlangen]] at dawn on **6 Jahrdrung 2512**
 
 ## Session 22 — Met in Person; Coach Wreck
-- Met in person at the south gate of [[Ferlangen]] on the morning of **7 Jahrdrung** when the caravan assembled
+- Met in person at the south gate of [[Ferlangen]] on the morning of **6 Jahrdrung** when the caravan assembled
 - Drove [[Gromril van Aelst|Gromril]]'s large carriage south
-- When the **Howling Ones ambush** severed the lead coach harness on 8 Jahrdrung, the coach careened into a stone wall and overturned — **Lefty rolled clear, shaken but unhurt**
+- When the **Howling Ones ambush** severed the lead coach harness on 7 Jahrdrung, the coach careened into a stone wall and overturned — **Lefty rolled clear, shaken but unhurt**
 - [[Mangold]] heaved the coach upright; Lefty recovered and continued driving
 
 ## Session 25 — Cooking for the Wounded

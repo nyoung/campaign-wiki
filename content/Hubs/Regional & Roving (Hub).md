@@ -27,6 +27,8 @@ tags: [hub]
 - [[Salzenmund]]
 
 ## NPCs
+- [[Bella Sardi]]
+- [[Count Konstantin von Pirkheimer]]
 - [[Danderich Flisshausten]]
 - [[Gromril van Aelst]]
 - [[Heidi Ubermann]]

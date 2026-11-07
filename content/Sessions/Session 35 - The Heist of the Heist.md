@@ -3,7 +3,7 @@ type: session
 session_number: 35
 title: "Session 35 — The Heist of the Heist"
 played: 2026-08-15
-in_game_date: 15–16 Jahrdrung 2512 (night into midday)
+in_game_date: 14–15 Jahrdrung 2512 (night into midday)
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Berin Garibaldi]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

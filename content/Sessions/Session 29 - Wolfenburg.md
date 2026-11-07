@@ -3,7 +3,7 @@ type: session
 session_number: 29
 title: "Session 29 — Wolfenburg"
 played: 2026-07-05
-in_game_date: "12 Jahrdrung 2512 (morning) – 13 Jahrdrung 2512 (evening)"
+in_game_date: "11 Jahrdrung 2512 (morning) – 12 Jahrdrung 2512 (evening)"
 location_start: "[[Dassel]]"
 location_end: "[[Temple of Shallya (Wolfenburg)|Temple of Shallya]], [[Wolfenburg]]"
 pcs_present:
@@ -20,7 +20,7 @@ aliases: [Session 29]
 # Session 29 — Wolfenburg
 
 **Played:** 5 July 2026
-**In-game date:** 12 Jahrdrung 2512 (morning) – 13 Jahrdrung 2512 (evening)
+**In-game date:** 11 Jahrdrung 2512 (morning) – 12 Jahrdrung 2512 (evening)
 
 ## Summary
 

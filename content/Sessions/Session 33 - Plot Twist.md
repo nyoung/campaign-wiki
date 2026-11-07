@@ -3,7 +3,7 @@ type: session
 session_number: 33
 title: "Session 33 — Plot Twist"
 played: 2026-08-01
-in_game_date: 15 Jahrdrung 2512
+in_game_date: 14 Jahrdrung 2512
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Berin Garibaldi]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

@@ -4,7 +4,7 @@ hub: "Wolfenburg"
 species: Human
 career: Scholar (Doctor of Spirituality, University of Altdorf)
 faction:
-location: "[[Aman Estate]], [[Wolfenburg]]"
+location: "Travelling east with the party; at [[Levudaldorf]] (Session 45)"
 status: alive
 disposition: friendly
 first_seen: "Mentioned in [[Session 29 - Wolfenburg]]; met in [[Session 30 - Hanging Judge]]"
@@ -39,3 +39,10 @@ A doctor of spirituality (not medicine) from the University of Altdorf, seeking 
 ## Appearances
 - Mentioned in [[Session 29 - Wolfenburg]]
 - [[Session 30 - Hanging Judge]]
+- [[Session 45 - This Is a Twofer]]
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **Hired the party.** Berin, Boris and [[Bella Sardi]] called at his manor house; he had found no other guards and was glad of the extra sword. He wants to reach at least the **Kislev border** to compare the beliefs, stories and customs of the peoples there
+- **Terms:** the party may steer the route (plague in the eastern villages; "other business that direction"); he is flexible as long as the lands interest him. The party told him only that they are on business with the Verenans after a quarry, not about the warrant. [[Christina Asper|Asper]], [[Lucas Pollack|Pollack]] and [[Hilde Muntz]] travel with the caravan outside the contract. Pay was not settled at the table
+- Left from the stables north of the gate at eight bells, alone with his own horse and neat monogrammed saddlebags
+- At [[Levudaldorf]] he advised the whole party to come up to the manor for dinner, and introduced them to the Count's guard as **his entourage**, citing [[Count Konstantin von Pirkheimer|the Count]]'s standing patronage of university men. The Count knew and praised his work

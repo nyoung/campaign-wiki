@@ -17,11 +17,11 @@ Escort the gnome merchant **[[Gromril van Aelst]]** and his coach safely from [[
 ## Background
 In [[Session 21 - The Gnome and the Slayer|Session 21]], the party stumbled out of [[Sam Bugman's Brewery]] in time to witness an ambush on **[[Gromril van Aelst]]**. Local merchants — angered by the gnome's success in collecting **promissory notes** they had hoped to repudiate — hired thugs to intercept him in an alley while a thief lured his bodyguard ([[Mangold]]) away. The party intervened and beat the ambushers down. Gromril, in gratitude and out of evident need, offered the party a job: he had been **unable to find anyone willing to escort his coach to [[Wolfenburg]]**, the road being so dangerous of late.
 
-[[Boris Dorchen|Boris]] sealed the deal for **10 GC** before anyone else could draw breath. [[Berin Garibaldi|Berin]] introduced himself formally as a **[[Knights of the Blazing Sun|Knight of the Blazing Sun]]** and arranged the rendezvous at the **south gate, dawn the following morning** — **7 Jahrdrung 2512**.
+[[Boris Dorchen|Boris]] sealed the deal for **10 GC** before anyone else could draw breath. [[Berin Garibaldi|Berin]] introduced himself formally as a **[[Knights of the Blazing Sun|Knight of the Blazing Sun]]** and arranged the rendezvous at the **south gate, dawn the following morning** — **6 Jahrdrung 2512**.
 
 ## Known Information
 - Reward: **10 GC**, sealed by handshake
-- Departure: **dawn, 7 Jahrdrung 2512**, **outside the south gate** of [[Ferlangen]]
+- Departure: **dawn, 6 Jahrdrung 2512**, **outside the south gate** of [[Ferlangen]]
 - Coach driver: **[[Lefty Longshanks|Lefty]]** (halfling, mentioned only)
 - Bodyguard: **[[Mangold]]** (dwarf slayer; will leave his charge to chase a thief on instinct)
 - Gromril carries his **real value in a hidden case under his shirt**, not in his belt-purse
@@ -31,7 +31,7 @@ In [[Session 21 - The Gnome and the Slayer|Session 21]], the party stumbled out 
 ## Steps / Progress
 - [x] Be in the right alley at the right time
 - [x] Strike the deal and shake on the price (10 GC)
-- [x] Rendezvous at the south gate of [[Ferlangen]] at dawn on 7 Jahrdrung 2512
+- [x] Rendezvous at the south gate of [[Ferlangen]] at dawn on 6 Jahrdrung 2512
 - [x] Travel the [[Wolfenburg]] road safely *(three ambushes survived; the werewolf leading the Howling Ones driven off twice)*
 - [x] Deliver Gromril and his coach to [[Wolfenburg]] ([[Session 29 - Wolfenburg|Session 29]])
 - [x] Collect payment — **5 GC paid** ([[Session 29 - Wolfenburg|Session 29]]; note: original handshake was for 10 GC — worth confirming with the GM whether this is intentional or a transcription slip)
@@ -68,7 +68,7 @@ In [[Session 21 - The Gnome and the Slayer|Session 21]], the party stumbled out 
 - The party have their own reasons to be on this road (the [[Find Professor Stradovski]] trail, the [[Gammer Isolde Ulricht]] meeting, the [[Wolfenburg]] disease cluster), so the job aligns rather than competes with their main objectives
 
 ## Session 22–24 Updates
-- **[[Session 22 - Meddling Kids|Session 22]]** — caravan assembled; [[Lefty Longshanks|Lefty]] met in person; departed [[Ferlangen]] south gate 7 Jahrdrung
+- **[[Session 22 - Meddling Kids|Session 22]]** — caravan assembled; [[Lefty Longshanks|Lefty]] met in person; departed [[Ferlangen]] south gate 6 Jahrdrung
 - **[[Session 23 - Ambush!|Session 23]]** — First ambush: Howling Ones attacked from hillside embankments; Gromril's coach overturned in a stone wall; [[Lefty Longshanks|Lefty]] unharmed; Gromril suffered hip contusion; [[Mangold]] righted the coach alone; caravan survived
 - **[[Session 24 - Hawkeye|Session 24]]** — Gromril revealed his real cargo: **promissory notes** representing debts owed by Ferlangen merchants to Wolfenburg moneylenders — someone with inside knowledge is directing the attacks; replacement horse secured at [[Hasselhund]]; caravan ambushed again at the [[Mountain Pass Choke Point]] — outcome unresolved
 - **[[Session 25 - Asper and the Wolf|Session 25]]** — second ambush **survived**: the monstrous wolf driven off and a further outlaw captured, but [[Christina Asper|Asper]] was badly mauled and [[Ganav]] wounded. The captured outlaw warns of **more ambushes ahead before [[Dassel]]**. Caravan made a defensive night camp at the [[Wayside Shrine]]; still short of [[Dassel]] and [[Wolfenburg]]

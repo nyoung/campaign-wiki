@@ -40,3 +40,9 @@ Met in [[Session 31 - Surgical Theater|Session 31]] at the Physicians' Guild dur
 ## [[Session 44 - Not Today, Unfortunately|Session 44]]
 - Seen in person at the [[Shallyan Orphanage]], sitting on the three-man panel with [[Dr Israhel Valera]] and [[Dr Mihai Buchner]]. Seemed **warm and charismatic**
 - Did not recognise Ganav or Hildegarde, or at least did not say so. Berin's invitation from him in Session 31 is still unused
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **Absent** from the autopsy. Per [[Dr Mihai Buchner]]: Imhot's family are **wealthy builders** who found the orphanage building and paid for all the work; Imhot **hired the key staff ([[Josef Skarn|Skarn]], Ludo and the nurse)**; he spends mornings and long nights there, and children see him and his workers carrying lanterns through the corridors at all hours
+- A **prodigy**: passes examinations with almost no study and recalls everything about medicine and anatomy
+- Berin showed Buchner the page of Stradovski's notes in Imhot's hand; Buchner knew nothing of it
+- The party now regards him as the orphanage's real operator, but **left Wolfenburg without confronting him**

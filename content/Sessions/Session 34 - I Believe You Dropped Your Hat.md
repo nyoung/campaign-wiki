@@ -3,7 +3,7 @@ type: session
 session_number: 34
 title: "Session 34 — I Believe You Dropped Your Hat"
 played: 2026-08-08
-in_game_date: 15 Jahrdrung 2512 (evening into night)
+in_game_date: 14 Jahrdrung 2512 (evening into night)
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Berin Garibaldi]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

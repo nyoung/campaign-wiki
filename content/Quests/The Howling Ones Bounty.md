@@ -54,7 +54,7 @@ Inside the city, town criers were proclaiming the bounty on the **Howling Ones**
 - [[Ferlangen]] — bounty advertised here
 - [[Fist of Amber]] — first heard about the highwaymen
 - Eastern Ostland roads up to the Kislev border — area of operation
-- **Road from [[Ferlangen]] to [[Wolfenburg]]** — confirmed by the [[Physicians' Guild (Ferlangen)|Physicians' Guild]] in [[Session 21 - The Gnome and the Slayer|Session 21]] as currently plagued by the cult; party will be travelling this road on **7 Jahrdrung 2512** with [[Gromril van Aelst|Gromril]]'s coach
+- **Road from [[Ferlangen]] to [[Wolfenburg]]** — confirmed by the [[Physicians' Guild (Ferlangen)|Physicians' Guild]] in [[Session 21 - The Gnome and the Slayer|Session 21]] as currently plagued by the cult; party will be travelling this road on **6 Jahrdrung 2512** with [[Gromril van Aelst|Gromril]]'s coach
 
 ## Complications
 - Standing public denial of "Kislevite revolutionary forces" suggests political sensitivity around any group with Kislev ties

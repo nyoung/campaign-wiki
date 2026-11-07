@@ -35,3 +35,6 @@ Met in [[Session 44 - Not Today, Unfortunately|Session 44]].
 
 ## Appearances
 - [[Session 44 - Not Today, Unfortunately]]
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Per [[Dr Mihai Buchner]], the orphanage nurse was one of the key staff **hired by [[Dr Hartmut Imhot]]** (he called her "Nurse Flod" or similar)

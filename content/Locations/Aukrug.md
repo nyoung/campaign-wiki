@@ -16,7 +16,7 @@ A tiny village a day's travel south of [[Ferlangen]], huddled around a working w
 
 ## History with the Party
 
-**[[Session 23 - Ambush!]]:** The caravan arrived here by nightfall on 7 Jahrdrung 2512, after a day of uneasy forest travel. The Hofbauer Bodelstein caravan had passed through one day prior, confirmed by the stable hands. The caravan stayed the night and departed the following morning into the ambush.
+**[[Session 23 - Ambush!]]:** The caravan arrived here by nightfall on 6 Jahrdrung 2512, after a day of uneasy forest travel. The Hofbauer Bodelstein caravan had passed through one day prior, confirmed by the stable hands. The caravan stayed the night and departed the following morning into the ambush.
 
 ## Appearances
 - [[Session 23 - Ambush!]]

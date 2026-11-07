@@ -55,3 +55,6 @@ Named by clerk [[Danel Koberger]] in [[Session 31 - Surgical Theater|Session 31]
 - Noted: 67 children, 8–9 dead of influenza in three months, unnamed benefactors, a stair down from the infirmary, a locked door under the main stair, an androgynous smirking Shallya statue
 - **Ways in the party discussed:** Skarn's offer; renting a child; paying an escaped street child; a way in from below (Dwarf Hall service links); following the food suppliers; tailing Dr Imhot; planting a rumour at the Temple of Shallya; asking Gammer Isolde to call an inspection after Gerd's story; Marla as bait (a joke); a night break-in
 - **Agreed order for the afternoon:** (1) find escaped children; (2) wait for Skarn at closing time; (3) if both fail, the next day take Gerd's story to Gammer Isolde
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **Set aside: the party left Wolfenburg.** Before going they questioned [[Dr Mihai Buchner]] (innocent, as far as they can tell) and learned that [[Dr Hartmut Imhot|Imhot]]'s builder family made the orphanage and Imhot hired its key staff. Skarn's back-channel was not followed up

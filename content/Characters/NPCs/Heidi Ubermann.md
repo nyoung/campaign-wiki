@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Human
 career: Knight (Ordo Sancti Inquisita)
 faction: "[[Ordo Sancti Inquisita]]"
-location: "caravan south of [[Ferlangen]]"
+location: "[[Levudaldorf]], with Danderich (Session 45)"
 status: alive
 disposition: neutral
 first_seen: "[[Session 05 - The Road North]]"
@@ -45,3 +45,8 @@ Visibly resentful of [[Danderich Flisshausten]] and the institution that has ove
 - [[Session 24 - Hawkeye]]
 - [[Session 25 - Asper and the Wolf]]
 - [[Session 26 - A Night in the Country]]
+- [[Session 45 - This Is a Twofer]]
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Rode with [[Danderich Flisshausten|Danderich]] when he attached himself to the party's caravan out of Wolfenburg
+- At [[Levudaldorf]] she was sheepish when Berin took her horse, and thanked him as **"Sir Berin"**

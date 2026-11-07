@@ -3,7 +3,7 @@ type: session
 session_number: 42
 title: "Session 42 — I Almost Killed You All"
 played: 2026-10-17
-in_game_date: 17 Jahrdrung 2512 (afternoon; the day before Festag; late rain, well before sunset)
+in_game_date: 16 Jahrdrung 2512 (afternoon; the day before Festag; late rain, well before sunset)
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

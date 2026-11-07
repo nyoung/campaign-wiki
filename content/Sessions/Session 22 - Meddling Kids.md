@@ -3,7 +3,7 @@ type: session
 session_number: 22
 title: "Session 22 — Meddling Kids"
 played: 2026-05-16
-in_game_date: "6–7 Jahrdrung 2512"
+in_game_date: "5–6 Jahrdrung 2512"
 location_start: "[[Ferlangen]] (street, following the alley brawl)"
 location_end: "[[Ferlangen]] south gate (departing)"
 pcs_present:
@@ -19,7 +19,7 @@ aliases: [Session 22]
 # Session 22 — Meddling Kids
 
 **Played:** 16 May 2026
-**In-game date:** 6–7 Jahrdrung 2512
+**In-game date:** 5–6 Jahrdrung 2512
 
 ## Summary
 

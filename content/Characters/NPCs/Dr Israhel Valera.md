@@ -38,3 +38,7 @@ Met in [[Session 31 - Surgical Theater|Session 31]] at the Physicians' Guild whi
 - Thought the couple looked familiar (he operated on Ganav in [[Session 31 - Surgical Theater|Session 31]]); did not place them
 - Says the orphanage holds **67** children, has lost **eight or nine to influenza in three months**, and is funded by the Temple of Shallya and unnamed wealthy benefactors; reluctant to discuss funding or dwell on the outbreak
 - Led the tour, steered the party away from the dormitories and the stair down from the infirmary
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Seen entering the [[Physicians' Guild (Wolfenburg)|Physicians' Guild]] with [[Dr Mihai Buchner]], and sitting with the senior doctors at the double autopsy
+- Per Buchner, the orphanage is **Valera's legacy**: he long wanted a hospital and school for children, and founded it about two years ago with his apprentices, using [[Dr Hartmut Imhot|Imhot]]'s family's money and builders

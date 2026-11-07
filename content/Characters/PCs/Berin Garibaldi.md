@@ -138,3 +138,10 @@ Berin's background spans two careers that sit in unusual harmony: horse trader a
 - **Rejoined the party** after leaving [[Hilde Muntz]] at the burial pits, and guessed from their state what had happened
 - Examined [[Gerd Breytenbach|Gerd]]: **Theology (challenging)** read Nurgle in the dreams; **Medicine** found the signs of a flesh-eating disease and fungal fever. Took Gerd's **seven crowns** for his mother
 - **Prayed a Blessing of Conscience** on [[Nina Trielffen|Nina]] (Fortune point) and warned her of a servant of the Fly Lord in the temple
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **Interviewed [[Bella Sardi]]**, who greeted him as *cousin* and claims to be the granddaughter of one Enzio. He has never met his family (save a man he suspects is his uncle), showed no recognition, and gave her a hard time before handing over the contract
+- **Negotiated with [[Dr. von Bora|von Bora]]** for the right to steer the expedition's route east
+- Paid two silver for the double autopsy and **drew [[Dr Mihai Buchner]] out** to [[The Morgue (Wolfenburg)|The Morgue]] with his lost-student act; showed him the edge of the page in Imhot's hand
+- On the road: took the Forest Inn room Stradovski used and searched it (nothing); stabled Danderich's and Heidi's horses at Levudaldorf ("Sir Berin"); coached the party on etiquette
+- Greeted by the Count with a Myrmidian handshake; told him that **Klaus von Neumark**, commander of his preceptory, sent him north to understand the borderland

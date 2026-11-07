@@ -3,7 +3,7 @@ type: session
 session_number: 18
 title: "Session 18 — The Hemp Merchant"
 played: 2026-04-18
-in_game_date: "33 Nachexen – 2 Jahrdrung 2512"
+in_game_date: "32 Nachexen – 1 Jahrdrung 2512"
 location_start: "[[Pewter Merchant]]"
 location_end: "[[Hemp Merchant]]"
 pcs_present:
@@ -19,7 +19,7 @@ aliases: [Session 18]
 # Session 18 — The Hemp Merchant
 
 **Played:** 18 April 2026
-**In-game date:** 33 Nachexen – 2 Jahrdrung 2512
+**In-game date:** 32 Nachexen – 1 Jahrdrung 2512 (arrived at the Hemp Merchant 1 Jahrdrung)
 
 ## Summary
 

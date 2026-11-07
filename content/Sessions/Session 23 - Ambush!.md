@@ -3,7 +3,7 @@ type: session
 session_number: 23
 title: "Session 23 — Ambush!"
 played: 2026-05-23
-in_game_date: "7–8 Jahrdrung 2512"
+in_game_date: "6–7 Jahrdrung 2512"
 location_start: "[[Ferlangen]] south gate"
 location_end: "[[Aukrug]] ([[The Dangling Mutant]])"
 pcs_present:
@@ -19,7 +19,7 @@ aliases: [Session 23]
 # Session 23 — Ambush!
 
 **Played:** 23 May 2026
-**In-game date:** 7–8 Jahrdrung 2512
+**In-game date:** 6–7 Jahrdrung 2512
 
 ## Summary
 

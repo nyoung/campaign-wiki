@@ -3,7 +3,7 @@ type: session
 session_number: 37
 title: "Session 37 — Especially the Hugs"
 played: 2026-09-05
-in_game_date: 16 Jahrdrung 2512 (late afternoon to twilight)
+in_game_date: 15 Jahrdrung 2512 (late afternoon to twilight)
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Berin Garibaldi]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

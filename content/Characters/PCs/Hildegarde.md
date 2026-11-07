@@ -127,3 +127,8 @@ Hildegarde has lived on the streets of Middenheim all her life. She knows no oth
 ## [[Session 43 - A Mighty Gift|Session 43]]
 - **Healed.** Her old neck wound mended in the miracle of [[Shallya's Tears]]
 - Gave [[Nina Trielffen|Nina]] Hilde Muntz's hand-sign; **led the interview of [[Gerd Breytenbach|Gerd]]** (Charm 56); asked Gammer about the Medical Union; showed Gerd the portrait of [[Professor Udo Stradovski|Stradovski]]; gave her confiscated dagger to [[Marla Hengist|Marla]]
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Defended [[Bella Sardi]] against Berin's interrogation ("you were a lot more magnanimous with Ganav")
+- Staked out the Physicians' Guild with Ganav and spotted Buchner and Valera going in. *(Her player lost the connection about an hour in; she travelled with the party but was not actively played afterwards.)*
+- At the manor, the Count kissed her wrist with a Bretonnian *"Enchanté, mademoiselle"*; her height and braids defeated the ladies' maid

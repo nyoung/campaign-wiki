@@ -3,7 +3,7 @@ type: session
 session_number: 28
 title: "Session 28 — A Knight to Dismember"
 played: 2026-06-27
-in_game_date: "10 Jahrdrung 2512 (afternoon–evening), 11 Jahrdrung 2512 (morning)"
+in_game_date: "9 Jahrdrung 2512 (afternoon–evening), 10 Jahrdrung 2512 (morning)"
 location_start: "Road between [[Hasselhund]] and [[Dassel]] — mid-battle, near the escape bridge"
 location_end: "[[Dassel]]"
 pcs_present:
@@ -20,7 +20,7 @@ aliases: [Session 28]
 # Session 28 — A Knight to Dismember
 
 **Played:** 27 June 2026
-**In-game date:** 10 Jahrdrung 2512 (afternoon–evening) – 11 Jahrdrung 2512 (morning)
+**In-game date:** 9 Jahrdrung 2512 (afternoon–evening) – 10 Jahrdrung 2512 (morning)
 
 ## Summary
 

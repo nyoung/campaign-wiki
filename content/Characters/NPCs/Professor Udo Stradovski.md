@@ -122,3 +122,7 @@ Not yet encountered. Finding him is the objective of [[Find Professor Stradovski
 - **He stayed sequestered** in his quarters; the wish not to be seen in the city
 - **Tested his work on Gerd:** with Imhot he treated Gerd's withered arm to *verify the "product"* worked; the result is a restored but monstrous arm and Nurgle-flavoured nightmares
 - **Destination:** with Schraeder and a servant from the manor at [[Levudaldorf]], about **six days before** this session, to meet *"somebody of note, somebody important"*. Nothing was heard of a pursuit
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **Trail confirmed.** At the [[Forest Inn (Brein Kloff)|Forest Inn]], Brein Kloff's ledger shows him and [[Jaie Schraeder]] staying the night of the **31st**. He was an older gentleman with a **medical bag**, spoke to no one and took his meals upstairs. They left for [[Levudaldorf]] first thing next morning; nothing has been heard of him since
+- The party reached Levudaldorf in Session 45 and are guests of [[Count Konstantin von Pirkheimer]], known as a patron of medical and scientific men

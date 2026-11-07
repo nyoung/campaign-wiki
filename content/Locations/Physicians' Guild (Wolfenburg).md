@@ -31,3 +31,5 @@ A professional establishment in Wolfenburg where secretaries work in a shared bu
 **[[Session 33 - Plot Twist|Session 33]]:** Re-interviewed [[Danel Koberger]] about [[Gerd Breytenbach]]; his description (tall, healthy, good teeth) contradicted the body held at the [[Garden of Mórr]], confirming it isn't Breytenbach.
 
 ## Notes
+
+**[[Session 45 - This Is a Twofer|Session 45]]:** Ganav and Hildegarde watched the front; Buchner and Valera went in together. Berin paid two silver for a public **double autopsy** of the latest victims of [[The Paired Killings|a killer who strikes in pairs]] each year, then drew [[Dr Mihai Buchner]] out to [[The Morgue (Wolfenburg)|The Morgue]] across the street.

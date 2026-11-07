@@ -3,7 +3,7 @@ type: session
 session_number: 44
 title: "Session 44 — Not Today, Unfortunately"
 played: 2026-10-31
-in_game_date: 18 Jahrdrung 2512 (Festag, by the Session 43 date; morning to about noon)
+in_game_date: 17 Jahrdrung 2512 (Festag, by the Session 43 date; morning to about noon)
 pcs_present: ["[[Berin Garibaldi]]", "[[Hildegarde]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

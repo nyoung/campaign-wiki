@@ -3,7 +3,7 @@ type: session
 session_number: 41
 title: "Session 41 — Too Warm for Me"
 played: 2026-10-10
-in_game_date: 17 Jahrdrung 2512 (afternoon; the day before Festag)
+in_game_date: 16 Jahrdrung 2512 (afternoon; the day before Festag)
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Berin Garibaldi]]", "[[Ganav]]"]
 tags: [session]
 aliases: []
@@ -122,7 +122,7 @@ The party went down into the catacombs beneath the [[Temple of the All Gods (Wol
 - **🔴 The "something deeper."** Wrangel suspects **necromancy** — the spirits were cut loose, not just left — and **asks for time to consult his library**
 - **🔴 The Vermillion Pawn.** A dwarf appraiser in Middenheim has assessed the ring. Berin kept the certificate for Asper; [[Boris Dorchen|Boris]] and [[Hildegarde]] are **both from Middenheim** and have never been in the shop
 - **🔴 The black cloak watching from the street** — a Lurker, or a Steel Fist, or Azmus's man? It **withdrew** the moment the party looked
-- **⏱️ Clocks:** the party reckoned the key oath expired *yesterday*; the **Lurker truce** (about a week from 16 Jahrdrung); **Asper** is now in the field with Hilde
+- **⏱️ Clocks:** the party reckoned the key oath expired *yesterday*; the **Lurker truce** (about a week from 15 Jahrdrung); **Asper** is now in the field with Hilde
 - **🔴 Asper's reaction to the certificate** is still to come; Berin means to ask her about necromancy
 - **Out of game:** **Berin's player is away next Saturday** (his brother's wedding) and **Boris's player may be too** (Blood Bowl); the GM said the game may be off, *"see you in two weeks"*
 - **Source:** processed from a **local Whisper transcription** of the Craig recording (GM Assistant credits exhausted), not a GM Assistant export

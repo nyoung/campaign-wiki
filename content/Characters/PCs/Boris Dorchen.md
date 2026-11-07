@@ -110,3 +110,10 @@ Comes from the Drakwald forests, where he hunted dangerous creatures. His father
 ## [[Session 43 - A Mighty Gift|Session 43]]
 - **Healed.** The blessing spilled onto his cut and cleared the infection from Ganav's fumbled heal. He vowed to *"pass this kindness on"*
 - Praised [[Marla Hengist|Marla]]'s courage to Gammer; held the **[[Silver Amethyst Ring|Ring of Quiet]]** and its provenance document
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **Back.** Had Berin post a notice for extra muscle ("I almost died last time"); hired **[[Bella Sardi]]** and will pay her wages for now (the player also plays Bella)
+- With Berin and Bella, agreed terms with [[Dr. von Bora|von Bora]]; asked his destination and route
+- Told [[Danderich Flisshausten|Danderich]] he was welcome to stay behind; thought the Middenheim airship was a dragon
+- At the manor, dismissed the Count's rare-bow collection as "all for show": dusty and unstrung. The Count noticed his hunter's eye and Drakwald accent
+- Wants to find and train an animal (a dog or similar) during the next travel section

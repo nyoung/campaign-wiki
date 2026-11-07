@@ -3,7 +3,7 @@ type: session
 session_number: 25
 title: "Session 25 — Asper and the Wolf"
 played: 2026-06-06
-in_game_date: "9 Jahrdrung 2512"
+in_game_date: "8 Jahrdrung 2512"
 location_start: "[[Mountain Pass Choke Point]] (road south of [[Hasselhund]])"
 location_end: "[[Wayside Shrine]] (road between [[Hasselhund]] and [[Dassel]])"
 pcs_present:
@@ -18,7 +18,7 @@ aliases: [Session 25]
 # Session 25 — Asper and the Wolf
 
 **Played:** 6 June 2026
-**In-game date:** 9 Jahrdrung 2512
+**In-game date:** 8 Jahrdrung 2512
 
 ## Summary
 

@@ -3,7 +3,7 @@ type: session
 session_number: 21
 title: "Session 21 — The Gnome and the Slayer"
 played: 2026-05-09
-in_game_date: "6 Jahrdrung 2512"
+in_game_date: "5 Jahrdrung 2512"
 location_start: "[[Frau Busch's Boarding House]] ([[Ferlangen]])"
 location_end: "[[Frau Busch's Boarding House]] ([[Ferlangen]])"
 pcs_present:
@@ -19,7 +19,7 @@ aliases: [Session 21]
 # Session 21 — The Gnome and the Slayer
 
 **Played:** 9 May 2026
-**In-game date:** 6 Jahrdrung 2512
+**In-game date:** 5 Jahrdrung 2512
 
 ## Summary
 
@@ -115,7 +115,7 @@ Gromril explained that he was looking for passage to [[Wolfenburg]] and had been
 - Gromril explained he had been unable to find anyone willing to **escort his coach to [[Wolfenburg]]** through the dangerous roads
 - [[Boris Dorchen|Boris]] extended his hand instantly and sealed a deal for **10 GC** before anyone else could draw breath
 - [[Berin Garibaldi|Berin]] introduced himself formally as a **[[Knights of the Blazing Sun|Knight of the Blazing Sun]]**
-- The party arranged to meet Gromril and his halfling driver **[[Lefty Longshanks|Lefty]]** outside the city gates the **following morning** (7 Jahrdrung)
+- The party arranged to meet Gromril and his halfling driver **[[Lefty Longshanks|Lefty]]** outside the city gates the **following morning** (6 Jahrdrung)
 - Gromril and [[Mangold]] departed back toward the inn outside town
 - The party tended to their wounds and reflected on a day that had ended with a brawl, a new employer, and two more suspects
 
@@ -163,7 +163,7 @@ Gromril explained that he was looking for passage to [[Wolfenburg]] and had been
 
 ## Notes / Loose Threads
 
-- **Departure morning is 7 Jahrdrung 2512** — the party will rendezvous with [[Gromril van Aelst|Gromril]] and [[Lefty Longshanks|Lefty]] outside the south gate at dawn
+- **Departure morning is 6 Jahrdrung 2512** — the party will rendezvous with [[Gromril van Aelst|Gromril]] and [[Lefty Longshanks|Lefty]] outside the south gate at dawn
 - **[[Derich Kölderer]]** — newly registered physician in [[Ferlangen]]; description not yet checked against [[Professor Udo Stradovski|Stradovski]]; possibly a wholly separate man, possibly an alias to investigate
 - **[[Klaus von Kolditz]]** and **[[Anton Kristov]]** — now named (by both [[Hildegarde]]'s brothel source *and* [[Gromril van Aelst|Gromril]]) as merchants involved in trafficking; the [[Anton Kristov]] route runs **[[Ferlangen]] → [[Wolfenburg]] → [[Kislev]]** — the same road the party is about to travel
 - **The "K" letter** — [[Berin Garibaldi|Berin]] now reads it as evidence of a **named contact in [[Ferlangen]]** preparing the way for [[Professor Udo Stradovski|Stradovski]]; [[Klaus von Kolditz]] is the obvious K-named suspect, though not the only possibility

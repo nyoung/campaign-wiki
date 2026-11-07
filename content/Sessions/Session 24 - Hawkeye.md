@@ -3,7 +3,7 @@ type: session
 session_number: 24
 title: "Session 24 — Hawkeye"
 played: 2026-05-30
-in_game_date: "8–9 Jahrdrung 2512"
+in_game_date: "7–8 Jahrdrung 2512"
 location_start: "Ambush site on road south of [[Aukrug]]"
 location_end: "[[Mountain Pass Choke Point]] (road south of [[Hasselhund]])"
 pcs_present:
@@ -19,7 +19,7 @@ aliases: [Session 24]
 # Session 24 — Hawkeye
 
 **Played:** 30 May 2026
-**In-game date:** 8–9 Jahrdrung 2512
+**In-game date:** 7–8 Jahrdrung 2512
 
 ## Summary
 

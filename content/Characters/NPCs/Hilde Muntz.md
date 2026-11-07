@@ -4,7 +4,7 @@ hub: "Wolfenburg"
 species: Human
 career: Shallyan Initiate (former thief)
 faction: "[[Cult of Shallya]]"
-location: "With [[Berin Garibaldi|Berin]] and [[Christina Asper|Asper]], outside the North Gate, bound for a northern burial site ([[Session 41 - Too Warm for Me|Session 41]])"
+location: "Travelling east with the party and [[Christina Asper|Asper]]; at [[Levudaldorf]] (Session 45)"
 status: alive
 disposition: cooperative
 first_seen: "[[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan]]"
@@ -69,3 +69,7 @@ A **former member of the [[Black Cloak Lurkers Below]]** who has since **sought 
 ## [[Session 42 - I Almost Killed You All|Session 42]]
 - **Off-screen** with Berin, Asper and Wrangel at the burial site
 - **The Lurkers still want her:** *"Nobody leaves the Lurkers, not when they have inside knowledge of the organization. She knows where all the operations are"* ([[Petra Voss]]). [[Karel Vantz]] said "Muntz will come back for her" of Marla
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **Leaves the Wolfenburg area** with [[Christina Asper|Asper]], who will not leave her near the city "with everything that's going on" and hopes to find her somewhere else to live. She has her own mount
+- Greeted by [[Count Konstantin von Pirkheimer|the Count]] at [[Levudaldorf]] with a Shallyan greeting

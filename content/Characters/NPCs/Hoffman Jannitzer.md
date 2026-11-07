@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Human
 career: Bounty Hunter / Temple Guardian
 faction: "[[Temple of Verena]]"
-location: "[[Pewter Merchant]]"
+location: "Travelling east with the party; at [[Levudaldorf]] (Session 45)"
 status: alive
 disposition: neutral
 first_seen: "[[Session 04 - The Investigation]]"
@@ -81,3 +81,7 @@ Met outside the [[Collegium Theologica]] in [[Session 04 - The Investigation]]. 
 - [[Session 20 - Never Mention Prostitutes]]
 - [[Session 26 - A Night in the Country]]
 - [[Session 33 - Plot Twist]]
+- [[Session 45 - This Is a Twofer]]
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Leaves Wolfenburg with the party, still bound to the hunt for [[Professor Udo Stradovski|Stradovski]]. Greeted by [[Count Konstantin von Pirkheimer|the Count]] at [[Levudaldorf]] with a Verenan greeting

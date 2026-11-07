@@ -36,3 +36,7 @@ Met in [[Session 44 - Not Today, Unfortunately|Session 44]].
 
 ## Appearances
 - [[Session 44 - Not Today, Unfortunately]]
+- Mentioned in [[Session 45 - This Is a Twofer]]
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Per [[Dr Mihai Buchner]], Skarn was **hired by [[Dr Hartmut Imhot]]**, along with Ludo and the nurse. The party discussed meeting him but left Wolfenburg without doing so

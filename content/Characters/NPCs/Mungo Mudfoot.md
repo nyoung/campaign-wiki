@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Halfling
 career: Teamster
 faction: "[[Temple of Verena]]"
-location: "[[Schoten]], Ostland (with wagon)"
+location: "With the wagon at [[Levudaldorf]] (Session 45)"
 status: alive
 disposition: neutral
 first_seen: "[[Session 04 - The Investigation]]"
@@ -58,3 +58,8 @@ Assigned to them by [[Hoffman Jannitzer]] in [[Session 04 - The Investigation]].
 - [[Session 25 - Asper and the Wolf]]
 - [[Session 26 - A Night in the Country]]
 - [[Session 28 - A Knight to Dismember]]
+- [[Session 45 - This Is a Twofer]]
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Brought the wagon round, refilled and restocked, as the party left Wolfenburg; the **number of chickens has doubled** and he will not say how. The inn sighed with relief as he left
+- At [[Levudaldorf]] he camped at the inn and had no interest in the Count's manor

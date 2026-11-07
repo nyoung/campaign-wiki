@@ -56,3 +56,7 @@ Seen up close, it is a fortress in all but name: **three storeys of solid granit
 - **Staff:** [[Dr Israhel Valera]], [[Dr Hartmut Imhot]], [[Dr Mihai Buchner]], [[Josef Skarn]], [[Magister Emmerich Hobler]], [[Gretchen Pfodd]], a large handyman who mops the hall
 - **Numbers:** 67 children now; 8–9 lost to influenza in three months; children leave at fourteen; three have gone to universities
 - **Money:** "supplied by the Temple of Shallya and wealthy benefactors"; "not a public institution"
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Per [[Dr Mihai Buchner]]: founded about **two years ago** as [[Dr Israhel Valera]]'s legacy; **[[Dr Hartmut Imhot|Imhot]]'s family of builders** found the building and paid for the work; **Imhot hired Skarn, Ludo and the nurse**; staff carry lanterns through the corridors at all hours; children are collected from villages in every direction
+- The party **left Wolfenburg** without returning

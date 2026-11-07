@@ -1,14 +1,14 @@
 ---
 type: reference
 tags: [reference, scoreboard]
-sessions_covered: "01–44"
-last_updated: "[[Session 44 - Not Today, Unfortunately|Session 44]]"
+sessions_covered: "01–45"
+last_updated: "[[Session 45 - This Is a Twofer|Session 45]]"
 ---
 
 # Butcher's Bill
 
 A running tally of everything the party and its allies have killed, wounded, or taken
-alive. Covers **Sessions 01–44** (17 Nachexen – 18 Jahrdrung, 2512). *Sessions 43 and 44 had no kills.*
+alive. Covers **Sessions 01–45** (17 Nachexen – 19 Jahrdrung, 2512). *Sessions 43, 44 and 45 had no kills.*
 
 > [!note] Two tiers of sourcing
 > **Sessions 23, 25, 27, 28, 36, 37, 38, 39, and 40** — the densest road-war, docks and
@@ -312,3 +312,9 @@ No one was killed in [[Session 42 - I Almost Killed You All|Session 42]] (from t
 
 ## [[Session 43 - A Mighty Gift|Session 43]] — no kills, no fights
 No one was killed and no combat took place in [[Session 43 - A Mighty Gift|Session 43]] (from the transcript). The party was healed by [[Shallya's Tears]] and interviewed [[Gerd Breytenbach]].
+
+## [[Session 44 - Not Today, Unfortunately|Session 44]] — no kills, no fights
+No one was killed and no combat took place in [[Session 44 - Not Today, Unfortunately|Session 44]] (from the transcript): an orphanage visit and a planning session.
+
+## [[Session 45 - This Is a Twofer|Session 45]] — no kills, no fights
+No one was killed and no combat took place in [[Session 45 - This Is a Twofer|Session 45]] (from the transcript). The party hired [[Bella Sardi]], questioned [[Dr Mihai Buchner]] and travelled from Wolfenburg to [[Levudaldorf]]. *(The two bodies at the Physicians' Guild autopsy were [[The Paired Killings|someone else's work]].)*

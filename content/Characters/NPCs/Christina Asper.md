@@ -4,7 +4,7 @@ hub: "Wolfenburg"
 species: Human
 career: Witch Hunter
 faction: "[[Fraternal Order of Witch-Hunters]]"
-location: "[[Wolfenburg]]"
+location: "Travelling east with the party; at [[Levudaldorf]] (Session 45)"
 status: alive
 disposition: suspicious
 first_seen: "[[Session 17 - Asper-ated]]"
@@ -152,3 +152,7 @@ On the road to the [[Pewter Merchant]], she allowed [[Pilpoul Ivri|Pilpoul]] to 
 ## [[Session 41 - Too Warm for Me|Session 41]]
 - **Waiting outside the North Gate**, behind one of the first outbuildings, as promised — and **late-worried**: *"I was starting to get worried. You were late. Everything go okay?"* She rode **behind Berin and ahead of the hearse**, speaking to Berin and to Hilde
 - The party means to **ask her about necromancy** (Wrangel's suspicion) and to show her the **certificate** from the Vermillion Pawn; [[Ganav]] joked that she *"fancies that ring"* and would *"make some excuse to keep it"* — a joke, not a finding
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Back with the party in Wolfenburg. Travels with [[Dr. von Bora|von Bora]]'s caravan **outside the contract**, and brought [[Hilde Muntz]] along rather than leave her near Wolfenburg; has bought another mount
+- At [[Levudaldorf]], [[Count Konstantin von Pirkheimer|the Count]] greeted her with an arm-to-arm handshake and Solkan's blessing

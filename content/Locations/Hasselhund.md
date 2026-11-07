@@ -8,7 +8,7 @@ tags: [location]
 
 # Hasselhund
 
-A small town on the road south from [[Aukrug]] toward [[Dassel]] and [[Wolfenburg]], defended by a palisade. The caravan arrived here on the evening of 8 Jahrdrung 2512, pounding on the gates until a bleary-eyed guard admitted them. The Hofbauer Bodelstein caravan had departed that morning — the promise to wait had meant nothing.
+A small town on the road south from [[Aukrug]] toward [[Dassel]] and [[Wolfenburg]], defended by a palisade. The caravan arrived here on the evening of 7 Jahrdrung 2512, pounding on the gates until a bleary-eyed guard admitted them. The Hofbauer Bodelstein caravan had departed that morning — the promise to wait had meant nothing.
 
 ## Key Locations
 
@@ -20,7 +20,7 @@ A serving maid at [[The Hanging Highwayman]] remembered **[[Professor Udo Strado
 
 ## History with the Party
 
-**[[Session 24 - Hawkeye]]:** Arrived late evening 8 Jahrdrung after the ambush. [[Pilpoul Ivri|Pilpoul]] rested here. [[Berin Garibaldi|Berin]] gathered road intelligence from local miners; learned about the brutal Dassel–Wolfenburg stretch and three established shelter points. Caravan departed into rain on the morning of 9 Jahrdrung.
+**[[Session 24 - Hawkeye]]:** Arrived late evening 7 Jahrdrung after the ambush. [[Pilpoul Ivri|Pilpoul]] rested here. [[Berin Garibaldi|Berin]] gathered road intelligence from local miners; learned about the brutal Dassel–Wolfenburg stretch and three established shelter points. Caravan departed into rain on the morning of 8 Jahrdrung.
 
 ## Appearances
 - [[Session 24 - Hawkeye]]

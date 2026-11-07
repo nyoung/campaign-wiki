@@ -15,7 +15,7 @@ tags: [quest]
 Get **[[Hilde Muntz]]** safely out of the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]] in [[Wolfenburg]] and out of the city, without breaching the temple's sanctuary and without either gang taking her.
 
 ## Background
-Asked of the party by **[[Christina Asper]]** at the **Altar of Solkan** in the [[Temple of the All Gods (Wolfenburg)|Temple of the All Gods]] at twilight on 16 Jahrdrung 2512. After a long pause, Asper admitted she needed help with a **deeply personal matter** — the first time in the campaign she has asked the party for anything for herself.
+Asked of the party by **[[Christina Asper]]** at the **Altar of Solkan** in the [[Temple of the All Gods (Wolfenburg)|Temple of the All Gods]] at twilight on 15 Jahrdrung 2512. After a long pause, Asper admitted she needed help with a **deeply personal matter** — the first time in the campaign she has asked the party for anything for herself.
 
 [[Hilde Muntz]] is a young woman, a **former member of the [[Black Cloak Lurkers Below]]** who has since sought a calling with the Shallyans, and **Asper's close friend**. She is sheltering inside the Temple of Shallya and cannot leave: **both the [[Steel Fist Thief Ring|Steel Fist]] and the Lurkers are hunting her** over the stolen lottery purse.
 
@@ -65,14 +65,14 @@ Asked of the party by **[[Christina Asper]]** at the **Altar of Solkan** in the 
 ## Resolution
 
 ## Notes
-- **[[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]] — the plan now:** through the front door, **out the laundry drain**, through the sewers to the **hidden street door**, then **by boat from the docks**. [[Snorri Belgrimson|Snorri]] says the only sewer route *out of the city* is a stream grate the dwarves won't open for manlings, so the sewers only get her **away from the temple unseen**. [[Ganav]]: the gangs can watch the temple and the gates, but **not every dock**. [[Boris Dorchen|Boris]] will ask [[Christina Asper]] to **pay**. The **Lurker truce runs about a week** from 16 Jahrdrung
+- **[[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]] — the plan now:** through the front door, **out the laundry drain**, through the sewers to the **hidden street door**, then **by boat from the docks**. [[Snorri Belgrimson|Snorri]] says the only sewer route *out of the city* is a stream grate the dwarves won't open for manlings, so the sewers only get her **away from the temple unseen**. [[Ganav]]: the gangs can watch the temple and the gates, but **not every dock**. [[Boris Dorchen|Boris]] will ask [[Christina Asper]] to **pay**. The **Lurker truce runs about a week** from 15 Jahrdrung
 - The earlier working plan was to **smuggle her out with a protected merchant convoy on the Averland route** — the party's reasoning being that a well-guarded convoy is far safer than moving her through enemy ground
 - **⚠️ Bears on the standing question about [[Christina Asper]].** Her secret hand-signals with a tattooed Shallyan initiate in [[Session 30 - Hanging Judge|Session 30]] now have a plausible innocent explanation: a close friend hiding among the Shallyans. It fits — but it does not explain her being tracked to the [[Witch Hunters Guild]]. **Not settled**
 
 ## [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]] — the plan changes
 - **The boat is out; the funeral procession is in.** [[Berin Garibaldi|Berin]] proposed a **funeral procession through the North Gate** led by [[Ewalt Wrangel]], since the Temple of the All Gods is a stone's throw from the gates. [[Christina Asper]] will be **outside the North Gate by about half past one**; Hilde will **not** meet the party at the Temple of the All Gods (she fears the Steel Fist are tracking her)
 - **Hilde is out of the temple** and in the sewers with the party. The **three-man Steel Fist patrol** that followed them lost one man; two escaped, so the Steel Fists now know she has left
-- **The Lurker truce** still stands (about a week from 16 Jahrdrung)
+- **The Lurker truce** still stands (about a week from 15 Jahrdrung)
 - **⏱️ The party is late** for Asper's half-past-one meeting
 - **Side-complication: [[Gerd Breytenbach]].** [[Marla Hengist]] says the sisters are hiding him in the temple. [[Hildegarde]] has told only [[Boris Dorchen|Boris]]
 

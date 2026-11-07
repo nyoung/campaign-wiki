@@ -216,3 +216,8 @@ Locate [[Professor Udo Stradovski]] and return him to [[Middenheim]] before the 
 - **Destination:** Stradovski and Schraeder went to the manor at **[[Levudaldorf]]** about six days ago, with a servant from the manor, to meet "somebody of note"
 - **Lead:** the **[[Order of Occidental Fellows]]** (Schraeder's order) and a private courier firm across from the Physicians' Guild
 - **The treatment:** Stradovski and Imhot restored Gerd's withered arm with a concoction, a cut and a balm; it is a test of the "product", and Nurgle's touch is suspected
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **Trail confirmed at the [[Forest Inn (Brein Kloff)|Forest Inn]]:** Stradovski and [[Jaie Schraeder]] stayed the night of the **31st** and left for [[Levudaldorf]] next morning; Schraeder's body was found on the **3rd** by [[Lenz Quadt]]
+- The party **left Wolfenburg** as escorts to [[Dr. von Bora]]'s expedition east, which gives them cover and a free hand with the route
+- **At Levudaldorf**, guests of [[Count Konstantin von Pirkheimer]], patron of medical men. The party chose to **hold the warrant in reserve** and go in as von Bora's entourage

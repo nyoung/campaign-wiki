@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Human
 career: Witch Hunter
 faction: "[[Fraternal Order of Witch-Hunters]]"
-location: "caravan south of [[Ferlangen]]"
+location: "Travelling east with the party; at [[Levudaldorf]] (Session 45)"
 status: alive
 disposition: neutral
 first_seen: Mentioned in "[[Session 17 - Asper-ated]]"; met in "[[Session 20 - Never Mention Prostitutes]]"
@@ -78,3 +78,6 @@ Mentioned in [[Session 17 - Asper-ated|Session 17]] and [[Session 19 - Ferlangen
 
 ## Session 38 — A Sacrifice I Am Willing to Make
 - **Left with [[Christina Asper]] for the [[Witch Hunters Guild]]** after she leaned on [[Azmus Beham]] to open the catacombs. Not present for the descent
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Travels east with the caravan, outside von Bora's contract. Greeted by [[Count Konstantin von Pirkheimer|the Count]] at [[Levudaldorf]] with a Verenan greeting

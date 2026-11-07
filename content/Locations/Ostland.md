@@ -25,7 +25,7 @@ One of the provinces of The Empire, lying to the east of [[Nordland]]. Identifie
 - [[Ferlangen]] — mining town; [[Professor Udo Stradovski]]'s destination; further east
 
 ## Current Situation (as of Session 16)
-- Party entered Ostland via [[Schoten]] (~5 Jahrdrung 2512 approx.)
+- Party entered Ostland via [[Schoten]] (31 Nachexen 2512)
 - [[Professor Udo Stradovski]] confirmed to have taken the road east from [[Skjaldberg]] into Ostland
 - [[Elfrieda Teuschel]]'s group passed through [[Schoten]] approximately 3 days before the party
 - Ostland raiders have recently struck the Nordland border region — abducted a farm girl; livestock stolen

@@ -3,7 +3,7 @@ type: session
 session_number: 39
 title: "Session 39 — Vacate It for a Week, or Vacate It Permanently"
 played: 2026-09-26
-in_game_date: 16 Jahrdrung 2512 (night)
+in_game_date: 15 Jahrdrung 2512 (night)
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Berin Garibaldi]]", "[[Ganav]]"]
 tags: [session]
 aliases: []
@@ -137,7 +137,7 @@ Snorri let the party out through a **hidden street door** between two businesses
 - **🔴 A forged sewer key.** Someone skilled enough to copy a dwarven four-tumbler key is out there. Was the **stolen** key copied, or is this a separate forgery? Snorri wants the forgers found
 - **🔴 Two dead Lurkers in the ghoul nest.** Killed by the ghouls, or dumped? Either way it fits Berin's theory that **something has gone wrong with the Lurkers' body trade**: bodies left uncollected, trap lines unchecked
 - **🔴 Myrmidia rejected Berin's blessing** on a deception. The table's read: she favours clever strategy, not lies
-- **⏱️ Clocks:** the **dwarven key oath** (the party believes a day remains); the **Lurker truce** (about a week from 16 Jahrdrung); [[Hilde Muntz]] still besieged
+- **⏱️ Clocks:** the **dwarven key oath** (the party believes a day remains); the **Lurker truce** (about a week from 15 Jahrdrung); [[Hilde Muntz]] still besieged
 - **❓ The "Karl Franz" challenge**: possibly a Lurker password. Unclear on the recording
 - **❓ "Festag"** from Session 38's note was not revisited
 - **🌍 Bögenhafen off limits.** News from the Reikland; a disaster, details unknown

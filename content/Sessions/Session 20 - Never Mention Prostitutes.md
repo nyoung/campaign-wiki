@@ -3,7 +3,7 @@ type: session
 session_number: 20
 title: "Session 20 — Never Mention Prostitutes"
 played: 2026-05-02
-in_game_date: "5 Jahrdrung 2512"
+in_game_date: "4 Jahrdrung 2512"
 location_start: "[[Ferlangen]] (Temple of Verena)"
 location_end: "[[Ferlangen]] (Frau Busch's boarding house)"
 pcs_present:
@@ -19,7 +19,7 @@ aliases: [Session 20]
 # Session 20 — Never Mention Prostitutes
 
 **Played:** 2 May 2026
-**In-game date:** 5 Jahrdrung 2512
+**In-game date:** 4 Jahrdrung 2512
 
 ## Summary
 

@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Human
 career: Knight (Ordo Sancti Inquisita)
 faction: "[[Ordo Sancti Inquisita]]"
-location: "caravan south of [[Ferlangen]]"
+location: "[[Levudaldorf]], at the Count's manor (Session 45)"
 status: alive
 disposition: hostile
 first_seen: "[[Session 01 - The Sewer Horror]]"
@@ -87,3 +87,9 @@ Formal, methodical, and proud of his noble lineage. Forceful about his authority
 - [[Session 25 - Asper and the Wolf]]
 - [[Session 27 - Fight!]]
 - [[Session 28 - A Knight to Dismember]]
+- [[Session 45 - This Is a Twofer]]
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **Joined the caravan uninvited** as it left Wolfenburg, with [[Heidi Ubermann]]: "You're trying to sneak off without us... we've been monitoring your activities." The party "needs leadership, so know your place." He expected no better "from the Verenans and their lapdogs"
+- Boris told him he was welcome to stay behind and called him a bloodthirsty Sigmarite butcher; he would not be goaded
+- At [[Levudaldorf]] he declared that "the important ones" would go up to the manor and the rest find their own lodgings, handed his reins to Berin, and walked off without looking back

@@ -23,7 +23,7 @@ The innkeeper claims ignorance when shown suspicious coins. Paid well for his si
 
 ## History with the Party
 
-**[[Session 23 - Ambush!]]:** Caravan stayed overnight on 7 Jahrdrung 2512. Stable hands confirmed the Hofbauer Bodelstein caravan had passed through one day prior. The inn roared with pit fight bets until well past midnight.
+**[[Session 23 - Ambush!]]:** Caravan stayed overnight on 6 Jahrdrung 2512. Stable hands confirmed the Hofbauer Bodelstein caravan had passed through one day prior. The inn roared with pit fight bets until well past midnight.
 
 ## Appearances
 - [[Session 23 - Ambush!]]

@@ -3,7 +3,7 @@ type: session
 session_number: 43
 title: "Session 43 — A Mighty Gift"
 played: 2026-10-24
-in_game_date: 17 Jahrdrung 2512 (afternoon, about half past four at the close; the day before Festag)
+in_game_date: 16 Jahrdrung 2512 (afternoon, about half past four at the close; the day before Festag)
 pcs_present: ["[[Berin Garibaldi]]", "[[Boris Dorchen]]", "[[Hildegarde]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

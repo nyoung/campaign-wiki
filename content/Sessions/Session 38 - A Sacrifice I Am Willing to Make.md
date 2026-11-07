@@ -3,7 +3,7 @@ type: session
 session_number: 38
 title: "Session 38 — A Sacrifice I Am Willing to Make"
 played: 2026-09-19
-in_game_date: 16 Jahrdrung 2512 (evening into night)
+in_game_date: 15 Jahrdrung 2512 (evening into night)
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Berin Garibaldi]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

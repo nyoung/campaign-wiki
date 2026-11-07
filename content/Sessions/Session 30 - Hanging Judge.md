@@ -3,7 +3,7 @@ type: session
 session_number: 30
 title: "Session 30 — Hanging Judge"
 played: 2026-07-11
-in_game_date: "13 Jahrdrung 2512 (evening) – 14 Jahrdrung 2512 (afternoon)"
+in_game_date: "12 Jahrdrung 2512 (evening) – 13 Jahrdrung 2512 (afternoon)"
 location_start: "[[Temple of Shallya (Wolfenburg)|Temple of Shallya]], [[Wolfenburg]]"
 location_end: "[[Wolfenburg]] — streets near the waterfront"
 pcs_present:
@@ -19,7 +19,7 @@ aliases: [Session 30]
 # Session 30 — Hanging Judge
 
 **Played:** 11 July 2026
-**In-game date:** 13 Jahrdrung 2512 (evening) – 14 Jahrdrung 2512 (afternoon)
+**In-game date:** 12 Jahrdrung 2512 (evening) – 13 Jahrdrung 2512 (afternoon)
 
 ## Summary
 

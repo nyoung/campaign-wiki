@@ -3,7 +3,7 @@ type: session
 session_number: 31
 title: "Session 31 — Surgical Theater"
 played: 2026-07-18
-in_game_date: "14 Jahrdrung 2512 (afternoon–evening)"
+in_game_date: "13 Jahrdrung 2512 (afternoon–evening)"
 location_start: "Physicians' Guild (Wolfenburg), [[Wolfenburg]]"
 location_end: "Wolfenburg Courthouse (Watch HQ), [[Wolfenburg]]"
 pcs_present:
@@ -19,7 +19,7 @@ aliases: [Session 31]
 # Session 31 — Surgical Theater
 
 **Played:** 18 July 2026
-**In-game date:** 14 Jahrdrung 2512 (afternoon–evening)
+**In-game date:** 13 Jahrdrung 2512 (afternoon–evening)
 
 ## Summary
 

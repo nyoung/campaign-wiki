@@ -50,3 +50,7 @@ In [[Session 32 - A Tooth For a Tooth|Session 32]] the party examined his body d
 - **He copied Stradovski's documents** symbol by symbol as quickly as he could; Gerd thinks being caught at it may be why he was killed. Gerd recognised the party's notes as Schraeder's own hand, with a clumsy grasp of the Classical script
 - **Worshipped** at the Sigmarite cathedral and visited the Temple of the All Gods; a member of the **[[Order of Occidental Fellows]]**
 - The party believed he was lured out by a message from his dead father; per Gerd that was a pretext Stradovski prepared
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- **At the [[Forest Inn (Brein Kloff)|Forest Inn]]:** the ledger shows Schraeder and [[Professor Udo Stradovski|Stradovski]] stayed the night of the **31st** in a two-bed room and left for [[Levudaldorf]] next morning
+- The farmer **[[Lenz Quadt]]** found his body on the **3rd** in the ditch across the road, stabbed in the back, wet from rain and dead about a day; a man called Feld carried it to the city

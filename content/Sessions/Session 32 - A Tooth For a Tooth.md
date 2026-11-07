@@ -3,7 +3,7 @@ type: session
 session_number: 32
 title: "Session 32 — A Tooth For a Tooth"
 played: 2026-07-25
-in_game_date: 14–15 Jahrdrung 2512
+in_game_date: 13–14 Jahrdrung 2512
 pcs_present: ["[[Berin Garibaldi]]", "[[Boris Dorchen]]", "[[Hildegarde]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

@@ -3,7 +3,7 @@ type: session
 session_number: 17
 title: "Session 17 — Asper-ated"
 played: 2026-04-11
-in_game_date: "32 Nachexen 2512"
+in_game_date: "31–32 Nachexen 2512"
 location_start: "[[Royal Wolf Inn]]"
 location_end: "[[Pewter Merchant]]"
 pcs_present:
@@ -20,7 +20,7 @@ aliases: [Session 17]
 # Session 17 — Asper-ated
 
 **Played:** 11 April 2026
-**In-game date:** 32 Nachexen 2512
+**In-game date:** 31–32 Nachexen 2512 (Royal Wolf Inn 31st; Pewter Merchant 32nd)
 
 ## Summary
 

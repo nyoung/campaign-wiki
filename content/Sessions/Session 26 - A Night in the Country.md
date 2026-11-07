@@ -3,7 +3,7 @@ type: session
 session_number: 26
 title: "Session 26 — A Night in the Country"
 played: 2026-06-13
-in_game_date: "9–10 Jahrdrung 2512 (night into morning)"
+in_game_date: "8–9 Jahrdrung 2512 (night into morning)"
 location_start: "[[Wayside Shrine]] (road between [[Hasselhund]] and [[Dassel]])"
 location_end: "[[Wayside Shrine]] (preparing the noon ambush)"
 pcs_present:
@@ -18,7 +18,7 @@ aliases: [Session 26]
 # Session 26 — A Night in the Country
 
 **Played:** 13 June 2026
-**In-game date:** 9–10 Jahrdrung 2512 (the night camp at the shrine into the next morning)
+**In-game date:** 8–9 Jahrdrung 2512 (the night camp at the shrine into the next morning)
 
 ## Summary
 

@@ -21,7 +21,7 @@ aliases: [Hawkeye]
 A man whose age is difficult to place — weathered in the way that outdoor men get, neither young nor visibly old. He carries himself with the economy of movement that comes from years of staying still and invisible in forest cover. He has a hawk-and-eye patch on his shoulder. When first captured he gave no name but "Hawkeye" — chosen, he explained, because it commits him to nothing and reveals nothing; he had, he said, no friends, only people who knew him.
 
 ## Career / Background
-Formerly a member of the [[Howling Ones]] bandit cult fighting on the [[Ferlangen]]–[[Wolfenburg]] road. Captured alive after the ambush on 8 Jahrdrung 2512 by [[Berin Garibaldi|Berin]], he gave his oath of parole and travelled as a ward of Berin's honour — and has since thrown in with the party for good. He demonstrated significant and apparently genuine **field surgery** skill, directing the emergency procedure that saved [[Pilpoul Ivri|Pilpoul]]'s life when an arrow had driven through the agitator's mouth and jaw.
+Formerly a member of the [[Howling Ones]] bandit cult fighting on the [[Ferlangen]]–[[Wolfenburg]] road. Captured alive after the ambush on 7 Jahrdrung 2512 by [[Berin Garibaldi|Berin]], he gave his oath of parole and travelled as a ward of Berin's honour — and has since thrown in with the party for good. He demonstrated significant and apparently genuine **field surgery** skill, directing the emergency procedure that saved [[Pilpoul Ivri|Pilpoul]]'s life when an arrow had driven through the agitator's mouth and jaw.
 
 ## Personality
 Sardonic and precise with words. Refuses to incriminate himself further than necessary. Has a sharp tongue that cost him goodwill with [[Hildegarde]] during the surgery. Shows a surprising capacity for candour in private moments — he admitted to [[Hildegarde]] that stepping out of the forest to help a dying stranger rather than fleeing was the most selfless act of his life, and perhaps the first real choice he had ever made for himself.
@@ -88,3 +88,8 @@ He explicitly denies that he was the one who shot [[Pilpoul Ivri|Pilpoul]].
 ## [[Session 43 - A Mighty Gift|Session 43]]
 - **Healed.** [[Gammer Isolde Ulricht]] washed his arm and the **[[Shallya's Tears]]** miracle set the bones, rebuilt the elbow and regrew the muscle: no longer broken or healing. He felt *"the direct hand of a goddess"* and means to be worthy of it, preferring to be **recognised** rather than rewarded
 - Examined [[Gerd Breytenbach|Gerd]] with Heal (difficult) and found no prior illness. Suggested hiring someone for the road
+
+## [[Session 45 - This Is a Twofer|Session 45]]
+- Staked out the Physicians' Guild with Hildegarde; at [[The Morgue (Wolfenburg)|The Morgue]] pressed [[Dr Mihai Buchner]] hard on his supposed discomfort at the orphanage (a misread: Buchner was simply bored)
+- Wanted a horse but a riding horse costs 15 crowns; still rides with Mungo's wagon
+- The Count squinted at "Hawkeye" and said nothing; Ganav joked that he also collects "bows"
