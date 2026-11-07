@@ -63,7 +63,7 @@ The next morning the whole caravan left [[Wolfenburg]], joined uninvited by [[Da
 
 ### The Forest Inn
 - By evening the caravan reached the **[[Forest Inn (Brein Kloff)|Forest Inn]]** (not the one on the Nordland Road), kept by **Brein Kloff**
-- An easy **Gossip** test with the soldiers: **Ostland is likely to go to war with Talabheim**, there may be war between **Middenland and the Reikland**, and **Elector Count Todbringer** has come east to make peace between Talabheim, Ostland and Ostermark
+- An easy **Gossip** test with the soldiers: **Ostland is likely to go to war with Talabheim**, there may be war between **Middenland and the Reikland**, and **Heinrich Todbringer**, son of the Elector Count of Middenheim, has come east to make peace between Talabheim, Ostland and Ostermark
 - For a drink, the farmer **[[Lenz Quadt]]** told how he found a man **stabbed in the back** in the ditch across the road, wet from the rain and dead about a day; a man called Feld, who takes livestock to the city, carried the body in. It was **[[Jaie Schraeder]]**
 - Kloff's ledger: **Schraeder and [[Professor Udo Stradovski|Stradovski]] stayed the night of the 31st** in a two-bed room. Stradovski, an older gentleman with a medical bag, spoke to no one and took his meals upstairs. They left for **Levudaldorf** first thing next morning (perhaps to go on to Grenzburg). The body was found on the **3rd**
 - Levudaldorf is home to the Count, who draws medical and scientific visitors; **Grenzburg** beyond is a manned border outpost; the road is little used. Talk of plague villages, but nothing certain
@@ -96,7 +96,7 @@ The next morning the whole caravan left [[Wolfenburg]], joined uninvited by [[Da
 - Brein Kloff *(proprietor of the [[Forest Inn (Brein Kloff)|Forest Inn]])*
 - [[Count Konstantin von Pirkheimer]] *(new; lord of Levudaldorf)*
 - [[Hoffman Jannitzer]], [[Christina Asper]], [[Lucas Pollack]], [[Hilde Muntz]], [[Mungo Mudfoot]] *(travelling with the party)*
-- Referenced: [[Dr Hartmut Imhot]], [[Josef Skarn]], Ludo, [[Gretchen Pfodd|the orphanage nurse]], [[Jaie Schraeder]], [[Professor Udo Stradovski]], [[Gerd Breytenbach]], Elector Count Todbringer
+- Referenced: [[Dr Hartmut Imhot]], [[Josef Skarn]], Ludo, [[Gretchen Pfodd|the orphanage nurse]], [[Jaie Schraeder]], [[Professor Udo Stradovski]], [[Gerd Breytenbach]], Heinrich Todbringer (the Elector Count's son)
 
 ## Locations Visited
 - [[Tree and Rut Inn]]
@@ -133,6 +133,6 @@ The next morning the whole caravan left [[Wolfenburg]], joined uninvited by [[Da
 - **🔴 Bella and Berin:** is she really kin? Her grandfather Enzio "commissioned" her; she won't say more in public
 - **🔴 Imhot:** builder family, staff hirer, lanterns at night, a prodigy who doesn't study. Left behind in Wolfenburg
 - **🔴 [[The Paired Killings]]:** a killer still loose in Wolfenburg. Ganav: "we're leaving the city with a serial killer on the loose"
-- **🔴 War in the east:** soldiers mustering, Todbringer come to make peace, a Middenheim airship at Wolfenburg
+- **🔴 War in the east:** soldiers mustering, Heinrich Todbringer (the Elector Count's son) come to make peace, a Middenheim airship at Wolfenburg
 - **Left behind in Wolfenburg:** Skarn's back-channel, Imhot, [[Marla Hengist|Marla]] and [[Gerd Breytenbach|Gerd]] at the Temple of Shallya, the Lurker truce
 - Boris wants to find and train an animal (a dog or similar) during the next travel section

@@ -34,7 +34,7 @@ A remote inn a day's ride east of Wolfenburg on the road toward Kislev, near whe
 ## Notes
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
-- The caravan stopped here the first night out of Wolfenburg. Soldiers' gossip: Ostland–Talabheim and Middenland–Reikland war rumours; Elector Count Todbringer come east to make peace
+- The caravan stopped here the first night out of Wolfenburg. Soldiers' gossip: Ostland–Talabheim and Middenland–Reikland war rumours; Heinrich Todbringer (the Elector Count's son) come east to make peace
 - [[Lenz Quadt]] found [[Jaie Schraeder]] in the ditch across the road on the **3rd**
 - The ledger: Schraeder and [[Professor Udo Stradovski|Stradovski]] stayed the night of the **31st** in a two-bed room and left for [[Levudaldorf]] next morning; Stradovski spoke to no one and ate upstairs
 - Berin took the same room and searched it: nothing

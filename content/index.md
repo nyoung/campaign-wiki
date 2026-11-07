@@ -99,7 +99,7 @@ Evening of 19 Jahrdrung 2512 (two days after Session 44's 17 Jahrdrung; GM to co
 - **🔴 [[Bella Sardi]] and Berin** ([[Session 45 - This Is a Twofer|Session 45]]) — she calls him *cousin* and says her grandfather Enzio sent her; Berin doesn't believe it yet
 - **🔴 [[Danderich Flisshausten|Danderich]] is back** ([[Session 45 - This Is a Twofer|Session 45]]) — "monitoring your activities"; claims the party "needs leadership"
 - **🔴 The contract with [[Dr. von Bora|von Bora]]** ([[Session 45 - This Is a Twofer|Session 45]]) — escort to at least the Kislev border; the party may steer the route. What happens if Stradovski's trail turns elsewhere?
-- **🌍 War in the east** ([[Session 45 - This Is a Twofer|Session 45]]) — soldiers mustering at Wolfenburg; rumours of Ostland–Talabheim and Middenland–Reikland wars; Elector Count Todbringer come east to make peace; a **Middenheim airship** landed near Wolfenburg's Citadel
+- **🌍 War in the east** ([[Session 45 - This Is a Twofer|Session 45]]) — soldiers mustering at Wolfenburg; rumours of Ostland–Talabheim and Middenland–Reikland wars; Heinrich Todbringer (the Elector Count's son) come east to make peace; a **Middenheim airship** landed near Wolfenburg's Citadel
 
 ### Left behind in Wolfenburg
 - **🔴 [[The Paired Killings]]** ([[Session 45 - This Is a Twofer|Session 45]]) — a killer who leaves two victims at this season, three years running: stabbed through the back into the heart, eyes removed. Still loose
