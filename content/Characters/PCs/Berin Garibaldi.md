@@ -145,3 +145,9 @@ Berin's background spans two careers that sit in unusual harmony: horse trader a
 - Paid two silver for the double autopsy and **drew [[Dr Mihai Buchner]] out** to [[The Morgue (Wolfenburg)|The Morgue]] with his lost-student act; showed him the edge of the page in Imhot's hand
 - On the road: took the Forest Inn room Stradovski used and searched it (nothing); stabled Danderich's and Heidi's horses at Levudaldorf ("Sir Berin"); coached the party on etiquette
 - Greeted by the Count with a Myrmidian handshake; told him that **Klaus von Neumark**, commander of his preceptory, sent him north to understand the borderland
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- Tapped his glass and introduced the party at the Count's banquet, in order of rank; argued that many gods make the Empire stronger
+- Played the junior student, taking notes and showing his medical primer to [[Dr Sepp Hoger]]; asked [[Cornelius Blacher]] to examine the brew that knocked out Hoffman
+- Showed [[Laura Truchsess]] his sketches of the [[Temple to Liadriel|Temple of Liadriel]]; talked trade with [[Steffan Truchsess]] and learned of his distrust of von Kolditz
+- Swore by Myrmidia that [[Pankratz Zucker]] would come to no harm before justice

@@ -82,6 +82,10 @@ Met outside the [[Collegium Theologica]] in [[Session 04 - The Investigation]]. 
 - [[Session 26 - A Night in the Country]]
 - [[Session 33 - Plot Twist]]
 - [[Session 45 - This Is a Twofer]]
+- [[Session 46 - Faith, Gunpowder and Steel]]
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - Leaves Wolfenburg with the party, still bound to the hunt for [[Professor Udo Stradovski|Stradovski]]. Greeted by [[Count Konstantin von Pirkheimer|the Count]] at [[Levudaldorf]] with a Verenan greeting
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- At the banquet. [[Berin Garibaldi|Berin]] asked the Count's alchemist [[Cornelius Blacher]] to examine the brew a disreputable innkeeper gave the party, which knocked Hoffman out cold until the next day; Blacher agreed to look at it after dinner

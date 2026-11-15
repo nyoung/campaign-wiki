@@ -156,3 +156,6 @@ On the road to the [[Pewter Merchant]], she allowed [[Pilpoul Ivri|Pilpoul]] to 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - Back with the party in Wolfenburg. Travels with [[Dr. von Bora|von Bora]]'s caravan **outside the contract**, and brought [[Hilde Muntz]] along rather than leave her near Wolfenburg; has bought another mount
 - At [[Levudaldorf]], [[Count Konstantin von Pirkheimer|the Count]] greeted her with an arm-to-arm handshake and Solkan's blessing
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- At the manor, **seized the Count's orrery and stopped it**: its double pendulum mimics Morrslieb's chaotic motion, and "chaotic motion of this sort is not to be trifled with". The Count, smiling wryly, said he had forgotten he had a Solkanite guest

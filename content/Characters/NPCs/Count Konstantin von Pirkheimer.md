@@ -37,3 +37,14 @@ Gracious and knowledgeable; speaks several languages (with a heavy accent) and k
 
 ## Appearances
 - [[Session 45 - This Is a Twofer]]
+- [[Session 46 - Faith, Gunpowder and Steel]]
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- **Hosted the banquet** and introduced the table: his heir [[Helmut von Pirkheimer]]; his daughters [[Adolpha von Krantz]] (co-host) and [[Laura Truchsess]] and their husbands [[Baron Achatius von Krantz]] and [[Steffan Truchsess]]; grandson [[Gero von Krantz]]; the physicians [[Dr Brigid Laubrich]], [[Professor Dirk Ekman]], [[Dr Sepp Hoger]], [[Dr Dagmar Raab]], [[Professor Axel Lommel]] and [[Professor Gustav Kozinstev]]; his alchemist [[Cornelius Blacher]]; and the village priest [[Father Reinprecht Teschitz]]
+- When [[Danderich Flisshausten|Danderich]] exposed the party's purpose, he was untroubled: hiding an investigation is practical, and Danderich had already told him of the warrant
+- **Rebuked the party** for raising two improper subjects (Ganav's chaos creatures and the one-god argument), and **shouted down Father Teschitz** for calling Hildegarde a harlot
+- **On Stradovski:** Stradovski wrote ahead as a Collegium Theologica doctor; the Count's **coach** collected him and [[Jaie Schraeder]] from Schraeder's house, stopping overnight at the [[Forest Inn (Brein Kloff)|Forest Inn]] on the 31st and arriving on the evening of the 32nd Nachexen. Schraeder left on 1 Jahrdrung; Stradovski bought a horse and rode east alone on **2 Jahrdrung**, for [[Grenzburg]]. The Count now thinks him a cad and would not fund his research
+- **His patronage:** funds medical schools across the Empire. His great-great-grandfather was a **Shallyan templar in the Magnus Crusade**; the family has distrusted the Colleges of Magic since, and he believes real advancement comes through science and medicine
+- In the drawing room: tender with his old hound **Graf**; showed Berin an orrery tracking **Morrslieb** until [[Christina Asper|Asper]] stopped it ("I forgot we had a Solkanite"); told Boris how his father killed a great boar with a spear in the autumn of '92
+- **The favour:** with Helmut, asked the party to escort the captured Howling One **[[Pankratz Zucker]]** to Wolfenburg or [[Grenzburg]] and keep the bounty ([[Deliver Pankratz Zucker]]). He says a group of Howling Ones is active on the road north of Levudaldorf, whatever the Wolfenburg Watch says
+- His wife died ten years ago; the family gathered for the anniversary

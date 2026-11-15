@@ -57,3 +57,6 @@ Antiques dealer based in [[Ferlangen]]. The trade is reputable on its surface; h
 - This **independently corroborates the bribed clerk** at the [[Merchant's Office (Riverfront)]] in [[Session 34 - I Believe You Dropped Your Hat|Session 34]], who said Von Kolditz had been leaking caravan movements to the Howling Ones — keeping his own shipments safe while rivals' cargo was plundered. **Two unconnected sources now say the same thing**
 - **🔴 He is a link in Stradovski's escape chain.** Teuschel admitted she **connected [[Professor Udo Stradovski|Stradovski]] with Von Kolditz in [[Ferlangen]]**, and that Von Kolditz's involvement is how Stradovski's passage on to [[Wolfenburg]] was arranged
 - The [[Beeckerhoven]]–[[Ferlangen]]–[[Wolfenburg]] route the party has been reconstructing for thirty sessions now has **his name in the middle of it**
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- **A third source.** [[Steffan Truchsess]], a leading Wolfenburg merchant, has avoided doing business with von Kolditz because of word that he is involved in **human trafficking**, "and not in a way to help people"

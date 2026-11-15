@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Human
 career: Scholar / Medical Professor
 faction: "[[Cult of Shallya]]"
-location: unknown
+location: "Last seen riding east from [[Levudaldorf]] toward [[Grenzburg]] (2 Jahrdrung)"
 status: missing
 disposition: unknown
 first_seen: "[[Session 02 - The Trial of Klaus Grebel]]"
@@ -126,3 +126,9 @@ Not yet encountered. Finding him is the objective of [[Find Professor Stradovski
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - **Trail confirmed.** At the [[Forest Inn (Brein Kloff)|Forest Inn]], Brein Kloff's ledger shows him and [[Jaie Schraeder]] staying the night of the **31st**. He was an older gentleman with a **medical bag**, spoke to no one and took his meals upstairs. They left for [[Levudaldorf]] first thing next morning; nothing has been heard of him since
 - The party reached Levudaldorf in Session 45 and are guests of [[Count Konstantin von Pirkheimer]], known as a patron of medical and scientific men
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- **At the Count's manor:** sent a courier asking [[Count Konstantin von Pirkheimer|the Count]] for hospitality as a Collegium Theologica doctor. The Count's coach brought him and Schraeder; they arrived on the evening of the 32nd Nachexen
+- **A poor guest:** stayed in his room, came out only for dinner, barely spoke, and snorted at every medical discussion without explaining himself ([[Professor Axel Lommel]], [[Professor Gustav Kozinstev]]). Laughed at [[Dr Dagmar Raab]]'s questions about baldness; Raab notes he has lost much of his hair
+- **Left alone, heading east:** bought a horse in Levudaldorf and rode off on the morning of **2 Jahrdrung** with a satchel, a doctor's bag and a bedroll, telling the stable owner he was bound for **[[Grenzburg]]** on the Kislev border
+- The Count now calls him a cad

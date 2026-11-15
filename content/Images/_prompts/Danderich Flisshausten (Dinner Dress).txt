@@ -1,0 +1,21 @@
+REFERENCE IMAGE: the attached image is this exact character's existing portrait. Keep the SAME person — identical face shape, features, eye colour, skin tone, apparent age and hair colour — so they are instantly recognisable. Change ONLY grooming, clothing and pose: they are now bathed, groomed and dressed for a formal candlelit dinner at a provincial Count's manor in Ostland. No armour, no weapons except where stated, no packs or gear.
+
+Square 1:1 character concept portrait, plain light gray background. Three-quarter view from mid-thigh up, figure centered in frame, head near the top edge with a small margin, full upper body, arms, hands, and hips visible. NOT a head-and-shoulders close-up and NOT a full-body shot. haughty and self-important, chin lifted, one eyebrow slightly raised, looking down at the viewer.
+
+Subject: a broad-shouldered human knight and inquisitor of the Ordo Sancti Inquisita in his mid-thirties, the same square-jawed face as the reference, proud of his noble lineage and dressed to make sure everyone at the table knows it. chest out, one hand on his hip, the other resting on the pommel of a jewelled dress sword.
+
+Face: fair, cool-toned skin, dark eyes under heavy brows, cleft chin, clean-shaven exactly as in the reference — no beard, no moustache. Subtle anatomical asymmetry and clean linework.
+
+Hair: short dark hair, oiled and combed back immaculately.
+
+Attire: practical late-16th-century nobleman's formal clothing, rendered as clean shapes. an extravagant doublet of ivory-white silk brocade heavily slashed and puffed at the sleeves and chest to show crimson silk beneath, gold embroidery and gilt buttons, a stiff white lace ruff, a short crimson velvet cape lined in sable fur, crimson-and-white paned trunk hose, and a large gold Ghal Maraz hammer of Sigmar on a heavy chain across his chest, plus a signet ring. Believable historical textiles with visible stitching — fabric quality, tailoring, and condition (patched and worn vs. crisp and well-made) follow the character's actual wealth and station, not a default.
+
+Style: High-detail illustrative realism with clean contours. Matte, diffuse texture with visible underpainting. Strong planes, sculpted volumes, dry-brush texture on hair and fabric.
+
+Lighting: soft directional light from upper left, clean highlights, clear light/shadow separation — gentle but not flat.
+
+Coloring: clean, saturated, vibrant, no photorealism — period-accurate dye colors that match the character's wealth and station (see Attire), not a fixed palette. Keep skin cool-toned against whatever the clothing's colors are.
+
+Background: solid plain light gray, no scenery, no objects, no gradients, no vignette, no border — fills the entire square frame to all four edges.
+
+Resolution: 2k. Aspect ratio: 1:1.

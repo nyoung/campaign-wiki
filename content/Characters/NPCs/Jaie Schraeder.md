@@ -54,3 +54,7 @@ In [[Session 32 - A Tooth For a Tooth|Session 32]] the party examined his body d
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - **At the [[Forest Inn (Brein Kloff)|Forest Inn]]:** the ledger shows Schraeder and [[Professor Udo Stradovski|Stradovski]] stayed the night of the **31st** in a two-bed room and left for [[Levudaldorf]] next morning
 - The farmer **[[Lenz Quadt]]** found his body on the **3rd** in the ditch across the road, stabbed in the back, wet from rain and dead about a day; a man called Feld carried it to the city
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- At [[Levudaldorf]], the Count confirmed Schraeder came with Stradovski in the manor's coach and **left for Wolfenburg on the morning of 1 Jahrdrung**, alone. [[Professor Axel Lommel]] remembered him as "that unsavory fellow"
+- The Count knew him through the Wolfenburg Physicians' Guild

@@ -1,0 +1,21 @@
+REFERENCE IMAGE: the attached image is this exact character's existing portrait. Keep the SAME person — identical face shape, features, eye colour, skin tone, apparent age and hair colour — so they are instantly recognisable. Change ONLY grooming, clothing and pose: they are now bathed, groomed and dressed for a formal candlelit dinner at a provincial Count's manor in Ostland. No armour, no weapons except where stated, no packs or gear.
+
+Square 1:1 character concept portrait, plain light gray background. Three-quarter view from mid-thigh up, figure centered in frame, head near the top edge with a small margin, full upper body, arms, hands, and hips visible. NOT a head-and-shoulders close-up and NOT a full-body shot. calm, measured and composed, a faint gracious courtesy in the eyes, looking directly at viewer.
+
+Subject: a lean human man of Tilean descent in his early thirties, the same dark-haired, hollow-cheeked face as the reference, bearing himself as a novitiate knight of the Blazing Sun at a nobleman's table. upright and courtly, one hand resting on the pommel of a sheathed dress sword at his hip, the other relaxed at his side.
+
+Face: olive-fair skin kept cool-toned, steady brown eyes under dark brows, completely clean-shaven — NO moustache, NO beard, NO stubble, smooth upper lip and jaw exactly as in the reference. Subtle anatomical asymmetry and clean linework.
+
+Hair: his dark wavy shoulder-length hair washed, combed back from the brow and neatly trimmed.
+
+Attire: practical late-16th-century gentleman knight's formal clothing, rendered as clean shapes. a deep crimson silk-velvet doublet slashed at the sleeves and chest to show puffs of gold silk beneath, a short black wool cape worn over one shoulder lined in gold, a small white linen ruff, black breeches, and a gold-embroidered blazing-sun badge on the cape. At his throat his silver holy symbol of Myrmidia: a large bird of prey with downswept wings on a chain. A slim sheathed dress sword. Believable historical textiles with visible stitching — fabric quality, tailoring, and condition (patched and worn vs. crisp and well-made) follow the character's actual wealth and station, not a default.
+
+Style: High-detail illustrative realism with clean contours. Matte, diffuse texture with visible underpainting. Strong planes, sculpted volumes, dry-brush texture on hair and fabric.
+
+Lighting: soft directional light from upper left, clean highlights, clear light/shadow separation — gentle but not flat.
+
+Coloring: clean, saturated, vibrant, no photorealism — period-accurate dye colors that match the character's wealth and station (see Attire), not a fixed palette. Keep skin cool-toned against whatever the clothing's colors are.
+
+Background: solid plain light gray, no scenery, no objects, no gradients, no vignette, no border — fills the entire square frame to all four edges.
+
+Resolution: 2k. Aspect ratio: 1:1.

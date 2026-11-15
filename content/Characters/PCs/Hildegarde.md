@@ -132,3 +132,10 @@ Hildegarde has lived on the streets of Middenheim all her life. She knows no oth
 - Defended [[Bella Sardi]] against Berin's interrogation ("you were a lot more magnanimous with Ganav")
 - Staked out the Physicians' Guild with Ganav and spotted Buchner and Valera going in. *(Her player lost the connection about an hour in; she travelled with the party but was not actively played afterwards.)*
 - At the manor, the Count kissed her wrist with a Bretonnian *"Enchanté, mademoiselle"*; her height and braids defeated the ladies' maid
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- Back at the table after losing the connection in Session 45. Told the catacomb story at the banquet; showed [[Gero von Krantz]] her were-rabbit's foot
+- Asked [[Father Reinprecht Teschitz]] whether one god would include the Ruinous Powers, and was called a harlot; the Count silenced him
+- **Showed Stradovski's portrait to the table** and led the questioning that placed him on the road to [[Grenzburg]]
+- Talked with [[Laura Truchsess]] about scars and her family; asked [[Steffan Truchsess]] about von Kolditz and the roads to Kislev
+- **Accepted the Count's favour** as "Madam Bounty Hunter": deliver [[Pankratz Zucker]] for the bounty

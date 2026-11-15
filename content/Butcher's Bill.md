@@ -1,14 +1,14 @@
 ---
 type: reference
 tags: [reference, scoreboard]
-sessions_covered: "01–45"
-last_updated: "[[Session 45 - This Is a Twofer|Session 45]]"
+sessions_covered: "01–46"
+last_updated: "[[Session 46 - Faith, Gunpowder and Steel|Session 46]]"
 ---
 
 # Butcher's Bill
 
 A running tally of everything the party and its allies have killed, wounded, or taken
-alive. Covers **Sessions 01–45** (17 Nachexen – 19 Jahrdrung, 2512). *Sessions 43, 44 and 45 had no kills.*
+alive. Covers **Sessions 01–46** (17 Nachexen – 19 Jahrdrung, 2512). *Sessions 43, 44, 45 and 46 had no kills.*
 
 > [!note] Two tiers of sourcing
 > **Sessions 23, 25, 27, 28, 36, 37, 38, 39, and 40** — the densest road-war, docks and
@@ -318,3 +318,6 @@ No one was killed and no combat took place in [[Session 44 - Not Today, Unfortun
 
 ## [[Session 45 - This Is a Twofer|Session 45]] — no kills, no fights
 No one was killed and no combat took place in [[Session 45 - This Is a Twofer|Session 45]] (from the transcript). The party hired [[Bella Sardi]], questioned [[Dr Mihai Buchner]] and travelled from Wolfenburg to [[Levudaldorf]]. *(The two bodies at the Physicians' Guild autopsy were [[The Paired Killings|someone else's work]].)*
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]] — no kills, no fights
+No one was killed and no combat took place in [[Session 46 - Faith, Gunpowder and Steel|Session 46]] (from the transcript): the whole session was the Count's banquet at [[Levudaldorf]]. The party agreed to escort the Count's prisoner, [[Pankratz Zucker]]; he was captured by the Count's people, not the party, so he is not counted here.

@@ -21,14 +21,15 @@ The seat of a **manor** whose servant came to [[Jaie Schraeder]]'s house to coll
 - A manor, home to someone "of note, somebody important", whom Stradovski and Schraeder were to meet
 
 ## Notable NPCs
-- [[Count Konstantin von Pirkheimer]], lord of the manor
+- [[Count Konstantin von Pirkheimer]], lord of the manor, and his household (see [[Session 46 - Faith, Gunpowder and Steel|Session 46]])
+- [[Father Reinprecht Teschitz]], the blind village priest
 - An unnamed **manor servant** who came to Schraeder's house
 - The "somebody of note" at the manor *(unnamed)*
 
 ## Connected Locations
 - [[Wolfenburg]] — where Stradovski and Schraeder set out from; about two days' travel west
 - [[Forest Inn (Brein Kloff)|Forest Inn]] — a day west
-- Grenzburg — a manned border outpost further east
+- [[Grenzburg]] — a manned border town about three days east
 
 ## History
 - **[[Session 43 - A Mighty Gift|Session 43]]:** [[Gerd Breytenbach|Gerd]] says Stradovski and Schraeder left for Levudaldorf the day after the messenger came, about six days before the session
@@ -39,3 +40,10 @@ The seat of a **manor** whose servant came to [[Jaie Schraeder]]'s house to coll
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - The party arrived about three in the afternoon, two days out of Wolfenburg, with [[Dr. von Bora|von Bora]]'s caravan
 - Went up to the manor as von Bora's entourage, holding the warrant in reserve, and were received by [[Count Konstantin von Pirkheimer]], who hinted at a favour and invited them to dinner
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- **The banquet** at the manor: eight courses, a quartet of violas, and nearly a score at table (see the session note for the guests)
+- **The drawing room:** a cabinet of curiosities (a stuffed owl, a skull, crystals, a giant trilobite fossil) and an **orrery** with Morrslieb on a double pendulum; boar spears from the time of Magnus the Pious and great boar tusks over the fireplace; a portrait of an ancestor who lost an eye at Praag; the Count's old hound Graf
+- **[[Professor Udo Stradovski|Stradovski]] stayed here** with [[Jaie Schraeder]] from the evening of the 32nd Nachexen; he bought a horse **in the town** and rode east for [[Grenzburg]] on 2 Jahrdrung
+- The village priest is [[Father Reinprecht Teschitz]]
+- The Count holds a prisoner, [[Pankratz Zucker]], captured at his sister's house in the village

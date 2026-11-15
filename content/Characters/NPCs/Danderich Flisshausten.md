@@ -88,8 +88,13 @@ Formal, methodical, and proud of his noble lineage. Forceful about his authority
 - [[Session 27 - Fight!]]
 - [[Session 28 - A Knight to Dismember]]
 - [[Session 45 - This Is a Twofer]]
+- [[Session 46 - Faith, Gunpowder and Steel]]
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - **Joined the caravan uninvited** as it left Wolfenburg, with [[Heidi Ubermann]]: "You're trying to sneak off without us... we've been monitoring your activities." The party "needs leadership, so know your place." He expected no better "from the Verenans and their lapdogs"
 - Boris told him he was welcome to stay behind and called him a bloodthirsty Sigmarite butcher; he would not be goaded
 - At [[Levudaldorf]] he declared that "the important ones" would go up to the manor and the rest find their own lodgings, handed his reins to Berin, and walked off without looking back
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- At the banquet, **told the table the party were there under false pretences**, chasing a scoundrel from Middenheim. He had already told the Count about their warrant
+- **Got on famously with [[Helmut von Pirkheimer]]**: the two share a good deal of personality

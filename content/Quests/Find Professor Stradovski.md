@@ -221,3 +221,8 @@ Locate [[Professor Udo Stradovski]] and return him to [[Middenheim]] before the 
 - **Trail confirmed at the [[Forest Inn (Brein Kloff)|Forest Inn]]:** Stradovski and [[Jaie Schraeder]] stayed the night of the **31st** and left for [[Levudaldorf]] next morning; Schraeder's body was found on the **3rd** by [[Lenz Quadt]]
 - The party **left Wolfenburg** as escorts to [[Dr. von Bora]]'s expedition east, which gives them cover and a free hand with the route
 - **At Levudaldorf**, guests of [[Count Konstantin von Pirkheimer]], patron of medical men. The party chose to **hold the warrant in reserve** and go in as von Bora's entourage
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- **Confirmed at the manor.** The doctors at [[Count Konstantin von Pirkheimer|the Count]]'s table recognised his portrait. The Count's coach brought him and [[Jaie Schraeder]] to [[Levudaldorf]] (overnight at the Forest Inn on the 31st; arrived the evening of the 32nd Nachexen)
+- **Schraeder left for Wolfenburg on 1 Jahrdrung.** Stradovski stayed one more day, **bought a horse in the town and rode east alone on 2 Jahrdrung**, with a satchel, a doctor's bag and a bedroll, telling the stable owner he was bound for **[[Grenzburg]]** (about three days) on the Kislev border
+- The party reckons it is now more than two weeks behind him. Questions: is there a faster route, perhaps by river? (the GM is checking) Grenzburg bans maps of the town ([[Steffan Truchsess]])

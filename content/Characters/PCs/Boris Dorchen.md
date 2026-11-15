@@ -117,3 +117,7 @@ Comes from the Drakwald forests, where he hunted dangerous creatures. His father
 - Told [[Danderich Flisshausten|Danderich]] he was welcome to stay behind; thought the Middenheim airship was a dragon
 - At the manor, dismissed the Count's rare-bow collection as "all for show": dusty and unstrung. The Count noticed his hunter's eye and Drakwald accent
 - Wants to find and train an animal (a dog or similar) during the next travel section
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- Passed for a gentleman at the banquet by copying his neighbours; ate the pike that [[Dr Brigid Laubrich]] warned him about
+- **Told the were-rabbit story** to applause; promised an introduction to the Count's huntsmaster; talked boar spears and hounds with the Count and offered to show his were-rabbit-fur cloak

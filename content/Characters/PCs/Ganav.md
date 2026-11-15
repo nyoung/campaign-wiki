@@ -93,3 +93,9 @@ He explicitly denies that he was the one who shot [[Pilpoul Ivri|Pilpoul]].
 - Staked out the Physicians' Guild with Hildegarde; at [[The Morgue (Wolfenburg)|The Morgue]] pressed [[Dr Mihai Buchner]] hard on his supposed discomfort at the orphanage (a misread: Buchner was simply bored)
 - Wanted a horse but a riding horse costs 15 crowns; still rides with Mungo's wagon
 - The Count squinted at "Hawkeye" and said nothing; Ganav joked that he also collects "bows"
+
+## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
+- As "Hawkeye", told the table he once dreamed of a medical career; raised chaos creatures that feed on the living and possible rejuvenation, which the Count called unfit for mixed company
+- Argued theology quietly with [[Father Reinprecht Teschitz]]; questioned [[Dr Sepp Hoger]] about his textbook
+- Had his skull measured by [[Dr Dagmar Raab]], who predicts he will be bald within two years, and was kicked in the shin over a pun
+- Learned (background) that [[Pankratz Zucker]] is of the Howling Ones' traditionalist arm, not the band Ganav rode with, and will not know him

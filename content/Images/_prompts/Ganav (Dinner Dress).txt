@@ -1,0 +1,21 @@
+REFERENCE IMAGE: the attached image is this exact character's existing portrait. Keep the SAME person — identical face shape, features, eye colour, skin tone, apparent age and hair colour — so they are instantly recognisable. Change ONLY grooming, clothing and pose: they are now bathed, groomed and dressed for a formal candlelit dinner at a provincial Count's manor in Ostland. No armour, no weapons except where stated, no packs or gear.
+
+Square 1:1 character concept portrait, plain light gray background. Three-quarter view from mid-thigh up, figure centered in frame, head near the top edge with a small margin, full upper body, arms, hands, and hips visible. NOT a head-and-shoulders close-up and NOT a full-body shot. wary and unimpressed, clearly uncomfortable in finery, eyes slightly narrowed, looking directly at viewer.
+
+Subject: a weathered human man of indeterminate age (somewhere in his late thirties), the same hard face as the reference, a former forest outlaw now a field surgeon, scrubbed clean and visibly out of his element. standing a little stiffly, arms folded across his chest, weight on his back foot.
+
+Face: fair, cool-toned skin with outdoor weathering and fine lines, dark watchful eyes under a heavy brow, his beard washed, combed and trimmed short and neat along the jaw. Subtle anatomical asymmetry and clean linework.
+
+Hair: dark brown shoulder-length hair washed and combed back, tied at the nape; no hat.
+
+Attire: practical late-16th-century respectable professional's formal clothing, rendered as clean shapes. a sober but well-made charcoal-grey fine wool doublet with pewter buttons, modest slashing at the upper sleeves showing muted ox-blood red wool, a clean white linen shirt collar, a dark brown leather belt with a small surgeon's roll tucked in, and a small embroidered hawk-and-eye device on the left shoulder. His bronze pendant from the reference hangs at his throat. Believable historical textiles with visible stitching — fabric quality, tailoring, and condition (patched and worn vs. crisp and well-made) follow the character's actual wealth and station, not a default.
+
+Style: High-detail illustrative realism with clean contours. Matte, diffuse texture with visible underpainting. Strong planes, sculpted volumes, dry-brush texture on hair and fabric.
+
+Lighting: soft directional light from upper left, clean highlights, clear light/shadow separation — gentle but not flat.
+
+Coloring: clean, saturated, vibrant, no photorealism — period-accurate dye colors that match the character's wealth and station (see Attire), not a fixed palette. Keep skin cool-toned against whatever the clothing's colors are.
+
+Background: solid plain light gray, no scenery, no objects, no gradients, no vignette, no border — fills the entire square frame to all four edges.
+
+Resolution: 2k. Aspect ratio: 1:1.

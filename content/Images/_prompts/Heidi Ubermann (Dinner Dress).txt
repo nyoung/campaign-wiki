@@ -1,0 +1,21 @@
+REFERENCE IMAGES: the FIRST attached image is this exact character's existing portrait (use it for her face and likeness). The SECOND attached image is a previous dinner-dress draft: keep its gown, colours, brooch, hairstyle, pose and facial expression closely, but CHANGE HER BUILD as described below. Keep the SAME person — identical face shape, features, eye colour, skin tone, apparent age and hair colour — so they are instantly recognisable. Change ONLY grooming, clothing and pose: they are now bathed, groomed and dressed for a formal candlelit dinner at a provincial Count's manor in Ostland. No armour, no weapons except where stated, no packs or gear.
+
+Square 1:1 character concept portrait, plain light gray background. Three-quarter view from mid-thigh up, figure centered in frame, head near the top edge with a small margin, full upper body, arms, hands, and hips visible. NOT a head-and-shoulders close-up and NOT a full-body shot. composed and level-headed, a guarded, faintly sceptical look, looking directly at viewer.
+
+Subject: a stout, big-framed, powerfully muscular human woman knight — broad shoulders, thick strong arms, a wide sturdy back and waist, solid and athletic rather than fat, built like someone who has worn plate and swung a sword for twenty years — of the Ordo Sancti Inquisita in her mid-thirties, the same face as the reference, wearing a gown with the bearing of someone more used to mail. standing straight, hands folded in front of her, shoulders squared.
+
+Face: fair, cool-toned skin with a light flush, steady blue-grey eyes, strong jaw, no makeup. Subtle anatomical asymmetry and clean linework.
+
+Hair: golden-blonde hair dressed in the same braided crown around her head as the reference, woven with a thin crimson ribbon, neat and tight.
+
+Attire: practical late-16th-century minor gentry's formal clothing, rendered as clean shapes. a floor-length gown of deep madder-crimson wool-velvet (echoing her red coat in the reference) with a fitted bodice, a high-necked white linen partlet with a small standing collar, the upper sleeves puffed and slashed to show cream silk, restrained gold braid at the neckline and cuffs, a plain black leather girdle, and a small gold twin-tailed comet of Sigmar brooch at the breast. The gown is tailored to her broad, muscular frame and fits snugly across the shoulders and upper arms. Good quality but modest — less showy than her superior. Believable historical textiles with visible stitching — fabric quality, tailoring, and condition (patched and worn vs. crisp and well-made) follow the character's actual wealth and station, not a default.
+
+Style: High-detail illustrative realism with clean contours. Matte, diffuse texture with visible underpainting. Strong planes, sculpted volumes, dry-brush texture on hair and fabric.
+
+Lighting: soft directional light from upper left, clean highlights, clear light/shadow separation — gentle but not flat.
+
+Coloring: clean, saturated, vibrant, no photorealism — period-accurate dye colors that match the character's wealth and station (see Attire), not a fixed palette. Keep skin cool-toned against whatever the clothing's colors are.
+
+Background: solid plain light gray, no scenery, no objects, no gradients, no vignette, no border — fills the entire square frame to all four edges.
+
+Resolution: 2k. Aspect ratio: 1:1.
