@@ -106,6 +106,7 @@ Not yet encountered. Finding him is the objective of [[Find Professor Stradovski
 - [[Session 17 - Asper-ated]] *(passage through Pewter Merchant confirmed)*
 - [[Session 18 - The Hemp Merchant]] *(passage through Hemp Merchant on 16th Nachexen confirmed)*
 - [[Session 33 - Plot Twist]] *(twisted Shallya shrine, matching one at the Temple of the All Gods, recalled from his private office)*
+- [[Session 47 - The Hand That Feeds It]]
 
 ## Session 37 — Especially the Hugs
 - **🔴 His escape route is now confirmed end to end**, from [[Elfrieda Teuschel]]'s own mouth under interrogation: she **helped him escape [[Beeckerhoven]]**, **connected him with [[Klaus von Kolditz|Von Kolditz]] in [[Ferlangen]]**, and **arranged his passage on to [[Wolfenburg]]**
@@ -132,3 +133,9 @@ Not yet encountered. Finding him is the objective of [[Find Professor Stradovski
 - **A poor guest:** stayed in his room, came out only for dinner, barely spoke, and snorted at every medical discussion without explaining himself ([[Professor Axel Lommel]], [[Professor Gustav Kozinstev]]). Laughed at [[Dr Dagmar Raab]]'s questions about baldness; Raab notes he has lost much of his hair
 - **Left alone, heading east:** bought a horse in Levudaldorf and rode off on the morning of **2 Jahrdrung** with a satchel, a doctor's bag and a bedroll, telling the stable owner he was bound for **[[Grenzburg]]** on the Kislev border
 - The Count now calls him a cad
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- **He wants to research lycanthropy** as some kind of cure-all, and asked [[Count Konstantin von Pirkheimer|the Count]] for money and equipment; he also offered his services to the Count's court and to the templars. The Count believes he thinks there is **a source of lycanthropy at the border or in Kislev**
+- **At the manor (his valet):** guarded a large satchel no one could touch, kept the key to his locked room, made his own bed and left no trace; spent half an hour with the Count in his study on the second evening; asked for the horse seller
+- **The coach (the coachman):** collected from a residence in Wolfenburg; annoyed with [[Jaie Schraeder]] throughout; kept an arm over his satchel "like a hen watching over her eggs"
+- **Departure (town stables):** a stout travelling horse, saddle and tack, about **eight days' provisions**, paid in **newly minted Nordland coins**; the horse has the standard Levudaldorf brand. He rode east alone

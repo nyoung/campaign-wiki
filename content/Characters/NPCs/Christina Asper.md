@@ -128,6 +128,7 @@ On the road to the [[Pewter Merchant]], she allowed [[Pilpoul Ivri|Pilpoul]] to 
 - [[Session 30 - Hanging Judge]] *(caught in secret signals; tracked to the Witch Hunters Guild)*
 - [[Session 36 - Most Discreet Ambush Ever]] *(named as the intended recipient of Teuschel; present at the docks — see the unattributed betrayal)*
 - [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan]] *(agreed to the plan; token for Hilde)*
+- [[Session 47 - The Hand That Feeds It]]
 
 ## Session 37 — Especially the Hugs
 - **Vouched for the party at the [[Wolfenburg Courthouse]].** Named by [[Hildegarde]] as a corroborating witness, she arrived within half an hour with [[Lucas Pollack]], spoke privately with [[Captain Crais]], and the party was released
@@ -159,3 +160,6 @@ On the road to the [[Pewter Merchant]], she allowed [[Pilpoul Ivri|Pilpoul]] to 
 
 ## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
 - At the manor, **seized the Count's orrery and stopped it**: its double pendulum mimics Morrslieb's chaotic motion, and "chaotic motion of this sort is not to be trifled with". The Count, smiling wryly, said he had forgotten he had a Solkanite guest
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- The Count's parting handshake with her lingered

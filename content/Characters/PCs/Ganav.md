@@ -99,3 +99,7 @@ He explicitly denies that he was the one who shot [[Pilpoul Ivri|Pilpoul]].
 - Argued theology quietly with [[Father Reinprecht Teschitz]]; questioned [[Dr Sepp Hoger]] about his textbook
 - Had his skull measured by [[Dr Dagmar Raab]], who predicts he will be bald within two years, and was kicked in the shin over a pun
 - Learned (background) that [[Pankratz Zucker]] is of the Howling Ones' traditionalist arm, not the band Ganav rode with, and will not know him
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- *Player absent; Ganav travels with the party.* His question about the Count's daughters was answered: they are about 48 and 25, and the Count is pushing 80
+- [[Pankratz Zucker]] kept glancing at him warily; Hildegarde vouched that he was forced to serve Astrid's band as a field surgeon and is free of it

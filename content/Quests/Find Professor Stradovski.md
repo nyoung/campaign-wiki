@@ -226,3 +226,8 @@ Locate [[Professor Udo Stradovski]] and return him to [[Middenheim]] before the 
 - **Confirmed at the manor.** The doctors at [[Count Konstantin von Pirkheimer|the Count]]'s table recognised his portrait. The Count's coach brought him and [[Jaie Schraeder]] to [[Levudaldorf]] (overnight at the Forest Inn on the 31st; arrived the evening of the 32nd Nachexen)
 - **Schraeder left for Wolfenburg on 1 Jahrdrung.** Stradovski stayed one more day, **bought a horse in the town and rode east alone on 2 Jahrdrung**, with a satchel, a doctor's bag and a bedroll, telling the stable owner he was bound for **[[Grenzburg]]** (about three days) on the Kislev border
 - The party reckons it is now more than two weeks behind him. Questions: is there a faster route, perhaps by river? (the GM is checking) Grenzburg bans maps of the town ([[Steffan Truchsess]])
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- **Motive:** Stradovski asked the Count to fund research into **lycanthropy** as a cure-all, and believes its source lies **at the border or in Kislev**
+- His valet, coachman and the town stables: a guarded satchel, a locked room, friction with Schraeder, and a stout horse with eight days' provisions bought with **newly minted Nordland coins**
+- The party has set out east on the plank road toward [[Grenzburg]], with a letter of introduction to its Grand Master

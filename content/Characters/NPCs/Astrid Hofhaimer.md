@@ -66,3 +66,8 @@ Cold, contemptuous, and entirely in control. She dismissed every overture [[Beri
 - [[Session 27 - Fight!]]
 - [[Session 28 - A Knight to Dismember]] *(transformation witnessed; escaped healing)*
 - [[Session 32 - A Tooth For a Tooth]] *(directly confronted Hildegarde in Wolfenburg, reclaimed the wolf's fang)*
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- **[[Pankratz Zucker]]**: she is a **lapou**, a chaotic werewolf of the god of murder, and leads the bandits who borrow the Howling Ones' name; they kill the true cult too. He has heard lapou can't heal wounds from silver projectiles. See [[Lycanthropy]]
+- Hildegarde told Zucker that Astrid has named her next on her list

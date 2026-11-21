@@ -151,3 +151,9 @@ Berin's background spans two careers that sit in unusual harmony: horse trader a
 - Played the junior student, taking notes and showing his medical primer to [[Dr Sepp Hoger]]; asked [[Cornelius Blacher]] to examine the brew that knocked out Hoffman
 - Showed [[Laura Truchsess]] his sketches of the [[Temple to Liadriel|Temple of Liadriel]]; talked trade with [[Steffan Truchsess]] and learned of his distrust of von Kolditz
 - Swore by Myrmidia that [[Pankratz Zucker]] would come to no harm before justice
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Saw [[Cornelius Blacher]]'s laboratory and library, and found the concentrating process that Stradovski's apparatus used
+- His Intuition flagged something off about **[[Dahlbert Lochner]]**
+- Visited [[Father Reinprecht Teschitz]] at the Temple of Sigmar and received a **symbol of Sigmar**; learned of the Sisters of Sigmar's rest stops and the god of murder's symbol on captured beastmen
+- Had the guards let [[Pankratz Zucker]] wash; talked Taal and the Howling Ones with him on the road

@@ -40,3 +40,9 @@ A plague hospice in Nordland, feared by locals. The road to Seuchenshof has been
 - They are **harvesting active disease strains from the infected**
 - **🔴 And when natural samples are insufficient, they deliberately infect people to create larger ones.** [[Hildegarde]]'s response: *"That's absolutely horrifying."*
 - This is the **clearest evidence the party has yet obtained** of what the Medical Union actually does
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- **[[Dahlbert Lochner]]**, a physician's apprentice there, describes it as a **Shallyan hospice** overwhelmed with the sick: fifty patients to every worker, buildings assigned to different diseases, admissions tripled in six months, from as far as Wolfenburg, Salzenmund and Middenheim
+- The surrounding people attack and drive back even those who recover; getting out takes a dangerous, roundabout route
+- Its **Garden of Mórr** is growing to massive proportions
+- It is short of Shallyan priests and aspirants; the Count has promised supplies

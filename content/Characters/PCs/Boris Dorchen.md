@@ -121,3 +121,10 @@ Comes from the Drakwald forests, where he hunted dangerous creatures. His father
 ## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
 - Passed for a gentleman at the banquet by copying his neighbours; ate the pike that [[Dr Brigid Laubrich]] warned him about
 - **Told the were-rabbit story** to applause; promised an introduction to the Count's huntsmaster; talked boar spears and hounds with the Count and offered to show his were-rabbit-fur cloak
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Fascinated by the manor's bell-pull until a servant took it away
+- Questioned Stradovski's valet with Hildegarde; read no guile in the Count; **noticed von Bora stiffen** at the talk of lycanthropy
+- **Saw a pigeon with a red ribbon on its leg** flying east from Levudaldorf and let it go
+- **Met [[Wendel Grauhaupt]]**, the Verderer: read the **beastman tracks** shadowing a group of deer, put an arrow in a birch at fifty yards, and was given a **half-wild wolf-dog** to train. If he brings it back more agreeable, Grauhaupt will take him on as an **apprentice** and teach him to track. Received a **[[Verderer's Hunting Warrant]]**. The dog has no settled name (he suggested "Hilda")
+- Lingering fever from his infection; Dr Laubrich prescribed herbs and ginger tea with honey

@@ -41,6 +41,7 @@ A doctor of spirituality (not medicine) from the University of Altdorf, seeking 
 - [[Session 30 - Hanging Judge]]
 - [[Session 45 - This Is a Twofer]]
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - **Hired the party.** Berin, Boris and [[Bella Sardi]] called at his manor house; he had found no other guards and was glad of the extra sword. He wants to reach at least the **Kislev border** to compare the beliefs, stories and customs of the peoples there
@@ -50,3 +51,7 @@ A doctor of spirituality (not medicine) from the University of Altdorf, seeking 
 
 ## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
 - The Count introduced the party at the banquet as von Bora's entourage. When Danderich exposed the party's purpose, von Bora said he had told the Count from the start why he was travelling this way
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- **Stiffened when the Count spoke of lycanthropy** in the courtyard, while pretending to inspect something in a corner (Boris noticed). The first reaction to anything the party has seen from him
+- Rejoined the group at the end of breakfast and travels on east with the party

@@ -36,3 +36,9 @@ Hardened to ridicule; ignores the scoffing of her colleagues.
 
 ## Appearances
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- At breakfast with Lommel, working on notes: "it feels like we're never left alone with our notes in this place" as a servant lingered
+- Had heard of no disease coming west from Kislev; pitched her coordinated disease-records programme ("if only they started my public record of disease")
+- Treated Boris's lingering fever with herbs and ginger tea with honey

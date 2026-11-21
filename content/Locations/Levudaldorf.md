@@ -47,3 +47,11 @@ The seat of a **manor** whose servant came to [[Jaie Schraeder]]'s house to coll
 - **[[Professor Udo Stradovski|Stradovski]] stayed here** with [[Jaie Schraeder]] from the evening of the 32nd Nachexen; he bought a horse **in the town** and rode east for [[Grenzburg]] on 2 Jahrdrung
 - The village priest is [[Father Reinprecht Teschitz]]
 - The Count holds a prisoner, [[Pankratz Zucker]], captured at his sister's house in the village
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- **The manor:** private guest rooms with bell-pulls to the servants' hall; a sunroom for breakfast; [[Cornelius Blacher]]'s laboratory and library; half-basement cells off the courtyard
+- **The Temple of Sigmar**, a small temple in a plaza at the foot of the hill: [[Father Reinprecht Teschitz]]'s
+- **The town stables:** where Stradovski bought his horse; the standard Levudaldorf brand
+- East of town the road becomes **rotting planks over deep mud**; [[Wendel Grauhaupt]]'s lodge is a few miles east
+- A pigeon with a red ribbon flew east from the town as the party left
+- The manor's napkins are embroidered with **the symbol from Hildegarde's mother's pendant** *(GM addition after the session)*

@@ -1,14 +1,14 @@
 ---
 type: reference
 tags: [reference, scoreboard]
-sessions_covered: "01–46"
-last_updated: "[[Session 46 - Faith, Gunpowder and Steel|Session 46]]"
+sessions_covered: "01–47"
+last_updated: "[[Session 47 - The Hand That Feeds It|Session 47]]"
 ---
 
 # Butcher's Bill
 
 A running tally of everything the party and its allies have killed, wounded, or taken
-alive. Covers **Sessions 01–46** (17 Nachexen – 19 Jahrdrung, 2512). *Sessions 43, 44, 45 and 46 had no kills.*
+alive. Covers **Sessions 01–47** (17 Nachexen – 20 Jahrdrung, 2512). *Sessions 43, 44, 45, 46 and 47 had no kills.*
 
 > [!note] Two tiers of sourcing
 > **Sessions 23, 25, 27, 28, 36, 37, 38, 39, and 40** — the densest road-war, docks and
@@ -321,3 +321,6 @@ No one was killed and no combat took place in [[Session 45 - This Is a Twofer|Se
 
 ## [[Session 46 - Faith, Gunpowder and Steel|Session 46]] — no kills, no fights
 No one was killed and no combat took place in [[Session 46 - Faith, Gunpowder and Steel|Session 46]] (from the transcript): the whole session was the Count's banquet at [[Levudaldorf]]. The party agreed to escort the Count's prisoner, [[Pankratz Zucker]]; he was captured by the Count's people, not the party, so he is not counted here.
+
+## [[Session 47 - The Hand That Feeds It|Session 47]] — no kills, no fights
+No one was killed and no combat took place in [[Session 47 - The Hand That Feeds It|Session 47]] (from the transcript): the party questioned the Count's household at [[Levudaldorf]], took custody of [[Pankratz Zucker]] and set out east. Boris read beastman tracks at [[Wendel Grauhaupt]]'s lodge, and let a messenger pigeon fly rather than shoot it.

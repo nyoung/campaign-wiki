@@ -44,3 +44,7 @@ The exact nature of Melmoth's cult affiliation is unclear. The tome *Tenebris Ge
 ## Appearances
 - [[Session 15 - Stradovski's Guide to Selling Out Your Friends]]
 - [[Session 16 - Plus ça change]] (referenced)
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Berin described the glyphs on his gear to [[Father Reinprecht Teschitz]], who said the symbol is turning up on captured beastmen in Ostland

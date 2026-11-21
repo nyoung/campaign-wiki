@@ -47,3 +47,6 @@ A heavily fortified inn on a hilltop, built to withstand a siege. Sturdy walls, 
 ## Notes
 - [[Professor Udo Stradovski|Stradovski]]'s ability to negotiate release from the Forest Inn by sacrificing a companion and trading ghoul knowledge reveals the depth of his esoteric learning — and his ruthlessness
 - The Seuchenbuch ([[Professor Udo Stradovski|Stradovski]]'s Plague Book) likely informed his knowledge of ghouls and related creatures
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- The Ulrican party stayed on here to clear the ghouls and take control of the inn and its farms; [[Danderich Flisshausten|Danderich]] lost a man to the ghouls and left (told by Heidi)

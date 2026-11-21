@@ -39,3 +39,7 @@ Friendly and curious; unlike her brother, no snob.
 
 ## Appearances
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- She is about 25 (asked on Ganav's behalf), the Count's daughter from late in his life

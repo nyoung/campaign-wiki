@@ -36,3 +36,7 @@ A snob. Looked bored through most of the dinner, and visibly disliked sharing th
 
 ## Appearances
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Has struck up a friendship with [[Danderich Flisshausten|Danderich]]

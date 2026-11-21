@@ -38,6 +38,7 @@ Gracious and knowledgeable; speaks several languages (with a heavy accent) and k
 ## Appearances
 - [[Session 45 - This Is a Twofer]]
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
 
 ## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
 - **Hosted the banquet** and introduced the table: his heir [[Helmut von Pirkheimer]]; his daughters [[Adolpha von Krantz]] (co-host) and [[Laura Truchsess]] and their husbands [[Baron Achatius von Krantz]] and [[Steffan Truchsess]]; grandson [[Gero von Krantz]]; the physicians [[Dr Brigid Laubrich]], [[Professor Dirk Ekman]], [[Dr Sepp Hoger]], [[Dr Dagmar Raab]], [[Professor Axel Lommel]] and [[Professor Gustav Kozinstev]]; his alchemist [[Cornelius Blacher]]; and the village priest [[Father Reinprecht Teschitz]]
@@ -48,3 +49,11 @@ Gracious and knowledgeable; speaks several languages (with a heavy accent) and k
 - In the drawing room: tender with his old hound **Graf**; showed Berin an orrery tracking **Morrslieb** until [[Christina Asper|Asper]] stopped it ("I forgot we had a Solkanite"); told Boris how his father killed a great boar with a spear in the autumn of '92
 - **The favour:** with Helmut, asked the party to escort the captured Howling One **[[Pankratz Zucker]]** to Wolfenburg or [[Grenzburg]] and keep the bounty ([[Deliver Pankratz Zucker]]). He says a group of Howling Ones is active on the road north of Levudaldorf, whatever the Wolfenburg Watch says
 - His wife died ten years ago; the family gathered for the anniversary
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Gave the party private rooms and had their clothes cleaned and mended overnight; allowed them to question his servants
+- **Told the party what he had held back:** [[Professor Udo Stradovski|Stradovski]] asked him for money and equipment to **research lycanthropy**, which he believes he can turn into some kind of **cure-all**, and offered his services to the Count's court and to the templars. The Count refused, thinking him "peculiar but harmless"; he sensed Stradovski believed there is **a source of lycanthropy at the border or in Kislev**. Stradovski spent about half an hour with him in his study on his second evening
+- Gave the party a sealed **[[Letter of Introduction to the Grand Master of Grenzburg]]**; he has no contacts in Kislev
+- Boris read no guile in him. His parting handshakes lingered a little too long with every woman in the party
+- He is **pushing 80**, and ages remarkably well; his daughters are about 48 and 25
+- He mentors [[Dahlbert Lochner]], and sent word to his Verderer [[Wendel Grauhaupt]] that Boris wished to meet him

@@ -39,6 +39,10 @@ Proud, touchy about her honour and loyalty, and unwilling to lean on "some young
 ## Appearances
 - [[Session 45 - This Is a Twofer]]
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
 
 ## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
 - At the Count's banquet, when he spoke of science against magic: *"They say that our noble country's greatness comes from faith, gunpowder and steel."*
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- The Count's parting handshake with her lingered

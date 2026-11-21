@@ -35,3 +35,7 @@ Holds the usual Ostland view of the north.
 
 ## Appearances
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- She is about 48 (asked on Ganav's behalf); her father is pushing 80

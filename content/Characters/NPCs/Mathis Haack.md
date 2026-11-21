@@ -43,3 +43,7 @@ Affable on the surface — he offered to share his catch with the travelers with
 ## Appearances
 - [[Session 25 - Asper and the Wolf]]
 - [[Session 26 - A Night in the Country]]
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Hildegarde named him to [[Pankratz Zucker]], who showed no sign of recognising him

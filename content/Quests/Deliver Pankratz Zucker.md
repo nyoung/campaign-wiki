@@ -25,12 +25,13 @@ The Count holds Zucker, a renegade priest of Taal and a leading Howling One, cap
 
 ## Steps / Progress
 - [x] Accept the favour ([[Session 46 - Faith, Gunpowder and Steel|Session 46]])
-- [ ] Take custody of the prisoner
+- [x] Take custody of the prisoner ([[Session 47 - The Hand That Feeds It|Session 47]])
 - [ ] Deliver him to Wolfenburg or Grenzburg
 - [ ] Collect the 20 GC bounty
 
 ## Sessions Involved
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
 
 ## Related NPCs
 - [[Count Konstantin von Pirkheimer]]
@@ -50,3 +51,8 @@ The Count holds Zucker, a renegade priest of Taal and a leading Howling One, cap
 
 ## Notes
 - **Reward: a 20 GC bounty** on delivery
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- **Custody taken** on the morning of 20 Jahrdrung; Zucker is chained in Mungo's wagon (leg irons riveted). The party is bound for **[[Grenzburg]]**, carrying the Count's [[Letter of Introduction to the Grand Master of Grenzburg|letter of introduction]]
+- Zucker expects torture and hanging at Grenzburg, and says Astrid's band (not his own cult) is the murderous one
+- Threats on the road: lapou who cross the bog at will, beastmen near Grauhaupt's lodge, and a red-ribboned pigeon flying east as the party left

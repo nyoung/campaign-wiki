@@ -46,7 +46,11 @@ Visibly resentful of [[Danderich Flisshausten]] and the institution that has ove
 - [[Session 25 - Asper and the Wolf]]
 - [[Session 26 - A Night in the Country]]
 - [[Session 45 - This Is a Twofer]]
+- [[Session 47 - The Hand That Feeds It]]
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - Rode with [[Danderich Flisshausten|Danderich]] when he attached himself to the party's caravan out of Wolfenburg
 - At [[Levudaldorf]] she was sheepish when Berin took her horse, and thanked him as **"Sir Berin"**
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Told the party how Danderich left the Ulrican party at the ghoul inn; she has no reason to protect him. Travels on east with the party

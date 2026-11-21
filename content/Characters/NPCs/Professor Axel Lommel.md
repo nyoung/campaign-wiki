@@ -34,3 +34,7 @@ Observant.
 
 ## Appearances
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- At breakfast with Laubrich, editing a manuscript; grumbled at the lingering servants. Had heard of no outbreaks near Levudaldorf

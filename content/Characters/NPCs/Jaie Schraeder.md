@@ -44,6 +44,7 @@ In [[Session 32 - A Tooth For a Tooth|Session 32]] the party examined his body d
 - Mentioned in [[Session 30 - Hanging Judge]]
 - [[Session 31 - Surgical Theater]]
 - [[Session 32 - A Tooth For a Tooth]] *(body examined at the Garden of Mórr; cause of death confirmed)*
+- [[Session 47 - The Hand That Feeds It]]
 
 ## [[Session 43 - A Mighty Gift|Session 43]]
 - **Per Gerd:** Schraeder hosted [[Professor Udo Stradovski|Stradovski]] for several days and was summoned from the Physicians' Guild when the messenger came; he then left for [[Levudaldorf]] with Stradovski and a servant from the manor. He was *outwardly polite and courteous* but nervous, and Stradovski treated him as a student
@@ -58,3 +59,6 @@ In [[Session 32 - A Tooth For a Tooth|Session 32]] the party examined his body d
 ## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
 - At [[Levudaldorf]], the Count confirmed Schraeder came with Stradovski in the manor's coach and **left for Wolfenburg on the morning of 1 Jahrdrung**, alone. [[Professor Axel Lommel]] remembered him as "that unsavory fellow"
 - The Count knew him through the Wolfenburg Physicians' Guild
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- **The coachman:** a servant fetched Schraeder to the Wolfenburg residence where Stradovski waited; he tried to stay in Stradovski's good graces, but Stradovski was annoyed with him throughout. They were not on good terms by the manor, and Schraeder **set off back to Wolfenburg on foot**, as the Count wouldn't lend him the coach

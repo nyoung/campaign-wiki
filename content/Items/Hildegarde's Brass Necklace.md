@@ -31,3 +31,6 @@ Belonged to (or came from) Hildegarde's mother. Origin unknown.
 - Hildegarde gave it to Lady Steiner in exchange for Lady Steiner agreeing to investigate Hildegarde's missing mother
 - This is a personal quest hook for [[Hildegarde]]
 - **[[Session 19 - Ferlangen|Session 19]]:** [[Pilpoul Ivri|Pilpoul]] sent a long pigeon-borne letter from the [[Hemp Merchant]] to [[Lady Steiner]] inquiring about the **provenance and heraldry** of the item; the session text refers to it as a "brass ring" rather than a necklace — possibly the same brass token under another name, possibly a continuity drift to reconcile
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- **Its symbol turned up at the Count's manor in [[Levudaldorf]]:** embroidered in the corner of a manor napkin that wrapped a slice of banquet pie Hildegarde saved for Mungo *(GM addition after the session)*. The necklace itself is still with [[Lady Steiner]]

@@ -34,3 +34,8 @@ A manned border town on the road east from [[Levudaldorf]], the last stop before
 
 ## Notes
 - The Count assumed Stradovski had business in Kislev, since Grenzburg is no destination for anyone but the garrison
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- [[Count Konstantin von Pirkheimer|The Count]] has dealings with its **Grand Master** and gave the party a sealed [[Letter of Introduction to the Grand Master of Grenzburg|letter of introduction]]
+- The **Sisters of Sigmar** keep rest stops along the road there ([[Father Reinprecht Teschitz|Teschitz]])
+- [[Pankratz Zucker]] expects to be tortured and hanged from the balustrade there

@@ -139,3 +139,9 @@ Hildegarde has lived on the streets of Middenheim all her life. She knows no oth
 - **Showed Stradovski's portrait to the table** and led the questioning that placed him on the road to [[Grenzburg]]
 - Talked with [[Laura Truchsess]] about scars and her family; asked [[Steffan Truchsess]] about von Kolditz and the roads to Kislev
 - **Accepted the Count's favour** as "Madam Bounty Hunter": deliver [[Pankratz Zucker]] for the bounty
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Got the Count's leave to question the servants and led the questioning of Stradovski's valet and coachman
+- Took custody of [[Pankratz Zucker]]: knelt at his cell and promised him safe passage to justice. On the road she vouched for Ganav and told Zucker Astrid has named her next
+- Had a slice of banquet pie wrapped for Mungo
+- **The napkin** *(GM addition after the session)*: the manor napkin wrapping Mungo's pie is embroidered with **the symbol from her mother's pendant** ([[Hildegarde's Brass Necklace]]). The first trace of her mother's symbol since Session 02

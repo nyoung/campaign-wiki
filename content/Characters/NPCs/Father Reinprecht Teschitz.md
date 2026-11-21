@@ -37,3 +37,12 @@ Fanatical and quick to anger.
 
 ## Appearances
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Escorted home by a guard after the banquet. Berin found him in the small **Temple of Sigmar** at the foot of the hill, rehearsing a sermon
+- **Zucker's sister is one of his followers**; she turned her brother in once she understood the Howling Ones were in league with chaotic werewolves of "the god of murder"
+- On [[Lycanthropy]]: some kinds, tied to Taal or Ulric, are tolerated in places, never by Sigmarites; the Howling Ones are tied to the evil kind
+- Recognised the symbol from [[Melmoth]]'s gear: it is turning up **tattooed or painted on captured beastmen**, and werewolves tied to it have recently moved into this part of Ostland. Didn't know the hooded androgynous figure or the Kislevite ox-and-howling-wolf icon
+- The **Sisters of Sigmar** keep rest stops on the road to [[Grenzburg]]. Gave Berin a **symbol of Sigmar** for protection
+- Stood behind Zucker's sister as the party drove the prisoner out of town. Zucker says Teschitz has brainwashed her

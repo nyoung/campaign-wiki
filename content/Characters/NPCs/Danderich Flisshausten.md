@@ -89,6 +89,7 @@ Formal, methodical, and proud of his noble lineage. Forceful about his authority
 - [[Session 28 - A Knight to Dismember]]
 - [[Session 45 - This Is a Twofer]]
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - **Joined the caravan uninvited** as it left Wolfenburg, with [[Heidi Ubermann]]: "You're trying to sneak off without us... we've been monitoring your activities." The party "needs leadership, so know your place." He expected no better "from the Verenans and their lapdogs"
@@ -98,3 +99,7 @@ Formal, methodical, and proud of his noble lineage. Forceful about his authority
 ## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
 - At the banquet, **told the table the party were there under false pretences**, chasing a scoundrel from Middenheim. He had already told the Count about their warrant
 - **Got on famously with [[Helmut von Pirkheimer]]**: the two share a good deal of personality
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Has been cosying up to [[Helmut von Pirkheimer|Helmut]]; travels on east with the party
+- **The Ulricans' fate** (told by Heidi): the Ulrican party stayed at the ghoul-infested [[Forest Inn]] in Nordland to clear it and take control of the inn and its farms. After losing a man to the ghouls and butting heads with them, Danderich packed up and left; the Ulricans called him a coward

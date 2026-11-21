@@ -39,3 +39,8 @@ Careful and well-informed.
 
 ## Appearances
 - [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
+
+## [[Session 47 - The Hand That Feeds It|Session 47]]
+- Road advice: don't go up the **River Urskoy** (barges take over a fortnight to tow back up); the road is terrible but faster; about a day east the forest becomes a **bog** with a road of planks and boards; **don't leave the road**; the forests are full of beastmen; the **Sisters of Sigmar** maintain the roads
+- Has never met cannibals, he says (Boris pretended to nibble his arm)
