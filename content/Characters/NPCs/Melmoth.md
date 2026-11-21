@@ -47,4 +47,4 @@ The exact nature of Melmoth's cult affiliation is unclear. The tome *Tenebris Ge
 - [[Session 47 - The Hand That Feeds It]]
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
-- Berin described the glyphs on his gear to [[Father Reinprecht Teschitz]], who said the symbol is turning up on captured beastmen in Ostland
+- Berin described the glyphs on his gear to [[Father Reinprecht Teschitz]]. Teschitz said the symbol turning up on captured beastmen in Ostland is the Blood God's *(as corrected by the GM)*

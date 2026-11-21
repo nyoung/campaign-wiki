@@ -57,7 +57,7 @@ The party met **[[Dahlbert Lochner]]**, the Count's protégé, back from the ove
 - Berin walked down the hill to the small **Temple of Sigmar** to find [[Father Reinprecht Teschitz|Father Teschitz]], who had been escorted home by a guard after dinner
 - Teschitz confirmed that **Zucker's sister is one of his followers**. She turned her brother in once she understood that the Howling Ones were in league with **chaotic werewolves** serving "the Blood God"
 - There are **different kinds of lycanthropy**. Some, associated with Taal or Ulric, are tolerated in places (by Ulricans sometimes, by Sigmarites never); the Howling Ones are tied to the evil kind
-- Berin described the glyphs on the gear of **[[Melmoth]]**, the dark priest of the ghoul inn. Teschitz recognised the symbol: it has been showing up **tattooed or painted on captured beastmen**, and the werewolves associated with it have **recently moved into this part of Ostland**
+- Berin described the glyphs on the gear of **[[Melmoth]]**, the dark priest of the ghoul inn, to see what Teschitz knew. Teschitz said the symbol showing up **tattooed or painted on captured beastmen** is **the Blood God's**, and the werewolves associated with it (Astrid's kind) have **recently moved into this part of Ostland** *(as corrected by the GM)*
 - He did not know the androgynous hooded figure or the Kislevite **ox-and-howling-wolf** icon Berin asked about
 - The **Sisters of Sigmar** have set up rest stops along the road to [[Grenzburg]]. He gave Berin a **symbol of Sigmar** for protection
 
@@ -162,6 +162,6 @@ The party met **[[Dahlbert Lochner]]**, the Count's protégé, back from the ove
 - **🔴 Dahlbert Lochner:** Berin's instinct says something is off about him
 - **🔴 The red-ribbon pigeon** flying east from Levudaldorf just after the party left. Who sent it, and to whom?
 - **🔴 Two Howling Ones:** Zucker's true cult (Biedenkopf, Murnau) versus Astrid's band, which hunts both the cult and Hildegarde
-- **🔴 Beastmen** shadowing the deer near Grauhaupt's lodge; the symbol from Melmoth's gear is turning up on captured beastmen
+- **🔴 Beastmen** shadowing the deer near Grauhaupt's lodge; Teschitz says captured beastmen bear the Blood God's symbol, the same patron as Astrid's lapou
 - **Silver:** Zucker has heard lapou can't heal wounds from silver projectiles. The party has none
 - **The venom:** whatever creature it came from, Blacher couldn't name it

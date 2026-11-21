@@ -43,6 +43,6 @@ Fanatical and quick to anger.
 - Escorted home by a guard after the banquet. Berin found him in the small **Temple of Sigmar** at the foot of the hill, rehearsing a sermon
 - **Zucker's sister is one of his followers**; she turned her brother in once she understood the Howling Ones were in league with chaotic werewolves of "the Blood God"
 - On [[Lycanthropy]]: some kinds, tied to Taal or Ulric, are tolerated in places, never by Sigmarites; the Howling Ones are tied to the evil kind
-- Recognised the symbol from [[Melmoth]]'s gear: it is turning up **tattooed or painted on captured beastmen**, and werewolves tied to it have recently moved into this part of Ostland. Didn't know the hooded androgynous figure or the Kislevite ox-and-howling-wolf icon
+- Asked about the glyphs on [[Melmoth]]'s gear, he said the symbol turning up **tattooed or painted on captured beastmen** is **the Blood God's**, and werewolves tied to it have recently moved into this part of Ostland *(as corrected by the GM)*. Didn't know the hooded androgynous figure or the Kislevite ox-and-howling-wolf icon
 - The **Sisters of Sigmar** keep rest stops on the road to [[Grenzburg]]. Gave Berin a **symbol of Sigmar** for protection
 - Stood behind Zucker's sister as the party drove the prisoner out of town. Zucker says Teschitz has brainwashed her

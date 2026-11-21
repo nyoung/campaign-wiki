@@ -19,7 +19,7 @@ There is more than one kind of werewolf in Ostland. The party has learned of two
 - **Lapou** (Zucker): chaotic **skinwalkers** of the Blood God. Astrid Hofhaimer's band is led by one
 - **Silver** (Zucker, hearsay): lapou are said to be **unable to heal wounds from silver projectiles**. Untested
 - They cross the boggy forests east of Levudaldorf as easily as travellers use the road, and strike when people are alone and vulnerable (Zucker)
-- Werewolves tied to Melmoth's symbol have **recently moved into this part of Ostland** (Teschitz)
+- Werewolves tied to the Blood God's symbol, which captured beastmen also bear, have **recently moved into this part of Ostland** (Teschitz)
 
 ## Implications / Party Relevance
 - **[[Professor Udo Stradovski|Stradovski]] wants to research lycanthropy** as some kind of cure-all, and believes there is a source of it at the border or in Kislev ([[Count Konstantin von Pirkheimer|the Count]], Session 47)
