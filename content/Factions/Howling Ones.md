@@ -58,7 +58,7 @@ Open hostile target — bounty available, no personal contact yet.
 - The Count says a group is **active on the road north of [[Levudaldorf]]**, and that the Wolfenburg Watch's public denials do not carry the full weight of truth
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
-- **[[Pankratz Zucker]]: two groups share the name.** The **true cult** keeps the old wolf and nature-spirit worship of the Ostlanders, led by **Anders Biedenkopf** and the tall priestess **Elixabet Murnau**, both **wulfen**. The **bandits** who borrow the name are led by **[[Astrid Hofhaimer]]**, a **lapou** of the god of murder; they kill the true cult as well. The Watch and road wardens treat them as one to hang them all
-- [[Father Reinprecht Teschitz]]: the Howling Ones are in league with the Ruinous Powers; werewolves tied to the god of murder's symbol have recently moved into this part of Ostland
+- **[[Pankratz Zucker]]: two groups share the name.** The **true cult** keeps the old wolf and nature-spirit worship of the Ostlanders, led by **Anders Biedenkopf** and the tall priestess **Elixabet Murnau**, both **wulfen**. The **bandits** who borrow the name are led by **[[Astrid Hofhaimer]]**, a **lapou** of the Blood God; they kill the true cult as well. The Watch and road wardens treat them as one to hang them all
+- [[Father Reinprecht Teschitz]]: the Howling Ones are in league with the Ruinous Powers; werewolves tied to Melmoth's symbol have recently moved into this part of Ostland
 - [[Dahlbert Lochner]] heard the Howling Ones had become much less of a problem on the Ferlangen–Wolfenburg road
 - See [[Lycanthropy]]

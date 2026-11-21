@@ -55,7 +55,7 @@ The party met **[[Dahlbert Lochner]]**, the Count's protégé, back from the ove
 
 ### Father Teschitz
 - Berin walked down the hill to the small **Temple of Sigmar** to find [[Father Reinprecht Teschitz|Father Teschitz]], who had been escorted home by a guard after dinner
-- Teschitz confirmed that **Zucker's sister is one of his followers**. She turned her brother in once she understood that the Howling Ones were in league with **chaotic werewolves** serving "the god of murder"
+- Teschitz confirmed that **Zucker's sister is one of his followers**. She turned her brother in once she understood that the Howling Ones were in league with **chaotic werewolves** serving "the Blood God"
 - There are **different kinds of lycanthropy**. Some, associated with Taal or Ulric, are tolerated in places (by Ulricans sometimes, by Sigmarites never); the Howling Ones are tied to the evil kind
 - Berin described the glyphs on the gear of **[[Melmoth]]**, the dark priest of the ghoul inn. Teschitz recognised the symbol: it has been showing up **tattooed or painted on captured beastmen**, and the werewolves associated with it have **recently moved into this part of Ostland**
 - He did not know the androgynous hooded figure or the Kislevite **ox-and-howling-wolf** icon Berin asked about
@@ -94,7 +94,7 @@ The party met **[[Dahlbert Lochner]]**, the Count's protégé, back from the ove
 - Zucker wears a **stag-head amulet of Taal**. Berin mentioned the old shrine of standing stones between Ferlangen and Wolfenburg; Hildegarde named [[Mathis Haack]], and Zucker showed **no recognition**
 - **Two groups call themselves the Howling Ones:**
   - **The true cult**, which keeps the old wolf and nature-spirit worship of the Ostlanders, led by **Anders Biedenkopf** and a tall priestess, **Elixabet Murnau**, both **wulfen** (the tall kind of lycanthropy): "my friends and allies"
-  - **The bandits who borrow the name**, led by **[[Astrid Hofhaimer]]**, a **lapou**, a chaotic werewolf of the god of murder. They are all about murder and violence, and they kill the true cult too
+  - **The bandits who borrow the name**, led by **[[Astrid Hofhaimer]]**, a **lapou**, a chaotic werewolf of the Blood God. They are all about murder and violence, and they kill the true cult too
   - The Watch and the road wardens find it easier to hang everyone under one banner
 - He kept glancing at [[Ganav]]. Hildegarde vouched for him: forced to serve Astrid's band as a field surgeon, and free of them now
 - He expects **no mercy at Grenzburg**: *"They will torture me for whatever information I can provide, and then they will stretch my neck from the balustrade."* He blames the priest for brainwashing his sister
@@ -154,6 +154,7 @@ The party met **[[Dahlbert Lochner]]**, the Count's protégé, back from the ove
 - The GM caught up XP for three sessions at the start; amounts not captured. Fortune points regenerated twice
 
 ## Notes / Loose Threads
+- **GM correction:** at the table, Teschitz and Zucker called Astrid's patron "the god of murder". The GM meant **the Blood God**, and these notes have been corrected to match
 - **🔴 The napkin:** the Count's household linen bears the symbol from [[Hildegarde's Brass Necklace|Hildegarde's mother's pendant]]. Why?
 - **No kills this session.** See [[Butcher's Bill]]
 - **🔴 Stradovski and lycanthropy:** he wants a "cure-all" from it and believes its source lies at the border or in Kislev

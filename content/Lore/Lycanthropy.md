@@ -11,15 +11,15 @@ tags: [lore]
 # Lycanthropy
 
 ## Summary
-There is more than one kind of werewolf in Ostland. The party has learned of two: the **wulfen**, tied to the old nature faiths and tolerated in some places, and the **lapou**, chaotic werewolves of the god of murder. [[Astrid Hofhaimer]] is a lapou.
+There is more than one kind of werewolf in Ostland. The party has learned of two: the **wulfen**, tied to the old nature faiths and tolerated in some places, and the **lapou**, chaotic werewolves of the Blood God. [[Astrid Hofhaimer]] is a lapou.
 
 ## Full Details
 - **Different kinds** ([[Father Reinprecht Teschitz|Teschitz]], [[Session 47 - The Hand That Feeds It|Session 47]]): some lycanthropy is associated with **Taal** or even **Ulric** and is tolerated in some places, sometimes by Ulricans and never by Sigmarites. The evil kind serves the Ruinous Powers
 - **Wulfen** ([[Pankratz Zucker|Zucker]]): "the tall version of lycanthropy". The leaders of the true [[Howling Ones]] cult, Anders Biedenkopf and Elixabet Murnau, are both wulfen
-- **Lapou** (Zucker): chaotic **skinwalkers** of the god of murder. Astrid Hofhaimer's band is led by one
+- **Lapou** (Zucker): chaotic **skinwalkers** of the Blood God. Astrid Hofhaimer's band is led by one
 - **Silver** (Zucker, hearsay): lapou are said to be **unable to heal wounds from silver projectiles**. Untested
 - They cross the boggy forests east of Levudaldorf as easily as travellers use the road, and strike when people are alone and vulnerable (Zucker)
-- Werewolves tied to the god of murder's symbol have **recently moved into this part of Ostland** (Teschitz)
+- Werewolves tied to Melmoth's symbol have **recently moved into this part of Ostland** (Teschitz)
 
 ## Implications / Party Relevance
 - **[[Professor Udo Stradovski|Stradovski]] wants to research lycanthropy** as some kind of cure-all, and believes there is a source of it at the border or in Kislev ([[Count Konstantin von Pirkheimer|the Count]], Session 47)
@@ -32,4 +32,5 @@ There is more than one kind of werewolf in Ostland. The party has learned of two
 - [[Count Konstantin von Pirkheimer]] ([[Session 47 - The Hand That Feeds It|Session 47]])
 
 ## Notes
+- **GM correction (Session 47):** at the table the lapou's patron was called "the god of murder"; the GM meant **the Blood God**
 - Zucker is a prisoner and an interested party; his account of the "true" Howling Ones is his own

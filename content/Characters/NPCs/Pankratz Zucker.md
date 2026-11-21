@@ -43,7 +43,7 @@ Calm, watchful, forgiving (he forgave his sister "in the name of Taal"), and ope
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - Taken without incident at his sister's house two days before; sat quietly in his cell since. Hildegarde promised him safe passage to justice; Berin had him allowed to wash. Chained into Mungo's wagon with **riveted** leg irons
 - His sister, standing with Father Teschitz, watched him leave town; they exchanged a look and no words
-- **Two Howling Ones:** the **true cult**, keeping the old wolf and nature-spirit worship, led by **Anders Biedenkopf** and the priestess **Elixabet Murnau**, both **wulfen** ("my friends and allies"); and the bandits led by **[[Astrid Hofhaimer]]**, a **lapou** of the god of murder, who kill his people too. The Watch finds it easier to hang everyone under one banner
+- **Two Howling Ones:** the **true cult**, keeping the old wolf and nature-spirit worship, led by **Anders Biedenkopf** and the priestess **Elixabet Murnau**, both **wulfen** ("my friends and allies"); and the bandits led by **[[Astrid Hofhaimer]]**, a **lapou** of the Blood God, who kill his people too. The Watch finds it easier to hang everyone under one banner
 - Kept glancing at [[Ganav]]; Hildegarde vouched that Ganav was forced to serve Astrid and is free of her
 - Expects torture and hanging at [[Grenzburg]]: *"they will stretch my neck from the balustrade."* Blames Teschitz for his sister's betrayal
 - Didn't recognise the name [[Mathis Haack]]

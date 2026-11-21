@@ -155,5 +155,5 @@ Berin's background spans two careers that sit in unusual harmony: horse trader a
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - Saw [[Cornelius Blacher]]'s laboratory and library, and found the concentrating process that Stradovski's apparatus used
 - His Intuition flagged something off about **[[Dahlbert Lochner]]**
-- Visited [[Father Reinprecht Teschitz]] at the Temple of Sigmar and received a **symbol of Sigmar**; learned of the Sisters of Sigmar's rest stops and the god of murder's symbol on captured beastmen
+- Visited [[Father Reinprecht Teschitz]] at the Temple of Sigmar and received a **symbol of Sigmar**; learned of the Sisters of Sigmar's rest stops and Melmoth's symbol on captured beastmen
 - Had the guards let [[Pankratz Zucker]] wash; talked Taal and the Howling Ones with him on the road
