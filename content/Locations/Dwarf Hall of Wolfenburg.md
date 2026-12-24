@@ -38,4 +38,4 @@ A **stout granite longhouse** flanked by **giant stone dwarf statues**, entered 
 
 ## Notes
 - The hall responds to **respect and formality** — [[Hildegarde]]'s curtsy preceded a cooperative hearing
-- **Oaths matter here.** The borrowed key carries a sworn 48-hour term; failing to return it would presumably carry real consequence with the clan
+- **Oaths matter here.** The borrowed key carried a sworn 48-hour term, and it went back with [[Snorri Belgrimson]]

@@ -42,5 +42,5 @@ Met once, in [[Session 37 - Especially the Hugs|Session 37]].
 - **First appearance.** The party called at the [[Dwarf Hall of Wolfenburg|Dwarf Hall]] as part of their investigation; the hall went silent at their entrance and Borin demanded their business
 - [[Hildegarde]] offered a respectful **curtsy**, and the group explained what they were investigating
 - He volunteered that **a four-tumbler dwarven sewer key had been stolen in broad daylight** from one of his sewer jacks, and that a younger dwarf had seen **linen-wrapped, sewn-shut bodies** moving through the tunnels
-- **Loaned the party a sewer key for forty-eight hours, under oath of its return**
+- **Loaned the party a sewer key for forty-eight hours, under oath of its return.** It went back to him with [[Snorri Belgrimson]]
 - **Assigned [[Snorri Belgrimson]]** to escort them through the northern sewers, with a warning about the treacherous route to the catacombs

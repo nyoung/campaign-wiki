@@ -59,7 +59,7 @@ Learned about in [[Session 37 - Especially the Hugs|Session 37]] at the [[Dwarf 
 ## Notes
 - **🔴 This is the first physical route** connecting the corpse thread — [[Captain Crais]]'s embalmed bodies drifting downriver, and the [[Shallyan Orphanage]] / disease leads — to somewhere the party can actually walk
 - **A gang stole a sewer key.** Whoever moved the bodies had a way in; the theft is the likely means. **[[Session 38 - A Sacrifice I Am Willing to Make|Session 38]] complicates it:** the catacomb gate isn't a dwarven lock at all, so this connection may not need the stolen key
-- ⏱️ The **48-hour clock** on the borrowed key runs from [[Session 37 - Especially the Hugs|Session 37]]
+- **✅ The borrowed key was returned:** it went back to [[Borin Anvilhart]] with [[Snorri Belgrimson]]
 
 ## [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]]
 - **A second pass.** The party re-entered through the **same locked door** ([[Snorri Belgrimson|Snorri]], the dwarf key: *a half turn and a back-turn*) — the **market/riverside door**

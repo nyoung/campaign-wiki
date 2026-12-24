@@ -38,7 +38,7 @@ At the [[Dwarf Hall of Wolfenburg]], clan elder [[Borin Anvilhart]] told the par
 - [x] Identify the author of the note signed **"A.B."** — almost certainly [[Azmus Beham]]
 - [ ] Identify the **barefoot dragger**
 - [ ] Recover the **stolen dwarven key**
-- [ ] Return the **borrowed key** to [[Borin Anvilhart]] **within 48 hours** of [[Session 37 - Especially the Hugs|Session 37]]
+- [x] Return the **borrowed key** to [[Borin Anvilhart]] — it went back with [[Snorri Belgrimson]]
 - [x] Follow the sewer branch to the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]] *(Session 39: reached its laundry drain)*
 - [ ] Decide what to do about [[Azmus Beham]] (priests of Mórr at the [[Garden of Mórr]] are one option)
 - [ ] Find the **key forgers** ([[Snorri Belgrimson]] wants them)
@@ -55,7 +55,7 @@ At the [[Dwarf Hall of Wolfenburg]], clan elder [[Borin Anvilhart]] told the par
 - [[Wolfenburg Sewers]] · [[Temple of the All Gods (Wolfenburg)]] · [[The Ghoul Cavern]] · [[Dwarf Hall of Wolfenburg]]
 
 ## Complications
-- **⏱️ The 48-hour oath** on the borrowed key is running
+- **✅ The borrowed key was returned:** it went back to [[Borin Anvilhart]] with [[Snorri Belgrimson]]
 - The party promised [[Azmus Beham]] they'd be **back within about an hour** — and he **locked the gate behind them**
 - **A stretch of the lower catacombs holds dozens of silent, possibly bound spirits**, not present when the party last visited in [[Session 33 - Plot Twist|Session 33]]
 

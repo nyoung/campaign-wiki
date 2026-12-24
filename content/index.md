@@ -153,7 +153,8 @@ Night of 21 Jahrdrung 2512, at the Sisters' second outpost on the road to [[Gren
 - **⏸️ The Temple of the All Gods is closed "until further notice"** — [[Session 41 - Too Warm for Me|Session 41]]: the party went **in**, found it empty and the door **nailed shut from outside** — [[Azmus Beham]] had fled ([[Session 42 - I Almost Killed You All|Session 42]]). The Keeper of the Garden of Mórr is furious and now **on the party's side**
 - **✅ A hand signal** — [[Hildegarde]] saw [[Nina Trielffen]]'s odd hand movement and suspects she signalled the watchers *(**[[Session 41 - Too Warm for Me|Session 41]]:** Hilde says Nina follows **Ranald**; the signs are thief-signs and Hilde taught Hildegarde the reply)*; compare [[Christina Asper]]'s Session 30 signals with a tattooed initiate
 - **⏸️ The Imperial messenger** — a rider in black and white, Karl Franz's sign with a **curled horn** beneath it, nearly rode the party down. Where was he going?
-- **⏸️ Loose ends in Wolfenburg** — the **48-hour oath** on the borrowed dwarven sewer key ([[Borin Anvilhart]]), which the party reckoned had run out by [[Session 41 - Too Warm for Me|Session 41]]; and the **Lurkers' one-week truce** at the sewer junction ([[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]])
+- **✅ The borrowed sewer key** — returned to [[Borin Anvilhart]] with [[Snorri Belgrimson]]; the oath was kept
+- **⏸️ The Lurkers' one-week truce** at the sewer junction ([[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]])
 - **⏸️ A forged dwarf key** — found on two dead Lurkers in the ghoul nest; skilled, accurate work. [[Snorri Belgrimson|Snorri]] broke it and wants the forgers. Copied from the **stolen** key? (see [[Forged Dwarf Key]])
 - **⏸️ Is the Lurkers' body trade broken?** Bodies left uncollected, dead Lurkers in the ghoul nest, a sewer stretch unused for a week or more ([[Screaming Mushrooms]]). Berin: *"Something seems to have happened to the Lurkers"*
 - **🌍 Bögenhafen is off limits** — news at the inn of a disaster in the Reikland; rumours only ([[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]])
@@ -206,7 +207,7 @@ Night of 21 Jahrdrung 2512, at the Sisters' second outpost on the road to [[Gren
 ### Companions / Personal
 - **Boris's family** — sending money home through [[Four Seasons Coach Line]] via Jenny the Butcher
 - **Hildegarde's missing mother** — pigeon letter from Pilpoul to [[Lady Steiner]] still in flight. **[[Session 47 - The Hand That Feeds It|Session 47]]: her mother's symbol is embroidered on the Count's napkins**
-- **[[Stradovski Vellum Papers]]** — last recorded in Pilpoul's custody, before he retired; not yet examined
+- **[[Stradovski Vellum Papers]]** — held by [[Hildegarde]]; not yet examined
 - **[[Seuchenbuch|Seuchenbuch (Plague Book)]]** — illegal possession; carried into Wolfenburg by Boris; not yet read in full
 - **The Khaine tome / dark sword / black mask / Khainite crossbow** — all in [[Christina Asper|Asper]]'s custody (now a point of concern given her secret dealings)
 - **[[Derich Kölderer]]** — Ferlangen physician registered ~one month ago; description not yet checked against Stradovski

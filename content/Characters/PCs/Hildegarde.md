@@ -63,6 +63,7 @@ Hildegarde has lived on the streets of Middenheim all her life. She knows no oth
 -
 
 ## Trappings of Note
+- [[Stradovski Vellum Papers]] (four sheets, not yet examined)
 - Dagger
 - Crossbow
 - Hammer (used in were-rabbit battle)

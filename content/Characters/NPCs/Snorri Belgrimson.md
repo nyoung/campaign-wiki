@@ -50,7 +50,7 @@ Assigned as their escort in [[Session 37 - Especially the Hugs|Session 37]] and 
 - [[Session 39 - Vacate It for a Week, or Vacate It Permanently]]
 
 ## Session 37 — Especially the Hugs
-- **First appearance.** Assigned by [[Borin Anvilhart]] to escort the party through the northern sewers, alongside the loan of a sewer key for 48 hours
+- **First appearance.** Assigned by [[Borin Anvilhart]] to escort the party through the northern sewers, alongside the loan of a sewer key for 48 hours. He later took the key back to Borin
 
 ## Session 38 — A Sacrifice I Am Willing to Make
 - **First time underground with the party.** Lit a dwarven lamp; led the descent through the catacombs; **kept going** when the spirits appeared

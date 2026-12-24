@@ -3,7 +3,7 @@ type: item
 item_type: trapping
 encumbrance: 0
 availability: Rare
-current_holder: Party
+current_holder: "[[Hildegarde]]"
 acquired: "[[Session 04 - The Investigation]]"
 status: held
 tags: [item]
@@ -25,3 +25,4 @@ The guard permitted them to take these discreetly after [[Hildegarde]] made an e
 - Hidden in a secret compartment — Stradovski went to unusual lengths to conceal these
 - The guard noted hiding supplies is common among scholars due to theft — but a secret compartment is more than typical precaution
 - Content of any writing on the vellum not yet examined
+- [[Hildegarde]] has them now that [[Pilpoul Ivri|Pilpoul]] has retired
