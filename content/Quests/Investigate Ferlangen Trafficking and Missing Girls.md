@@ -1,6 +1,6 @@
 ---
 type: quest
-status: active
+status: inactive
 quest_giver: "High-class brothel worker (anonymous), [[Ferlangen]]"
 quest_type: side
 started: "[[Session 20 - Never Mention Prostitutes]]"
@@ -10,6 +10,8 @@ tags: [quest]
 ---
 
 # Investigate Ferlangen Trafficking and Missing Girls
+
+> **⏸️ Inactive, unresolved.** The party left [[Ferlangen]] without finding the missing girls.
 
 ## Objective
 Trace the **corrupt [[Ferlangen]] merchants involved in human trafficking** named to [[Hildegarde]] by a high-class brothel worker, and **investigate the recent disappearance of girls** from the city's working trade — a thread that may connect to [[Professor Udo Stradovski|Stradovski]]'s experiments.
