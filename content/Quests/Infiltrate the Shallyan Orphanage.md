@@ -1,6 +1,6 @@
 ---
 type: quest
-status: active
+status: inactive
 quest_giver: "Self-directed"
 quest_type: main
 started: "[[Session 35 - The Heist of the Heist]]"
@@ -10,6 +10,8 @@ tags: [quest]
 ---
 
 # Infiltrate the Shallyan Orphanage
+
+> **⏸️ Inactive, unresolved.** The party left [[Wolfenburg]] in [[Session 45 - This Is a Twofer|Session 45]] without finishing this.
 
 ## Summary
 Get inside the [[Shallyan Orphanage]] — the fortress-like charity hospital tied to both the missing-children thread and the eastern-gate disease pattern — by invitation, since it cannot be entered by force or stealth.

@@ -1,6 +1,6 @@
 ---
 type: quest
-status: active        # active / completed / failed / abandoned
+status: active        # active / inactive / completed / failed / abandoned
 quest_giver:          # [[NPC Name]]
 quest_type:           # main / side / personal
 started:              # [[Session X]]

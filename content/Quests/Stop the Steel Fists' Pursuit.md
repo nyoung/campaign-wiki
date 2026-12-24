@@ -1,6 +1,6 @@
 ---
 type: quest
-status: active
+status: inactive
 quest_giver: "[[Anselm Rathsky]]"
 quest_type: side
 started: "[[Session 35 - The Heist of the Heist]]"
@@ -10,6 +10,8 @@ tags: [quest]
 ---
 
 # Stop the Steel Fists' Pursuit
+
+> **⏸️ Inactive, unresolved.** The party left [[Wolfenburg]] in [[Session 45 - This Is a Twofer|Session 45]] without finishing this.
 
 ## Summary
 [[Anselm Rathsky]], leader of the [[Black Cloak Lurkers Below]], will smuggle someone out of [[Wolfenburg]] if the party can do something to stop the [[Steel Fist Thief Ring]]'s relentless hunt for his people.

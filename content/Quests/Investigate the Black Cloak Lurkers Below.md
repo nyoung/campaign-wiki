@@ -1,6 +1,6 @@
 ---
 type: quest
-status: active
+status: inactive
 quest_giver: "Self-directed"
 quest_type: main
 started: "[[Session 34 - I Believe You Dropped Your Hat]]"
@@ -10,6 +10,8 @@ tags: [quest]
 ---
 
 # Investigate the Black Cloak Lurkers Below
+
+> **⏸️ Inactive, unresolved.** The party left [[Wolfenburg]] in [[Session 45 - This Is a Twofer|Session 45]] without finishing this.
 
 ## Summary
 Run down the [[Black Cloak Lurkers Below]] — the sewer-and-catacomb thief gang whose tribal tattoos match those [[Hildegarde]] saw on a Shallyan novitiate — and find out what ties them to the Shallyan splinter sect, and now to the missing [[Gerd Breytenbach]].

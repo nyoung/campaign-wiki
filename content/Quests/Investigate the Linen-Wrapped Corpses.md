@@ -1,6 +1,6 @@
 ---
 type: quest
-status: active
+status: inactive
 quest_giver: "[[Borin Anvilhart]]"
 quest_type: side
 started: "[[Session 37 - Especially the Hugs]]"
@@ -10,6 +10,8 @@ tags: [quest]
 ---
 
 # Investigate the Linen-Wrapped Corpses
+
+> **⏸️ Inactive, unresolved.** The party left [[Wolfenburg]] in [[Session 45 - This Is a Twofer|Session 45]] without finishing this.
 
 ## Objective
 Find who is moving **linen-wrapped, sewn-shut corpses** through [[Wolfenburg]]'s sewers, recover the **stolen four-tumbler dwarven sewer key** — and return the **borrowed key within 48 hours** under oath.
