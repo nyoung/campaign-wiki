@@ -28,10 +28,6 @@ tags: [home]
 - [[Christina Asper]] — Solkanite witch hunter; local to [[Wolfenburg]]; **caught in secret communication with a Shallyan initiate and tracked to the [[Witch Hunters Guild]]** ([[Session 30 - Hanging Judge|Session 30]]) — loyalties now in question
 - [[Lucas Pollack]] — Second witch hunter; delivered the killing blow to the transformed werewolf in [[Session 28 - A Knight to Dismember|Session 28]]
 - *[[Session 45 - This Is a Twofer|Session 45]]: Asper, Pollack and [[Hilde Muntz]] travel with the caravan outside von Bora's contract. [[Danderich Flisshausten|Sir Danderich Flisshausten]] and [[Heidi Ubermann]] attached themselves uninvited*
-- [[Gromril van Aelst]] — Gnome merchant; **escort contract complete**, paid the party in [[Wolfenburg]]
-- [[Mangold]] — Dwarf slayer bodyguard; with Gromril
-- [[Lefty Longshanks]] — Halfling coach driver; with Gromril
-- [[Snorri Belgrimson]] — Dwarven sewer jack loaned by [[Borin Anvilhart]]; guided the party through the catacombs and sewers ([[Session 38 - A Sacrifice I Am Willing to Make|Session 38]]–[[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]]); killed the last ghoul, broke a **[[Forged Dwarf Key|forged dwarf key]]**, and went home **poisoned and wounded**
 
 **Deceased**
 - [[Herman Wurt]] — killed by the werewolf and buried at the roadside in [[Session 28 - A Knight to Dismember|Session 28]]
