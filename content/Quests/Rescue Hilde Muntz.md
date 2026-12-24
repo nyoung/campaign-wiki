@@ -1,10 +1,10 @@
 ---
 type: quest
-status: active
+status: completed
 quest_giver: "[[Christina Asper]]"
 quest_type: personal
 started: "[[Session 37 - Especially the Hugs]]"
-completed:
+completed: "[[Session 45 - This Is a Twofer]]"
 reward:
 tags: [quest]
 ---
@@ -24,19 +24,18 @@ Asked of the party by **[[Christina Asper]]** at the **Altar of Solkan** in the 
 - **But neither will let her walk free**, and **all exits are being watched**
 - **[[Christina Asper]] and [[Lucas Pollack]] are themselves watched** whenever they move through the city, because the gangs suspect their connection to Hilde — which limits how directly either can act
 - The stolen money at the root of it was **the Steel Fist's illegal lottery take**, and **the Lurkers took it** — the deception [[Anselm Rathsky]] sold the party in [[Session 35 - The Heist of the Heist|Session 35]]
-- The party has **not yet met Hilde**
 
 ## Steps / Progress
 - [x] Learn the situation from [[Christina Asper]] and [[Lucas Pollack]] *([[Session 37 - Especially the Hugs|Session 37]])*
 - [x] Learn the sewer route to the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]] — **half a mile or less** from the catacomb exit, per [[Snorri Belgrimson]]'s map *([[Session 38 - A Sacrifice I Am Willing to Make|Session 38]])*
 - [x] Scout an exit: the temple's **laundry drain** into the sewers, grate marked and loosened by [[Ganav]]; a **hidden street door** from the sewer junction *([[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]])*
 - [x] Clear the junction: the **[[Black Cloak Lurkers Below|Lurkers]] agreed to stay away for a week** *(Session 39)*
-- [ ] Find **boat passage** from the [[Wolfenburg Docks|docks]] *(the party's next step)*
+- ~~Find boat passage from the [[Wolfenburg Docks|docks]]~~ *(not needed: the funeral procession replaced it)*
 - [x] Make contact with [[Hilde Muntz]] inside the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]] *([[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]]: via Asper's handkerchief)*
-- [ ] Arrange passage with the **merchant network** that previously moved people to Averland
+- ~~Arrange passage with the merchant network that previously moved people to Averland~~ *(not needed)*
 - [x] Get her out past two sets of watchers without breaching sanctuary *([[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]]: down the laundry drain on a rope of bedsheets)*
 - [x] Get her **through the catacombs** and out of the city in a **funeral procession** through the North Gate, with [[Ewalt Wrangel]] and [[Christina Asper]] waiting outside by about **half past one** *([[Session 41 - Too Warm for Me|Session 41]]: through the gate; Asper met them)*
-- [ ] Get her clear of [[Wolfenburg]] — **out of the city**, bound for a **northern burial site** with Berin and Asper; **not yet in safe hands**
+- [x] Get her clear of [[Wolfenburg]] *([[Session 45 - This Is a Twofer|Session 45]]: travelling east with the party's caravan)*
 
 ## Sessions Involved
 - [[Session 37 - Especially the Hugs]] *(started)*
@@ -44,6 +43,7 @@ Asked of the party by **[[Christina Asper]]** at the **Altar of Solkan** in the 
 - [[Session 39 - Vacate It for a Week, or Vacate It Permanently]] *(route scouted; Lurker truce; half a plan)*
 - [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan]] *(Hilde met and extracted; Steel Fist ambush)*
 - [[Session 41 - Too Warm for Me]] *(through the catacombs and out of the North Gate; Marla taken hostage)*
+- [[Session 45 - This Is a Twofer]] *(completed: Hilde leaves with the caravan)*
 
 ## Related NPCs
 - [[Hilde Muntz]] — the subject
@@ -52,7 +52,7 @@ Asked of the party by **[[Christina Asper]]** at the **Altar of Solkan** in the 
 - [[Anselm Rathsky]] — leads one of the two gangs hunting her; **lied to the party** about the money
 
 ## Related Locations
-- [[Temple of Shallya (Wolfenburg)]] — where she is trapped
+- [[Temple of Shallya (Wolfenburg)]] — where she was trapped
 - [[Temple of the All Gods (Wolfenburg)]] — where the request was made
 - [[Wolfenburg]]
 
@@ -63,6 +63,7 @@ Asked of the party by **[[Christina Asper]]** at the **Altar of Solkan** in the 
 - **A competing clock:** the party is also holding a **48-hour** dwarven sewer key on oath, with the sewers unexplored
 
 ## Resolution
+**Completed.** Hilde left Wolfenburg through the North Gate in a funeral hearse ([[Session 41 - Too Warm for Me|Session 41]]) and has travelled east with the party, [[Christina Asper]] and [[Lucas Pollack]] since [[Session 45 - This Is a Twofer|Session 45]]. The Lurkers and the Steel Fists still want her, but she is out of their city.
 
 ## Notes
 - **[[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]] — the plan now:** through the front door, **out the laundry drain**, through the sewers to the **hidden street door**, then **by boat from the docks**. [[Snorri Belgrimson|Snorri]] says the only sewer route *out of the city* is a stream grate the dwarves won't open for manlings, so the sewers only get her **away from the temple unseen**. [[Ganav]]: the gangs can watch the temple and the gates, but **not every dock**. [[Boris Dorchen|Boris]] will ask [[Christina Asper]] to **pay**. The **Lurker truce runs about a week** from 15 Jahrdrung

@@ -18,7 +18,7 @@ aliases: []
 A young woman, and a **close friend of [[Christina Asper]]** — the personal tie Asper finally admitted to at the **Altar of Solkan** in [[Session 37 - Especially the Hugs|Session 37]]. **Met by the party in [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]].**
 
 ## Role / Occupation
-A **former member of the [[Black Cloak Lurkers Below]]** who has since **sought a calling with the Shallyans**. She is currently **trapped inside the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]]** in [[Wolfenburg]], unable to leave.
+A **former member of the [[Black Cloak Lurkers Below]]** who has since **sought a calling with the Shallyans**. The party got her out of the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]] and out of [[Wolfenburg]] ([[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]], [[Session 41 - Too Warm for Me|Session 41]]); she now travels east with them.
 
 ## Personality
 **Calm and practiced.** Accepted the plan at once on Asper's word, took her leave of Nina with a hug, and went down the laundry drain without much comment: *"you have a feeling she's done such as this before."* Protective of [[Marla Hengist|Marla]], whom she pushed back for the first time (*"Hush"*). She wouldn't want to lead the Steel Fists to the party. [[Lucas Pollack]] implied she takes the friendship with [[Christina Asper|Asper]] less seriously than Asper does, though this was said in the course of needling Asper.
@@ -27,7 +27,7 @@ A **former member of the [[Black Cloak Lurkers Below]]** who has since **sought 
 - **[[Christina Asper]]** — close friend. Asper asked the party for help on her behalf, describing it as a **deeply personal matter** — the first time she has asked them for anything for herself
 - **[[Black Cloak Lurkers Below]]** — her former gang, now hunting her
 - **[[Steel Fist Thief Ring]]** — also hunting her, over the stolen lottery purse
-- **[[Cult of Shallya]]** — the calling she has turned to; the temple currently shelters her
+- **[[Cult of Shallya]]** — the calling she has turned to; the temple in Wolfenburg sheltered her until the party got her out
 
 ## History with the Party
 **[[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]]:** [[Hildegarde]] and [[Berin Garibaldi|Berin]] reached her in the long-stay ward of the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]] (she was tending burn victims with [[Marla Hengist|Marla]]). Hildegarde showed her the **silk handkerchief initialed "C.A."** and her look turned *from distrusting to more worried and interested*. In the linen closet she asked: *"You come from Asper, right? What's going on?"* and, hearing the plan, said *"If Asper is okay with your plan, then so am I"*; *she was ready to go at any time*. She took a **spare knife** from Hildegarde (*"in case we get separated"*), slid down the laundry drain first, and met the rest of the party and [[Ewalt Wrangel]] in the sewer: *"I guess you're the rest of the organization."* She moved up the tunnel with the party toward the catacombs, was nearly handed over to the **Steel Fist** thugs in a joke from [[Ganav]], and stayed behind the party during the ambush.
