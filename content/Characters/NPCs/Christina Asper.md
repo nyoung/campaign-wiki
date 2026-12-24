@@ -129,6 +129,8 @@ On the road to the [[Pewter Merchant]], she allowed [[Pilpoul Ivri|Pilpoul]] to 
 - [[Session 36 - Most Discreet Ambush Ever]] *(named as the intended recipient of Teuschel; present at the docks — see the unattributed betrayal)*
 - [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan]] *(agreed to the plan; token for Hilde)*
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
 
 ## Session 37 — Especially the Hugs
 - **Vouched for the party at the [[Wolfenburg Courthouse]].** Named by [[Hildegarde]] as a corroborating witness, she arrived within half an hour with [[Lucas Pollack]], spoke privately with [[Captain Crais]], and the party was released
@@ -163,3 +165,12 @@ On the road to the [[Pewter Merchant]], she allowed [[Pilpoul Ivri|Pilpoul]] to 
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - The Count's parting handshake with her lingered
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- The [[Sisters of Sigmar]] distrust witch hunters. [[Sister Camilla Mattes]] warned her at the gate not to act as an Inquisitor or for the Grand Theogonist; she said she has no interest in the sisters and does not side with the Theogonist. The sisters side-eyed her all evening; Hildegarde tried to talk her up
+- On 21 Jahrdrung she sensed they were being followed and, with Pollack and Hilde Muntz, laid quiet watches at blind corners; she saw nothing. During the ambush the rearguard was heard firing pistols behind the wagon
+
+## [[Session 49 - The Head Count|Session 49]]
+- Fought off **a small party that came up behind** the column, with Pollack; arrived spattered with enemy blood
+- [[Berin Garibaldi|Berin]] told [[Ganav]] to keep the news of Astrid's alliance with the beastmen **from Asper** for now
+- The matriarch at [[The Sisters' Second Outpost]] glared at the witch hunters

@@ -1,0 +1,19 @@
+REFERENCE IMAGE: the attached image is this exact character's existing head-and-shoulders portrait. Keep the SAME person: identical face shape, features, eye colour, skin tone, apparent age, curly hair and hat, and the same clothing, so he is instantly recognisable. Repaint in a richer, higher-contrast painted style with stronger darks, brighter highlights and more saturated colour, and extend the framing to mid-thigh.
+
+Square 1:1 character concept portrait, plain white background. Three-quarter view from mid-thigh up, figure centered in frame, with a clear margin above the crown of his hat, full upper body, arms, hands, and hips visible. NOT a head-and-shoulders close-up and NOT a full-body shot. The face is well lit and clearly readable.
+
+Subject: a halfling coachman of forty-three, a member of the Teamsters' Guild; short and stocky with a round face, enthusiastic, opinionated and a little officious, always ready to quote the guild rulebook he cannot actually read. Standing proud with his chest out, a battered leather-bound guild rulebook held up in his right hand like evidence, a long brass coaching horn hanging from a cord at his hip, his left hand on his belt. Anatomically correct halfling hands with four fingers and a thumb each. A cheerful, slightly self-important grin, eyebrows raised, as if about to announce that something is not guild-authorised.
+
+Face: ruddy, cheerful, weathered face with rosy cheeks and laugh lines, bright hazel-green eyes, a snub nose; the same face as the reference.
+
+Hair: thick curly brown hair spilling out under a wide-brimmed, battered brown leather hat.
+
+Attire: practical late-16th-century coachman's clothing, halfling-sized. A long brown leather riding coat with a short shoulder cape and deep turned-back cuffs, worn and creased; under it a riveted mail shirt showing at the neck, a slate-blue wool neckerchief, and a moss-green wool waistcoat with brass buttons; a red wax seal with a parchment ribbon pinned to the coat; a broad belt with a pouch and the coaching horn; dark breeches and tall brown riding boots. Believable historical textiles with visible stitching — fabric quality, tailoring, and condition (patched and worn vs. crisp and well-made) follow the character's actual wealth and station, not a default.
+
+Style: high-detail painted illustration with clean, well-defined edges, in the manner of a polished tabletop RPG character portrait. Smooth, confident painted shading with clear form and soft transitions within each plane; no heavy black ink outlines and no comic-book or cel-shaded look. Edges are defined by value and colour contrast, not by drawn lines. Restrained surface texture: render the leather coat, curls and wool with a few controlled strokes, not dense dry-brush noise.
+
+Value and colour: strong contrast with true near-black darks in the deepest folds of the leather coat, under the hat brim and inside the coat, and bright clean highlights on the brass coaching horn and buttons, the steel mail, the red wax seal, his eyes and grin. One cool colour mass (the blue-grey steel mail and the slate-blue neckerchief) set against the warm brown leather, moss-green waistcoat and ruddy skin. Rich, saturated, lively colour; not washed out, not sepia, not a single brown palette.
+
+Lighting: clear directional light from upper left with a crisp light/shadow edge.
+
+Background: solid plain white, no scenery, no gradient, no vignette, no border.

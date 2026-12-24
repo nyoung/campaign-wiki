@@ -32,6 +32,8 @@ The Count holds Zucker, a renegade priest of Taal and a leading Howling One, cap
 ## Sessions Involved
 - [[Session 46 - Faith, Gunpowder and Steel]]
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
 
 ## Related NPCs
 - [[Count Konstantin von Pirkheimer]]
@@ -56,3 +58,13 @@ The Count holds Zucker, a renegade priest of Taal and a leading Howling One, cap
 - **Custody taken** on the morning of 20 Jahrdrung; Zucker is chained in Mungo's wagon (leg irons riveted). The party is bound for **[[Grenzburg]]**, carrying the Count's [[Letter of Introduction to the Grand Master of Grenzburg|letter of introduction]]
 - Zucker expects torture and hanging at Grenzburg, and says Astrid's band (not his own cult) is the murderous one
 - Threats on the road: lapou who cross the bog at will, beastmen near Grauhaupt's lodge, and a red-ribboned pigeon flying east as the party left
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Night of 20 Jahrdrung in a **prisoner pit** at [[The Welcome Rest]]
+- **Ambushed on 21 Jahrdrung**: a felled pine split the column and beastmen and outlaws attacked the wagon, which the sisters had fortified with walls and crossbow ports. One outlaw rode with Astrid's band. **Fight in progress**
+
+## [[Session 49 - The Head Count|Session 49]]
+- **The ambush is over**, and Zucker survived a clubbing on the wagon. It was aimed at him: **Astrid** came herself, and a **tawny wulfen** of his own cult drove her off. Beastmen have watched for him since Levudaldorf
+- [[Berin Garibaldi|Berin]] swore Zucker will reach Grenzburg alive
+- Night of 21 Jahrdrung in a prison hole at [[The Sisters' Second Outpost]], watched by Hildegarde and Ganav. **Grenzburg is next**
+- The party also carries **two human heads and six beastman heads** for bounty

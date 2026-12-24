@@ -67,7 +67,21 @@ Cold, contemptuous, and entirely in control. She dismissed every overture [[Beri
 - [[Session 28 - A Knight to Dismember]] *(transformation witnessed; escaped healing)*
 - [[Session 32 - A Tooth For a Tooth]] *(directly confronted Hildegarde in Wolfenburg, reclaimed the wolf's fang)*
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]] *(in wolf form; attacked the wagon)*
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - **[[Pankratz Zucker]]**: she is a **lapou**, a chaotic werewolf of the Blood God, and leads the bandits who borrow the Howling Ones' name; they kill the true cult too. He has heard lapou can't heal wounds from silver projectiles. See [[Lycanthropy]]
 - Hildegarde told Zucker that Astrid has named her next on her list
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Not seen. Boris judged the giant wolf at [[The Welcome Rest]] to be about the size Astrid was in wolf form
+- [[Pankratz Zucker]] calls her **a usurper** of the Howling Ones' name
+- In the ambush on the plank road, [[Ganav]] recognised one of the outlaws as a man who had been around her band
+
+## [[Session 49 - The Head Count|Session 49]]
+- **Came herself.** Her **howl** (the one heard the night Herman Wurt died) opened her attack and gripped almost everyone with fear. As an enormous dark wolf, about **five feet at the shoulder with glowing amber eyes**, she leapt onto the wagon and struck at [[Hildegarde]]. **Even in wolf form she wore a brass skull on a cord**, like her men
+- Wounded by two of Boris's arrows and stunned by [[Ganav]]'s headshot, then hit by **a tawny wolf** (a wulfen, per Zucker). After a round of tearing at each other on the planks, **she broke and ran south** with the tawny wolf on her heels
+- Boris tasted her blood from the trail: **corrupted and foul**
+- **She ordered the ambush** and has **thrown in with the beastmen** after her losses in the last fight (Ganav's dying comrade). Her people have watched for [[Pankratz Zucker]] since he left [[Levudaldorf]], and **she has it out for him** (the executed shield-bearer)
+- Zucker: *"She threw her own beasts at us to get to me."* She is a **lapou**

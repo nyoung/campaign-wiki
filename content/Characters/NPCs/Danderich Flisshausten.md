@@ -90,6 +90,8 @@ Formal, methodical, and proud of his noble lineage. Forceful about his authority
 - [[Session 45 - This Is a Twofer]]
 - [[Session 46 - Faith, Gunpowder and Steel]]
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]] *(killed the enormous beastman)*
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - **Joined the caravan uninvited** as it left Wolfenburg, with [[Heidi Ubermann]]: "You're trying to sneak off without us... we've been monitoring your activities." The party "needs leadership, so know your place." He expected no better "from the Verenans and their lapdogs"
@@ -103,3 +105,11 @@ Formal, methodical, and proud of his noble lineage. Forceful about his authority
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - Has been cosying up to [[Helmut von Pirkheimer|Helmut]]; travels on east with the party
 - **The Ulricans' fate** (told by Heidi): the Ulrican party stayed at the ghoul-infested [[Forest Inn]] in Nordland to clear it and take control of the inn and its farms. After losing a man to the ghouls and butting heads with them, Danderich packed up and left; the Ulricans called him a coward
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Polite but distant with the [[Sisters of Sigmar]] at [[The Welcome Rest]]
+- Spotted beastmen feeding on a carcass and **charged** with Heidi and von Bora ("Von Bora, do you want to see what a real warrior does?"). A pre-cut pine felled behind them **cut the three off** from the wagon; the fight beyond the tree was still going at the session's end
+
+## [[Session 49 - The Head Count|Session 49]]
+- Beyond the pine he killed the **enormous beastman** and several little ones: *"It was twice my size, and it went down like a felled ox."* Waved off the bounty heads
+- At [[The Sisters' Second Outpost]] the matriarch told him she knew what he was: **"Inquisitor"**

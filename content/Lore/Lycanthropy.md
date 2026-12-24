@@ -30,7 +30,18 @@ There is more than one kind of werewolf in Ostland. The party has learned of two
 - [[Father Reinprecht Teschitz]] ([[Session 47 - The Hand That Feeds It|Session 47]])
 - [[Pankratz Zucker]] ([[Session 47 - The Hand That Feeds It|Session 47]])
 - [[Count Konstantin von Pirkheimer]] ([[Session 47 - The Hand That Feeds It|Session 47]])
+- [[Dr. von Bora]], [[Sister Camilla Mattes]] ([[Session 48 - Wolves of Unusual Size|Session 48]])
 
 ## Notes
 - **GM correction (Session 47):** at the table the lapou's patron was called "the god of murder"; the GM meant **the Blood God**
 - Zucker is a prisoner and an interested party; his account of the "true" Howling Ones is his own
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- A **huge wolf**, four to five feet tall with pads larger than a man's hand, watched the party at [[The Welcome Rest]]. Boris's wolf-dog submitted to it. [[Dr. von Bora]], who has been **collecting information about lycanthropes for some time**, is convinced it was a werewolf
+- [[Sister Camilla Mattes]] thinks werewolves are old wives' tales; Stradovski had asked her about the **wolf-sickness**
+
+## [[Session 49 - The Head Count|Session 49]]
+- **Two lycanthropes fought on the plank road.** [[Astrid Hofhaimer]], an enormous dark wolf with amber eyes and a brass skull at her throat, was driven off by **a smaller tawny wolf**. [[Pankratz Zucker]]: the tawny one is **a wulfen, his ally**; Astrid is **a lapou**, a lycanthrope of the dark powers
+- Astrid's **howl causes fear**; Boris's wolf-dog and the horses fled it
+- Arrows wounded her (Boris twice, Ganav in the head) before she ran
+- Her blood tasted **corrupted and foul** to Boris

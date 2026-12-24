@@ -1,0 +1,13 @@
+Repaint the reference image of this same wolf-dog in a new, higher-contrast style. Keep the same animal and design: the same pose (three-quarter side view, whole animal visible from ears to paws, standing braced with weight slightly back, head low and turned toward the viewer), the same proportions, the notched left ear, the scars across the muzzle and shoulder, the faintly showing ribs, the burrs and pine needles in the coat, the muddy paws, and the frayed, chewed-through rope noose around its neck with the end trailing. No collar, no harness.
+
+Subject: a big, rangy, semi-feral wolf-dog from the dark pine forests of Ostland in the Warhammer Fantasy Empire, more wolf than hound. Thick shaggy coat in wolf-grey agouti, darker along the spine and saddle, cream-buff on the chest, belly and legs, with a heavy winter ruff. Pale amber eyes, wary and unblinking, lips just lifted to show a hint of teeth, hackles slightly raised.
+
+Colour of the coat: push the grey of the saddle, ruff and spine toward a cool blue-grey and charcoal, so it separates clearly from the warm cream-buff of the chest and legs, rather than everything being one brown.
+
+Style: high-detail painted illustration with clean, well-defined edges, in the manner of a polished tabletop RPG character portrait. Smooth, confident painted shading with clear form and soft transitions within each plane; no heavy black ink outlines and no comic-book or cel-shaded look. Edges are defined by value and colour contrast, not by drawn lines. Restrained surface texture: render the fur with a few controlled strokes, not dense dry-brush noise.
+
+Value and colour: strong contrast with true near-black darks in the deepest shadows of the saddle and spine, under the ruff, between the legs and under the belly, and bright clean highlights on the eyes, nose, teeth, the cream chest fur and the top edges of the back and head where the light catches. One cool colour mass (the blue-grey and charcoal saddle, spine and ruff) set against the warm cream-buff chest and legs and the amber eyes. Rich, saturated, lively colour; not washed out, not sepia, not a single brown palette.
+
+Lighting: clear directional light from upper left with a crisp light/shadow edge.
+
+Background: solid plain white, no ground shadow, no scenery, no gradient, no vignette, no text, no border. The whole dog fits inside the frame with a little margin around it.

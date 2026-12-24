@@ -39,6 +39,8 @@ Calm, watchful, forgiving (he forgave his sister "in the name of Taal"), and ope
 ## Appearances
 - [[Session 46 - Faith, Gunpowder and Steel]]
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]] *(Astrid's target; reveals two cults)*
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - Taken without incident at his sister's house two days before; sat quietly in his cell since. Hildegarde promised him safe passage to justice; Berin had him allowed to wash. Chained into Mungo's wagon with **riveted** leg irons
@@ -48,3 +50,15 @@ Calm, watchful, forgiving (he forgave his sister "in the name of Taal"), and ope
 - Expects torture and hanging at [[Grenzburg]]: *"they will stretch my neck from the balustrade."* Blames Teschitz for his sister's betrayal
 - Didn't recognise the name [[Mathis Haack]]
 - Advice: watch the forest, because the lapou cross the bog easily and strike the lone and vulnerable; he has heard they **can't heal wounds from silver projectiles**
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- To [[Ganav]], with a calm stare: *"I know who you rode with, Hawkeye. You were lucky to get out with your skin."* He said the band Ganav followed was led by **a usurper** using the Howling Ones' name, and that the *real* Howling Ones would welcome Ganav's help
+- Talked Taal, the forest, the old ways and the **wulfen** with [[Dr. von Bora|von Bora]] through the day
+- Spent the night in a **prisoner pit** at [[The Welcome Rest]]; Hildegarde saw him fed and gave him her blanket
+- In the walled wagon during the ambush on 21 Jahrdrung. Ganav started a Howling Ones howl hoping he would join in; he didn't
+
+## [[Session 49 - The Head Count|Session 49]]
+- Astrid's ambush was aimed at him. The shield-bearing outlaw climbed the wagon front and **clubbed him**; Mungo and Hildegarde fought the man off
+- *"She threw her own beasts at us to get to me. Your Watch said there was one cult. You've just seen two."* The **tawny wolf** that drove Astrid off was **one of the wulfen, his ally**; Astrid is a **lapou**. He **refused to give the tawny wolf's name**: *"I don't trust any of you with any further information. You seem unwilling to listen to the truth."* Taking him to Grenzburg only prolongs his death
+- [[Berin Garibaldi|Berin]] swore to him that he would reach Grenzburg alive: freedom if innocent, the Empire's justice if not
+- Night of 21 Jahrdrung in a **prison hole** at [[The Sisters' Second Outpost]], watched by Hildegarde and Ganav

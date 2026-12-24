@@ -157,3 +157,16 @@ Berin's background spans two careers that sit in unusual harmony: horse trader a
 - His Intuition flagged something off about **[[Dahlbert Lochner]]**
 - Visited [[Father Reinprecht Teschitz]] at the Temple of Sigmar and received a **symbol of Sigmar**; learned of the Sisters of Sigmar's rest stops and that captured beastmen bear the Blood God's symbol
 - Had the guards let [[Pankratz Zucker]] wash; talked Taal and the Howling Ones with him on the road
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Sketched the Welcome Rest's fortifications; rode at the giant wolf; drilled with the sisters at dawn
+- Had the sisters' quartermaster fortify Mungo's wagon (raised walls, crossbow ports)
+- Read the ambush ground with Lore (Warfare), and warned von Bora not to follow Danderich's charge
+- In the ambush: charged on Orazio and **killed two ungors** (one speared through the chest, one archer), took a crit to the left leg, held the line against a shield-bearing outlaw, and was charged by a gor (a glancing blow to the right arm)
+
+## [[Session 49 - The Head Count|Session 49]]
+- Held his nerve against Astrid's howl. Speared the stunned grey gor (Orazio finished it), then **charged the battleaxe gor** beside Bella and **killed it** (two crits to the right arm)
+- *"The teachings of Myrmidia do not permit any mercy for unrepentant enemies of humanity."* Intimidated the captured shield-bearer into talking, then **executed him**. Told Ganav to keep the news of Astrid's beastman alliance from Asper
+- Swore to [[Pankratz Zucker]] that he would reach Grenzburg alive; freedom if innocent, the Empire's justice if not
+- Stood guard mounted while the others cleared the pine ("my laundry bill for these white cloaks"); suggested cutting out its middle
+- Questioned the Sisters' patrol and the matriarch about the new beastmen; warned that Zucker may be drawing them

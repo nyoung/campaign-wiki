@@ -145,3 +145,15 @@ Hildegarde has lived on the streets of Middenheim all her life. She knows no oth
 - Took custody of [[Pankratz Zucker]]: knelt at his cell and promised him safe passage to justice. On the road she vouched for Ganav and told Zucker Astrid has named her next
 - Had a slice of banquet pie wrapped for Mungo
 - **The napkin** *(GM addition after the session)*: the manor napkin wrapping Mungo's pie is embroidered with **the symbol from her mother's pendant** ([[Hildegarde's Brass Necklace]]). The first trace of her mother's symbol since Session 02
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Protested Zucker being put in the Welcome Rest's pit, saw him fed and gave him her spare blanket
+- Worked the sisters' gossip about witch hunters and talked [[Christina Asper|Asper]] up; showed Stradovski's portrait to [[Sister Camilla Mattes]]
+- Neck healed; resumed training with Berin
+- In the ambush: a heavy crossbow bolt into an ungor's leg, then a hand-crossbow hit (with Fortune) on the outlaw from Astrid's band
+
+## [[Session 49 - The Head Count|Session 49]]
+- **Played by Magus** (Shoan absent)
+- Astrid, in wolf form, leapt onto the wagon and struck at her. She mastered her fear and lunged with a knife; then she climbed up beside Zucker to fight the outlaw attacking him
+- Agreed, squeamish about killing a helpless man but not about a Chaos worshipper, to take the shield-bearer's head for bounty
+- Kept watch on Zucker in the second outpost's prison hole, with Ganav

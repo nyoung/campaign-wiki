@@ -40,9 +40,18 @@ Proud, touchy about her honour and loyalty, and unwilling to lean on "some young
 - [[Session 45 - This Is a Twofer]]
 - [[Session 46 - Faith, Gunpowder and Steel]]
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
 
 ## [[Session 46 - Faith, Gunpowder and Steel|Session 46]]
 - At the Count's banquet, when he spoke of science against magic: *"They say that our noble country's greatness comes from faith, gunpowder and steel."*
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - The Count's parting handshake with her lingered
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- [[Sister Camilla Mattes]] talked with her at length at [[The Welcome Rest]], perhaps trying to recruit her
+- In the ambush she charged an ungor and cut it to the hip, shrugged off a hit with her mail (1 Wound), then **killed the ungor archer that had shot Boris**
+
+## [[Session 49 - The Head Count|Session 49]]
+- Ran at the battleaxe gor alone, and it ploughed into her; [[Berin Garibaldi|Berin]] charged in beside her and killed it. Unafraid of Astrid's howl, she sprinted towards the wolf

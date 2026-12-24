@@ -103,3 +103,13 @@ He explicitly denies that he was the one who shot [[Pilpoul Ivri|Pilpoul]].
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - *Player absent; Ganav travels with the party.* His question about the Count's daughters was answered: they are about 48 and 25, and the Count is pushing 80
 - [[Pankratz Zucker]] kept glancing at him warily; Hildegarde vouched that he was forced to serve Astrid's band as a field surgeon and is free of it
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Back at the table. [[Pankratz Zucker]] told him: *"I know who you rode with, Hawkeye. You were lucky to get out with your skin"*
+- Prompted Hildegarde to ask the sisters about Stradovski; kept away from people with legal intentions
+- In the ambush: began a Howling Ones howl in the wagon, jumped out and vanished into the undergrowth (Stealth, Rover). An outlaw called out for him by name, and **Ganav recognised him** as a man from Astrid's band. A headshot on a charging gor missed
+
+## [[Session 49 - The Head Count|Session 49]]
+- Hidden in the undergrowth, he shot Astrid in the head and stunned her (not caring, flavour-wise, whether he hit Hildegarde instead)
+- **His old comrade from Astrid's band died in his arms** after a Very Hard Heal attempt failed: Astrid ordered the attack and has allied with the beastmen. Ganav swore to Berin he knew nothing of it, and would not go against Berin over the prisoners
+- Shared the watch on Zucker at [[The Sisters' Second Outpost]]

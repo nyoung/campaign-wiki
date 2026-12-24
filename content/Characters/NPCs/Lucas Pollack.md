@@ -67,6 +67,8 @@ Mentioned in [[Session 17 - Asper-ated|Session 17]] and [[Session 19 - Ferlangen
 - [[Session 27 - Fight!]]
 - [[Session 28 - A Knight to Dismember]]
 - [[Session 36 - Most Discreet Ambush Ever]] *(present at the docks — see the unattributed betrayal)*
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
 
 ## Session 37 — Especially the Hugs
 - **Vouched for the party at the [[Wolfenburg Courthouse]]**, arriving with [[Christina Asper]] within half an hour of being named; after a private word with [[Captain Crais]] the party was released
@@ -81,3 +83,9 @@ Mentioned in [[Session 17 - Asper-ated|Session 17]] and [[Session 19 - Ferlangen
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - Travels east with the caravan, outside von Bora's contract. Greeted by [[Count Konstantin von Pirkheimer|the Count]] at [[Levudaldorf]] with a Verenan greeting
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Rode rearguard with Asper; joined her quiet watches at blind corners on 21 Jahrdrung. Pistol fire was heard from the rear during the ambush
+
+## [[Session 49 - The Head Count|Session 49]]
+- Fought off a small party at the rear with Asper; neither was hurt

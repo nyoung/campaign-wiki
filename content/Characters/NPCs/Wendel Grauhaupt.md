@@ -36,3 +36,7 @@ Gruff, testing and dry ("I think you may be able to make something of you after 
 
 ## Appearances
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 49 - The Head Count]] *(his bow, in a beastman's hands)*
+
+## [[Session 49 - The Head Count|Session 49]]
+- Not present. A beastman archer in the plank-road ambush carried a good **Imperial-style bow** bearing **the Verderer's symbol**: the Prince's arms with an animal motif added. The Verderer serves the Prince (the Elector Count), not the Count

@@ -3,7 +3,7 @@ type: session
 session_number: 40
 title: "Session 40 — A Wonderfully Thought-Out, Half-Baked Plan"
 played: 2026-10-03
-in_game_date: 16 Jahrdrung 2512 (morning to afternoon; Berin: "the day before Festag")
+in_game_date: '16 Jahrdrung 2512 (morning to afternoon; Berin: "the day before Festag")'
 pcs_present: ["[[Boris Dorchen]]", "[[Hildegarde]]", "[[Berin Garibaldi]]", "[[Ganav]]"]
 tags: [session]
 aliases: []

@@ -1,14 +1,14 @@
 ---
 type: reference
 tags: [reference, scoreboard]
-sessions_covered: "01–47"
-last_updated: "[[Session 47 - The Hand That Feeds It|Session 47]]"
+sessions_covered: "01–49"
+last_updated: "[[Session 49 - The Head Count|Session 49]]"
 ---
 
 # Butcher's Bill
 
 A running tally of everything the party and its allies have killed, wounded, or taken
-alive. Covers **Sessions 01–47** (17 Nachexen – 20 Jahrdrung, 2512). *Sessions 43, 44, 45, 46 and 47 had no kills.*
+alive. Covers **Sessions 01–49** (17 Nachexen – 21 Jahrdrung, 2512). *Sessions 43, 44, 45, 46 and 47 had no kills. The plank-road ambush ran across Sessions 48 and 49.*
 
 > [!note] Two tiers of sourcing
 > **Sessions 23, 25, 27, 28, 36, 37, 38, 39, and 40** — the densest road-war, docks and
@@ -103,8 +103,8 @@ yet. Those entries below are still narrative-summary only.
 
 | | Count |
 |---|---|
-| Killed | **~38–41** |
-| Wounded, survived | **~37** |
+| Killed | **~42–46** |
+| Wounded, survived | **~41** |
 | Taken alive | **5** |
 | S27–28 road battle alone, GM-stated | **10–12** |
 | "20 heads, 5 GC" paid out by [[Captain Crais]] ([[Session 30 - Hanging Judge\|Session 30]]) | **narrated, not recounted** |
@@ -124,8 +124,8 @@ yet. Those entries below are still narrative-summary only.
 | Combatant | Standing | Killed | Wounded | Notes |
 |---|---|---|---|---|
 | [[Danderich Flisshausten\|Sir Danderich Flisshausten]] | Ally | **6+ transcript-confirmed** (human) | — | One S27 charge chained death blows through up to five targets |
-| [[Berin Garibaldi\|Berin "Orsetto" Garibaldi]] | Party | **4** (human) | 8 | Also took 2 prisoners alive and saved 2 enemy lives. S38: cut the elder ghoul's arm and put a sword through its eye. **S39: +1 probable ghoul** (the "cruel" one) |
-| [[Boris Dorchen]] | Party | **2** (monster) **+ ½ human (S40, shared)** | 13 + swarms | S23's claimed human kill did not hold up under transcript. S38: sling hit a ghoul's shoulder; sling crit dropped the elder ghoul prone. S39: a big sling hit on the ghoul biting Ganav, and a leg crit on another — no kill called |
+| [[Berin Garibaldi\|Berin "Orsetto" Garibaldi]] | Party | **4** (human) **+ 2 beastmen (S48)** | 9 | Also took 2 prisoners alive and saved 2 enemy lives. S38: cut the elder ghoul's arm and put a sword through its eye. **S39: +1 probable ghoul** (the "cruel" one) |
+| [[Boris Dorchen]] | Party | **2** (monster) **+ ½ human (S40, shared)** **+ 1 probable human (S48)** | 13 + swarms | S23's claimed human kill did not hold up under transcript. S38: sling hit a ghoul's shoulder; sling crit dropped the elder ghoul prone. S39: a big sling hit on the ghoul biting Ganav, and a leg crit on another — no kill called |
 | [[Mangold]] | Ally | **~2–3** (human, uncounted) | — | GM confirms at least 1 by name-adjacent token: "mark this one dead" |
 | [[Christina Asper]] | Ally | **1 transcript-confirmed** (human) | — | S28: "she killed him dead." Not zero after all |
 | [[Lucas Pollack]] | Ally | **1** (human) | 1 (werewolf) | Executed a surrendering bandit; dropped the werewolf, which escaped |
@@ -133,7 +133,9 @@ yet. Those entries below are still narrative-summary only.
 | [[Rolf]] | Party | **1** (ghoul) | 2 (human) | Outperforms two of the humans |
 | [[Pilpoul Ivri]] | Party | **1 probable** (ghoul) | 2 | |
 | [[Hildegarde]] | Party | **1** (ghoul) + **1 indirect** (human) **+ ½ human (S40, shared)** | 3 | S38: a scream-stun and a crushing crit that burst the elder ghoul's eyes. **S39: finished the elder with a coup de grace** — played by EndyShrike that night |
-| [[Orazio]] | Party | — | 3 | |
+| [[Orazio]] | Party | — | 3 | S48: fought under Berin through both ambush rounds |
+| [[Bella Sardi]] | Ally | **1** (beastman, S48) | 1 | Her first fight with the party |
+| Silver *(Boris's wolf-dog)* | Party | **1** (mutant beastman, S48) | — | Tore out its throat in her first fight |
 | [[Hoffman Jannitzer]] | Ally | **1** (vermin swarm) | — | Netted [[Matthaus Vogte]] |
 | [[Falconius Thorncobble\|Falconius "Connie" Thorncobble]] | Party *(departed)* | — | 1 (ghoul) | |
 | [[Ganav]] | Party | **1** (ghoul) | 1 (ghoul) | His kills as **"Hawkeye"** were on the other side of the ledger. S38: softened a ghoul for Boris's shot. **S39: spent his last Resolve to shake the poison, then killed a ghoul with a leg crit** |
@@ -278,7 +280,8 @@ All from [[Session 27 - Fight!|S27]] unless noted:
 | **Chaos beast / monster** | 2 | [[Sewer Horror]], [[Were-Rabbit]] |
 | **Animal / vermin** | ~20+ rabbits | [[Boris Dorchen\|Boris]] collected ~20 carcasses as proof; several swarms broken beyond that |
 | **Horse** *(non-combatant casualties)* | 2–3+, uncertain | [[Danderich Flisshausten|Danderich]]'s (S25, spine severed), a second that bled out later the same session, and [[Lucas Pollack|Pollack]]'s (S27–28) — the table itself lost count |
-| Dwarf, halfling, elf, gnome, beastman, greenskin, undead | **0** | Never fought one in 40 sessions |
+| **Beastman** | 7+ (plus Danderich's) | The plank-road ambush: [[Session 48 - Wolves of Unusual Size|S48]] 3 ungors (Berin 2, Bella 1) and a mutant (Silver); [[Session 49 - The Head Count|S49]] the grey gor (Orazio), the battleaxe gor (Berin), an ungor (Hoffman), and the wounded finished by Boris. Six beastman heads were taken. Beyond the pine, Danderich killed an enormous beastman and several ungors. See [[Beastmen]] |
+| Dwarf, halfling, elf, gnome, greenskin, undead | **0** | Never fought one in 49 sessions |
 
 ## Attribution vs. the payout
 
@@ -324,3 +327,49 @@ No one was killed and no combat took place in [[Session 46 - Faith, Gunpowder an
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]] — no kills, no fights
 No one was killed and no combat took place in [[Session 47 - The Hand That Feeds It|Session 47]] (from the transcript): the party questioned the Count's household at [[Levudaldorf]], took custody of [[Pankratz Zucker]] and set out east. Boris read beastman tracks at [[Wendel Grauhaupt]]'s lodge, and let a messenger pigeon fly rather than shoot it.
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]] — the plank-road ambush *(transcript; fight still in progress)*
+The party's **first beastman kills**. [[Astrid Hofhaimer]]'s outlaws and a brayherd ambushed the wagon a day east of [[The Welcome Rest]] (21 Jahrdrung). The session ended after two rounds, so this tally is provisional.
+
+**Killed**
+- **[[Berin Garibaldi|Berin]], 2 ungors.** Round one: having gashed an ungor archer's arm on the charge, he drove on and speared a second ungor through the chest (sucking chest wound; GM: *"we'll call him out of the game"*). Round two: he **killed the wounded archer** (*"you took him out"*), which caught his left leg with a crit as it died
+- **[[Bella Sardi|Bella]], 1 ungor**: the archer who had shot Boris. 19 damage plus a crit; the table called him *"uber dead"*
+- **Silver (Boris's wolf-dog), 1 mutant beastman** with an extra arm and a white eye: *"Silver tears into the throat of the little mutant beastman and rips out trachea and esophagus"*
+
+**Probable**
+- **[[Boris Dorchen|Boris]], 1 outlaw**, the man [[Ganav]] recognised from Astrid's band. Hildegarde hit him first with her hand crossbow (8 damage, with Fortune); Boris's arrow hit him, and a second arrow, bought with group advantage, went into his face. GM: *"Oh yeah, he's done. With three stunned, he's toast."* Death not confirmed, so this is probable, with Hildegarde assisting
+
+**Wounded / fled**
+- [[Hildegarde]]: heavy crossbow bolt into an ungor's leg (round one)
+- Bella: an ungor cut to the hip. A wounded ungor "hopping on one hoof" later fled down the road
+- Berin and [[Orazio]]: a shield-bearing outlaw took the blows on his shield and is still standing
+- **Fled:** two ungors (one squealing into the woods in round one, one down the road in round two)
+
+**Still standing when the session ended:** two gors, the shield-bearing outlaw, a wolf-hatted handler, and a gap-toothed outlaw with a chained three-horned mutant. Danderich, Heidi and von Bora are fighting something unseen beyond the felled pine.
+
+**Party side:** Bella's mail soaked a hit (1 Wound); Boris took a heavy arrow hit; Hoffman was hit hard; Berin took a leg crit and a gor's glancing blow to the right arm. Mungo's blunderbuss fumble hurt only his pride.
+
+## [[Session 49 - The Head Count|Session 49]] — the plank-road ambush ends *(transcript)*
+Rounds three and four of the ambush that began in [[Session 48 - Wolves of Unusual Size|Session 48]] (21 Jahrdrung), then the aftermath. [[Astrid Hofhaimer]] joined the fight in wolf form and was **wounded but escaped**.
+
+**Killed**
+- **[[Orazio]], the grey gor.** [[Boris Dorchen|Boris]]'s arrow critted its leg (prone, stunned); [[Berin Garibaldi|Berin]]'s spear hit but didn't kill; Orazio's rearing stomp finished it (GM: *"Let's just call him"*). Assisted by Boris and Berin
+- **[[Berin Garibaldi|Berin]], the battleaxe gor**, charging on Orazio beside [[Bella Sardi|Bella]]: two crits to the right arm. GM: *"I think he is effectively dead too. So I'm calling him dead"*
+- **[[Hoffman Jannitzer|Hoffman]], 1 ungor**: a sword crit to the head (GM: *"we'll call that ungor deceased"*)
+- **[[Boris Dorchen|Boris]], the wounded beastmen** left bleating on the road: he cut their throats after the fight (number not stated)
+- **Ganav's old comrade from Astrid's band** (S48's "probable" for Boris, with Hildegarde assisting) **died of his wounds** in [[Ganav]]'s arms after a failed Very Hard Heal test. **Now confirmed: Boris, with Hildegarde assisting**
+
+**Captured, then executed**
+- **The shield-bearing outlaw** with the ruinous sign on his forehead: dropped alive by **Boris**'s headshot between the wagon walls (a non-lethal crit), questioned under **Berin**'s intimidation, then **executed by Berin** (*"The teachings of Myrmidia do not permit any mercy for unrepentant enemies of humanity"*)
+
+**Wounded / fled**
+- **[[Astrid Hofhaimer]]** (wolf form): two arrows from Boris, a head crit from [[Ganav]] (stunned), then driven off by the tawny wulfen. Escaped south
+- One ungor fled in round three. The wolf-hatted handler, the gap-toothed outlaw and the chained three-horned mutant were not mentioned again in play
+
+**The head count:** Boris bagged **two human heads and six beastman heads** for bounty.
+
+**Allies, not the party**
+- [[Danderich Flisshausten|Danderich]], beyond the pine: **the enormous beastman** (*"twice my size, and it went down like a felled ox"*) and several ungors, by his own account; [[Heidi Ubermann|Heidi]] says there were half a dozen. Berin's version to the Sisters: "six of the beasts by himself"
+- [[Christina Asper|Asper]] and [[Lucas Pollack|Pollack]] **"took out" a small party** that came up behind the column (number not stated)
+
+**Party side:** [[Pankratz Zucker]] was clubbed on the wagon; [[Dr. von Bora|von Bora]] took a cut to the head beyond the pine. Silver, Boris's horse and most of the party were gripped by fear of Astrid's howl.

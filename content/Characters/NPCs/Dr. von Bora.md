@@ -42,6 +42,8 @@ A doctor of spirituality (not medicine) from the University of Altdorf, seeking 
 - [[Session 45 - This Is a Twofer]]
 - [[Session 46 - Faith, Gunpowder and Steel]]
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]] *(came back wounded)*
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - **Hired the party.** Berin, Boris and [[Bella Sardi]] called at his manor house; he had found no other guards and was glad of the extra sword. He wants to reach at least the **Kislev border** to compare the beliefs, stories and customs of the peoples there
@@ -55,3 +57,12 @@ A doctor of spirituality (not medicine) from the University of Altdorf, seeking 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - **Stiffened when the Count spoke of lycanthropy** in the courtyard, while pretending to inspect something in a corner (Boris noticed). The first reaction to anything the party has seen from him
 - Rejoined the group at the end of breakfast and travels on east with the party
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Talked earnestly with [[Pankratz Zucker]] about Taal, the forest, the old ways and the **wulfen**
+- After the giant wolf appeared at [[The Welcome Rest]], he stood at its tracks staring into the forest for two minutes. *"I just wanted to see whether it was a wolf. It was not."* He has been **collecting information about lycanthropes for some time** and is convinced it was **some kind of werewolf**
+- In the ambush he joined [[Danderich Flisshausten|Danderich]]'s charge ("do you want to see what a real warrior does?"), brushing off Berin's warning that it was a trap, and was **cut off beyond the felled pine**
+
+## [[Session 49 - The Head Count|Session 49]]
+- Came back over the felled pine with **a deep cut on his head**: *"You were right. I should have stuck with you."*
+- Shaken and quiet. One of the men he fought had **a brass skull on a leather cord and laughed while he fought**: *"I'd read about men like that. I'd never met one."*

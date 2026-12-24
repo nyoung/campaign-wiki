@@ -62,3 +62,11 @@ Open hostile target — bounty available, no personal contact yet.
 - [[Father Reinprecht Teschitz]]: the Howling Ones are in league with the Ruinous Powers; captured beastmen bear the Blood God's symbol, and werewolves tied to it (Astrid's kind) have recently moved into this part of Ostland
 - [[Dahlbert Lochner]] heard the Howling Ones had become much less of a problem on the Ferlangen–Wolfenburg road
 - See [[Lycanthropy]]
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- [[Pankratz Zucker]] told [[Ganav]] that the band he rode with was led by **a usurper** using the Howling Ones' name
+- An outlaw from **Astrid's band** fought alongside beastmen in the ambush on the plank road (21 Jahrdrung)
+
+## [[Session 49 - The Head Count|Session 49]]
+- [[Astrid Hofhaimer]] led the plank-road ambush in person, as a wolf wearing a brass skull, and **has thrown in with the beastmen** (Ganav's dying comrade). Her men wear brass skulls too
+- A **tawny wulfen** of [[Pankratz Zucker]]'s true cult drove her off. Zucker: *"Your Watch said there was one cult. You've just seen two."*

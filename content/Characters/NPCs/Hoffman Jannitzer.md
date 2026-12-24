@@ -84,6 +84,8 @@ Met outside the [[Collegium Theologica]] in [[Session 04 - The Investigation]]. 
 - [[Session 45 - This Is a Twofer]]
 - [[Session 46 - Faith, Gunpowder and Steel]]
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]] *(killed an ungor)*
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - Leaves Wolfenburg with the party, still bound to the hunt for [[Professor Udo Stradovski|Stradovski]]. Greeted by [[Count Konstantin von Pirkheimer|the Count]] at [[Levudaldorf]] with a Verenan greeting
@@ -93,3 +95,9 @@ Met outside the [[Collegium Theologica]] in [[Session 04 - The Investigation]]. 
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - [[Cornelius Blacher]] identified the brew that knocked him out as a venom-based soporific in olive oil, from a creature he couldn't name
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- In the ambush he leapt out of the wagon to crouch behind a boulder, and took a hard hit from an ungor
+
+## [[Session 49 - The Head Count|Session 49]]
+- **Killed an ungor** with a sword blow to the head; his lasso failed later. The horse Boris rides is **his**

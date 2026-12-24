@@ -47,6 +47,7 @@ A **former member of the [[Black Cloak Lurkers Below]]** who has since **sought 
 - [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan]] *(met; rescued from the temple)*
 - [[Session 41 - Too Warm for Me]] *(pressed; confessed; carried out of the city in a hearse)*
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
 
 ## Session 37 — Especially the Hugs
 - **Named for the first time.** At the [[Temple of the All Gods (Wolfenburg)|Temple of the All Gods]], [[Christina Asper]] led the party to the Altar of Solkan and — after a long pause — admitted she needed help with a deeply personal matter: her close friend Hilde, trapped in the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]] and hunted by both gangs
@@ -78,3 +79,6 @@ A **former member of the [[Black Cloak Lurkers Below]]** who has since **sought 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - **[[Dahlbert Lochner]]** sought her out at breakfast: he knew her from the Wolfenburg Temple of Shallya and is recruiting Shallyan priests and aspirants for Seuchenshof. She talked around the fact that she had fled Wolfenburg ("if I see them, I'll let them know")
 - The Count's parting handshake with her lingered
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Stayed with Asper and Pollack as they hung back watching for pursuers on 21 Jahrdrung

@@ -128,3 +128,15 @@ Comes from the Drakwald forests, where he hunted dangerous creatures. His father
 - **Saw a pigeon with a red ribbon on its leg** flying east from Levudaldorf and let it go
 - **Met [[Wendel Grauhaupt]]**, the Verderer: read the **beastman tracks** shadowing a group of deer, put an arrow in a birch at fifty yards, and was given a **half-wild wolf-dog** to train. If he brings it back more agreeable, Grauhaupt will take him on as an **apprentice** and teach him to track. Received a **[[Verderer's Hunting Warrant]]**. The dog has no settled name (he suggested "Hilda")
 - Lingering fever from his infection; Dr Laubrich prescribed herbs and ginger tea with honey
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- **Named the wolf-dog Silver** (medium-sized). First Charm Animal test passed: she follows on a slack leash. Second failed badly: she snapped at his food and lost a step. She **dropped flat in submission** before the giant wolf. He slept beside her in the Welcome Rest's stable
+- Read the giant wolf's prints: pads larger than a man's hand, four to five feet tall, comparable only to Astrid in wolf form
+- Told von Bora not to wander off alone
+- In the ambush: took an arrow from an ungor archer and went to cover; with group advantage, put an arrow into the face of the outlaw from Astrid's band, taking him out of the fight. **Silver killed a mutant beastman**
+
+## [[Session 49 - The Head Count|Session 49]]
+- Opened with a crit to the grey gor's leg. After mastering his fear with a Resolve point, he put **two arrows into Astrid** in wolf form. Back in the saddle, he **dropped the shield-bearing outlaw alive** with a headshot between the wagon walls
+- Cut the throats of the wounded beastmen and **bagged the heads (two men, six beastmen): "the head count"**
+- Followed the wolves' trail south and **tasted Astrid's blood: corrupted and foul**
+- Silver and his (Hoffman's) horse both fled the howl

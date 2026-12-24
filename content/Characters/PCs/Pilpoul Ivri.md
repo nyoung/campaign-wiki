@@ -5,7 +5,7 @@ species: unknown
 career: Agitator
 career_path:
   - Agitator
-status: alive
+status: retired
 status_tier:
 status_standing:
 age:

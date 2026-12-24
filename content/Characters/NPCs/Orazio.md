@@ -28,3 +28,11 @@ In [[Ferlangen]] in [[Session 20 - Never Mention Prostitutes|Session 20]], after
 - [[Session 14 - The Fall of Condradine|Session 14]]
 - [[Session 15 - Stradovski's Guide to Selling Out Your Friends|Session 15]]
 - [[Session 20 - Never Mention Prostitutes|Session 20]] *(learned to come when called)*
+- [[Session 48 - Wolves of Unusual Size|Session 48]] *(the plank-road ambush)*
+- [[Session 49 - The Head Count|Session 49]] *(killed the grey gor)*
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Charged across the ditches into the ambush and fought alongside Berin; the second gor swung at him and fumbled twice, and he **shook off his fear**
+
+## [[Session 49 - The Head Count|Session 49]]
+- Reared and stomped the stunned **grey gor** to death after Berin's spear. Carried Berin's charge into the battleaxe gor

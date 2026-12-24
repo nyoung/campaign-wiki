@@ -60,6 +60,8 @@ Assigned to them by [[Hoffman Jannitzer]] in [[Session 04 - The Investigation]].
 - [[Session 28 - A Knight to Dismember]]
 - [[Session 45 - This Is a Twofer]]
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - Brought the wagon round, refilled and restocked, as the party left Wolfenburg; the **number of chickens has doubled** and he will not say how. The inn sighed with relief as he left
@@ -67,3 +69,11 @@ Assigned to them by [[Hoffman Jannitzer]] in [[Session 04 - The Investigation]].
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - Hildegarde brought him a slice of banquet pie. Zucker rides chained in his wagon
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- The sisters' quartermaster at [[The Welcome Rest]] raised his wagon's sides into **walls with crossbow ports**
+- In the ambush he raised the walls, then fired his blunderbuss from the hip: a **black-powder fumble** that knocked him onto his backside
+
+## [[Session 49 - The Head Count|Session 49]]
+- Recovered and reloaded his blunderbuss; unafraid of the wolf, he went at the outlaw attacking Zucker with his halfling sword
+- Supplied **three wood axes** to clear the felled pine, and lantern oil (loaned in Wolfenburg) for the night drive

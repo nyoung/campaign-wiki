@@ -1,0 +1,19 @@
+REFERENCE IMAGE: the attached image is this exact character's existing portrait. Keep the SAME woman: identical face shape, features, eye colour, skin tone, apparent age and short brown hair, so she is instantly recognisable. Give her a NEW LOOK: NO hat of any kind, and new clothing as described below. Repaint in a richer, higher-contrast painted style.
+
+Square 1:1 character concept portrait, plain white background. Three-quarter view from mid-thigh up, figure centered in frame, with a clear margin above the top of her head, full upper body, arms, hands, and hips visible. NOT a head-and-shoulders close-up and NOT a full-body shot. The face is well lit and clearly readable.
+
+Subject: a lean, hard human woman in her late twenties, a witch hunter sworn to Solkan, the Empire's cold god of law and vengeance; travel-worn and dangerous, with the stillness of someone who has seen too much. Her right cheek was torn open by the claws and teeth of a monstrous werewolf and has healed into a vivid, jagged scar: a ragged, puckered wound running from the corner of her mouth back across the cheek toward the ear, closed with crude black stitch marks, still pinkish-red and raw at the edges. Standing squared and still, a long wheel-lock pistol held low in her right hand pointing at the ground, her left hand resting on the hilt of a sword at her hip. Anatomically correct hands with four fingers and a thumb each. Cold, level, unblinking stare straight at the viewer; jaw set; no smile.
+
+Face: pale, cool-toned skin with faint freckles; grey-green eyes; straight dark brows; the jagged stitched werewolf scar across her right cheek as described.
+
+Hair: short, choppy dark-brown hair, cropped to the jaw and pushed back off her face, a few strands falling across her brow; bareheaded, no hat, hood down.
+
+Attire: practical late-16th-century witch hunter's travelling clothing. A long, high-collared coat of black oiled leather, open at the front, its hood down and gathered at the back of the neck; beneath it a close-fitting doublet of deep slate-blue wool with pewter buttons and a short mail shirt showing at the hem; a broad black belt with a pewter buckle carrying the sword and a second holstered wheel-lock pistol; a pewter clenched-fist badge of Solkan pinned at the collar and a pewter Solkanite medallion on a chain at her chest; dark grey breeches and tall black riding boots; black leather gloves. Severe, well-made and well-maintained, nothing ornamental. Believable historical textiles with visible stitching — fabric quality, tailoring, and condition (patched and worn vs. crisp and well-made) follow the character's actual wealth and station, not a default.
+
+Style: high-detail painted illustration with clean, well-defined edges, in the manner of a polished tabletop RPG character portrait. Smooth, confident painted shading with clear form and soft transitions within each plane; no heavy black ink outlines and no comic-book or cel-shaded look. Edges are defined by value and colour contrast, not by drawn lines. Restrained surface texture: render the leather, wool and hair with a few controlled strokes, not dense dry-brush noise.
+
+Value and colour: strong contrast with true near-black darks in the black leather coat and boots and their deepest folds, and bright clean highlights on the pewter badge, medallion and buttons, the steel of the pistol and sword hilt, her eyes and the edge of the scar. One cool colour mass (the deep slate-blue doublet and the steel) set against the warm, raw pinkish-red of the scar, her pale skin and the brown wood of the pistol stock. Rich, saturated colour; not washed out, not sepia, not a single grey palette.
+
+Lighting: clear directional light from upper left with a crisp light/shadow edge.
+
+Background: solid plain white, no scenery, no gradient, no vignette, no border.

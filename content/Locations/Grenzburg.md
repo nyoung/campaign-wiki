@@ -39,3 +39,6 @@ A manned border town on the road east from [[Levudaldorf]], the last stop before
 - [[Count Konstantin von Pirkheimer|The Count]] has dealings with its **Grand Master** and gave the party a sealed [[Letter of Introduction to the Grand Master of Grenzburg|letter of introduction]]
 - The **Sisters of Sigmar** keep rest stops along the road there ([[Father Reinprecht Teschitz|Teschitz]])
 - [[Pankratz Zucker]] expects to be tortured and hanged from the balustrade there
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Eldred Warhoff, a trader on the plank road: the **Grand Master** is a tyrant with a heavy hand (executions, the hanged on display); **no maps** are allowed; locals give no directions; lodgings must be happened across

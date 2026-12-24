@@ -1,5 +1,14 @@
 import { QuartzConfig } from "./quartz/cfg"
 import * as Plugin from "./quartz/plugins"
+import { byDateAndAlphabeticalFolderFirst, SortFn } from "./quartz/components/PageList"
+
+// Session notes list in session order; every other folder keeps the default sort.
+const bySessionNumber: SortFn = (f1, f2) => {
+  const n1 = Number(f1.frontmatter?.session_number)
+  const n2 = Number(f2.frontmatter?.session_number)
+  if (n1 && n2) return n1 - n2
+  return byDateAndAlphabeticalFolderFirst(config.configuration)(f1, f2)
+}
 
 /**
  * Quartz 4 Configuration
@@ -14,7 +23,7 @@ const config: QuartzConfig = {
     enablePopovers: true,
     analytics: null,
     locale: "en-US",
-    baseUrl: "nyoung.github.io/camapign-wiki",
+    baseUrl: "nyoung.github.io/campaign-wiki",
     ignorePatterns: ["private", "_Templates", ".obsidian"],
     defaultDateType: "modified",
     theme: {
@@ -76,7 +85,7 @@ const config: QuartzConfig = {
       Plugin.AliasRedirects(),
       Plugin.ComponentResources(),
       Plugin.ContentPage(),
-      Plugin.FolderPage(),
+      Plugin.FolderPage({ sort: bySessionNumber }),
       Plugin.TagPage(),
       Plugin.ContentIndex({
         enableSiteMap: true,

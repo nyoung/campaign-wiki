@@ -47,6 +47,8 @@ Visibly resentful of [[Danderich Flisshausten]] and the institution that has ove
 - [[Session 26 - A Night in the Country]]
 - [[Session 45 - This Is a Twofer]]
 - [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - Rode with [[Danderich Flisshausten|Danderich]] when he attached himself to the party's caravan out of Wolfenburg
@@ -54,3 +56,9 @@ Visibly resentful of [[Danderich Flisshausten]] and the institution that has ove
 
 ## [[Session 47 - The Hand That Feeds It|Session 47]]
 - Told the party how Danderich left the Ulrican party at the ghoul inn; she has no reason to protect him. Travels on east with the party
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- Followed [[Danderich Flisshausten|Danderich]]'s charge at the feeding beastmen and was **cut off with him** by the felled pine
+
+## [[Session 49 - The Head Count|Session 49]]
+- Fought beside Danderich beyond the pine: half a dozen beastmen, one of them enormous

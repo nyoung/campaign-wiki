@@ -231,3 +231,6 @@ Locate [[Professor Udo Stradovski]] and return him to [[Middenheim]] before the 
 - **Motive:** Stradovski asked the Count to fund research into **lycanthropy** as a cure-all, and believes its source lies **at the border or in Kislev**
 - His valet, coachman and the town stables: a guarded satchel, a locked room, friction with Schraeder, and a stout horse with eight days' provisions bought with **newly minted Nordland coins**
 - The party has set out east on the plank road toward [[Grenzburg]], with a letter of introduction to its Grand Master
+
+## [[Session 48 - Wolves of Unusual Size|Session 48]]
+- **[[The Welcome Rest]]:** [[Sister Camilla Mattes]] remembered him: a doctor travelling alone on a stout bay, satchel on his knee through supper, who asked whether **the wolf-sickness was as bad in this part of the forest as people say**, and rode on east
