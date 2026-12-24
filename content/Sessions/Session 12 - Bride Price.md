@@ -100,7 +100,7 @@ The party departed [[Beeckerhoven]] on the northern coastal road, headed for [[F
 
 ### Outside — Confronting the Husband
 
-- [[Karyssa Bucer]]'s former husband followed [[Hildegarde]] outside to thank her for doubling his payment
+- [[Karyssa's Former Husband|Karyssa's former husband]] followed [[Hildegarde]] outside to thank her for doubling his payment
 - This only inflamed her further; she tore into him, calling him a scumbag for selling his family for less than the price of a horse
 - When he joked he might have married her instead, [[Hildegarde]] slapped him hard across the face; laughing, he wandered back toward his dilapidated farm, humiliated but pleased with his windfall
 

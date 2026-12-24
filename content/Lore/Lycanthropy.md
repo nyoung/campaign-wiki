@@ -11,7 +11,7 @@ tags: [lore]
 # Lycanthropy
 
 ## Summary
-There is more than one kind of werewolf in Ostland. The party has learned of two: the **wulfen**, tied to the old nature faiths and tolerated in some places, and the **lapou**, chaotic werewolves of the Blood God. [[Astrid Hofhaimer]] is a lapou.
+There is more than one kind of [[Werewolf|werewolf]] in Ostland. The party has learned of two: the **wulfen**, tied to the old nature faiths and tolerated in some places, and the **lapou**, chaotic werewolves of the Blood God. [[Astrid Hofhaimer]] is a lapou.
 
 ## Full Details
 - **Different kinds** ([[Father Reinprecht Teschitz|Teschitz]], [[Session 47 - The Hand That Feeds It|Session 47]]): some lycanthropy is associated with **Taal** or even **Ulric** and is tolerated in some places, sometimes by Ulricans and never by Sigmarites. The evil kind serves the Ruinous Powers

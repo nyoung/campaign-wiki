@@ -12,7 +12,7 @@ A small roadside shrine on the rocky highland road between [[Hasselhund]] and [[
 
 ## Description
 
-Built of **rough-hewn stone columns** in a style suggesting the **old nature spirits** — possibly [[Taal]]'s domain. It sits on a slight rise with **good sightlines in both directions** and a **sheer cliff protecting one flank**, which [[Berin Garibaldi|Berin]] judged the best defensible position the caravan was likely to find before dark. A thin trail of woodsmoke rising from the shrine first drew the party's attention.
+Built of **rough-hewn stone columns** in a style suggesting the **old nature spirits** — possibly Taal's domain. It sits on a slight rise with **good sightlines in both directions** and a **sheer cliff protecting one flank**, which [[Berin Garibaldi|Berin]] judged the best defensible position the caravan was likely to find before dark. A thin trail of woodsmoke rising from the shrine first drew the party's attention.
 
 ## Key NPCs
 

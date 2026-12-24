@@ -47,6 +47,10 @@ He explicitly denies that he was the one who shot [[Pilpoul Ivri|Pilpoul]].
 - Bears a hawk-and-eye device on his shoulder
 - Wounded in the shoulder (cracked scapula); arrow still lodged, needs a surgeon in [[Wolfenburg]]
 
+## Session 27 — The Failed Bluff
+- His decoy satchel was exposed by [[Dickus]], and his shouted claim that Dickus meant to steal the notes convinced nobody
+- Called to his old comrades to flee before the knights killed them all; most ignored him
+
 ## Session 28 — Grief and a Grave
 - Helped [[Mungo Mudfoot|Mungo]] regain control of the bolting wagon during the ambush
 - Dug **[[Herman Wurt]]**'s grave with his own hands and spoke Sigmarite condolences over the body
@@ -55,7 +59,7 @@ He explicitly denies that he was the one who shot [[Pilpoul Ivri|Pilpoul]].
 - Turned over to the [[Wolfenburg]] city courts bailiff to await a preliminary hearing for his time with the [[Howling Ones]]; held in a cell
 
 ## Session 30 — Trial and Marriage
-- Delivered an unexpectedly eloquent courtroom defense before **Magistrate Gawinus**, arguing he had been a healer forced into service, never a raider
+- Delivered an unexpectedly eloquent courtroom defense before **[[Magistrate Gawinus]]**, arguing he had been a healer forced into service, never a raider
 - **Pivoted to a genuine, on-the-spot marriage proposal to [[Hildegarde]]**, arguing no sentence could be sterner than lifelong matrimony
 - Sentenced to **death by hanging** regardless; saved when **[[Berin Garibaldi|Berin]]** invoked a rarely used statute and paid three gold crowns to take personal legal custody of him
 - Punched in the jaw by [[Hildegarde]] the moment he stepped free; she informed him she'd settle for no fewer than **five children**
@@ -69,7 +73,30 @@ He explicitly denies that he was the one who shot [[Pilpoul Ivri|Pilpoul]].
 - [[Session 28 - A Knight to Dismember]]
 - [[Session 29 - Wolfenburg]]
 - [[Session 30 - Hanging Judge]]
+- [[Session 31 - Surgical Theater]]
+- [[Session 32 - A Tooth For a Tooth]]
+- [[Session 33 - Plot Twist]]
+- [[Session 35 - The Heist of the Heist]]
+- [[Session 37 - Especially the Hugs]]
+- [[Session 38 - A Sacrifice I Am Willing to Make]]
 - [[Session 39 - Vacate It for a Week, or Vacate It Permanently]]
+- [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan]]
+- [[Session 41 - Too Warm for Me]]
+- [[Session 42 - I Almost Killed You All]]
+- [[Session 43 - A Mighty Gift]]
+- [[Session 44 - Not Today, Unfortunately]]
+- [[Session 45 - This Is a Twofer]]
+- [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
+
+## Sessions 31–38
+- **[[Session 31 - Surgical Theater|Session 31]]:** The arrowhead was cut out of his shoulder at the [[Physicians' Guild (Wolfenburg)|Physicians' Guild]]; he nearly bled out. At [[Schraeder's House]] he called the painted wolf a clumsy fake and **found the [[Classical Medical Note|hidden page]]** of Stradovski's research
+- **[[Session 32 - A Tooth For a Tooth|Session 32]]:** Watched [[Megrita's Anchor Boarding House|Megrita's Anchor]] with [[Boris Dorchen|Boris]]
+- **[[Session 33 - Plot Twist|Session 33]]:** Bought a book on treating wounds as a gift
+- **[[Session 35 - The Heist of the Heist|Session 35]]:** Rejoined the party. Repeated that no true cultist would own the mark at Schraeder's: **deliberate misdirection**
+- **[[Session 37 - Especially the Hugs|Session 37]]:** Turned up with Boris smelling of liquor and stick rat
+- **[[Session 38 - A Sacrifice I Am Willing to Make|Session 38]]:** Went down through the catacombs. Wounded one ghoul and was poisoned by another
 
 ## Session 39 — Vacate It for a Week, or Vacate It Permanently
 - Poisoned by a ghoul's bite; **spent his last point of Resolve** to clear it, then **killed a lesser ghoul** with a critical that cracked its shin in half
@@ -80,6 +107,10 @@ He explicitly denies that he was the one who shot [[Pilpoul Ivri|Pilpoul]].
 - Told Berin he will always put himself at risk rather than let Berin do so: *"I feel like I owe you"*
 - Argued the **docks** are the gangs' weak point for getting [[Hilde Muntz]] out
 
+## Sessions 40–41
+- **[[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]]:** Led the way through the sewers. His bad arm kept him out of the bridge fight, so he guarded the gate and helped [[Snorri Belgrimson]] open it
+- **[[Session 41 - Too Warm for Me|Session 41]]:** Proposed the ambush at the temple gate with the ring as bait, and stayed behind with [[Boris Dorchen|Boris]] and [[Hildegarde]]'s pistol crossbow
+
 ## [[Session 42 - I Almost Killed You All|Session 42]]
 - Hid as a statue, was spotted, bluffed (*"you don't think I'd come alone"*), then fought: the pistol crossbow shot ricocheted off the ceiling (−50), his sword missed repeatedly
 - **Chased [[Karel Vantz]] and took an 11-critical on his already broken arm — now a major broken bone plus a ruined elbow.** Stunned, bleeding, no Resolve; stopped the bleeding with a Fortune re-roll and a bandage; **fatigued**. Needs surgery
@@ -88,6 +119,11 @@ He explicitly denies that he was the one who shot [[Pilpoul Ivri|Pilpoul]].
 ## [[Session 43 - A Mighty Gift|Session 43]]
 - **Healed.** [[Gammer Isolde Ulricht]] washed his arm and the **[[Shallya's Tears]]** miracle set the bones, rebuilt the elbow and regrew the muscle: no longer broken or healing. He felt *"the direct hand of a goddess"* and means to be worthy of it, preferring to be **recognised** rather than rewarded
 - Examined [[Gerd Breytenbach|Gerd]] with Heal (difficult) and found no prior illness. Suggested hiring someone for the road
+
+## [[Session 44 - Not Today, Unfortunately|Session 44]]
+- Went into the [[Shallyan Orphanage]] as **"Mr Costanza"**, an out-of-work innkeeper. The doctors thought him honest but not charming, and refused the couple
+- Spotted a **smirking, androgynous Shallya** among the statues
+- Bought a leather jack, a skullcap and a one-handed warhammer
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - Staked out the Physicians' Guild with Hildegarde; at [[The Morgue (Wolfenburg)|The Morgue]] pressed [[Dr Mihai Buchner]] hard on his supposed discomfort at the orphanage (a misread: Buchner was simply bored)

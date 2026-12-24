@@ -23,6 +23,11 @@ tags: [hub]
 - [[Session 37 - Especially the Hugs]]
 - [[Session 38 - A Sacrifice I Am Willing to Make]]
 - [[Session 39 - Vacate It for a Week, or Vacate It Permanently]]
+- [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan]]
+- [[Session 41 - Too Warm for Me]]
+- [[Session 42 - I Almost Killed You All]]
+- [[Session 43 - A Mighty Gift]]
+- [[Session 44 - Not Today, Unfortunately]]
 
 ## Locations
 - [[Amman Estate]]
@@ -90,7 +95,6 @@ tags: [hub]
 - [[Professor Melancthon]]
 - [[Reiner Kolber]]
 - [[Snorri Belgrimson]]
-- [[Watch Captain (Wolfenburg)]]
 
 ## Factions
 - [[Black Cloak Lurkers Below]]

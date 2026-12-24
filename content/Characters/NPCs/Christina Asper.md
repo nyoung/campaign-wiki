@@ -3,8 +3,8 @@ type: npc
 hub: "Wolfenburg"
 species: Human
 career: Witch Hunter
-faction: "[[Fraternal Order of Witch-Hunters]]"
-location: "Travelling east with the party; at [[Levudaldorf]] (Session 45)"
+faction: "Fraternal Order of Witch-Hunters"
+location: "[[The Sisters' Second Outpost]] on the road to [[Grenzburg]], with the party (Session 49)"
 status: alive
 disposition: suspicious
 first_seen: "[[Session 17 - Asper-ated]]"
@@ -15,12 +15,12 @@ aliases: [Asper, Christina]
 # Christina Asper
 
 ## Description
-A strikingly young witch hunter — perhaps in her mid-twenties — clad in the dark vestments of her order. A wide-brimmed hat sits on her head so perfectly starched it forms a flawless circle. A silver fist entwined with serpents — the symbol of [[Solkan]] — gleams at her chest. She speaks precisely, records everything in a small leather journal in handwriting so uniform it looks printed by a press, and drinks spiced wine. Her eyes are appraising and she does not look away first in any contest of wills.
+A strikingly young witch hunter — perhaps in her mid-twenties — clad in the dark vestments of her order. A wide-brimmed hat sits on her head so perfectly starched it forms a flawless circle. A silver fist entwined with serpents — the symbol of Solkan — gleams at her chest. She speaks precisely, records everything in a small leather journal in handwriting so uniform it looks printed by a press, and drinks spiced wine. Her eyes are appraising and she does not look away first in any contest of wills.
 
 The party surmised that to achieve full witch hunter rank at her age, she must have done so through exceptional ability and merit alone.
 
 ## Role / Occupation
-Witch hunter of the [[Fraternal Order of Witch-Hunters]], dispatched by the **University of Altdorf** to assist the party in the pursuit of [[Professor Udo Stradovski]]. Her explicit orders are to **assist, not initiate investigations**. A devout Solkanite — she describes her role not as a judge but as an **executioner**, and her worldview is starkly black and white: discipline, purity, and perfection in all aspects of life.
+Witch hunter of the Fraternal Order of Witch-Hunters, dispatched by the **University of Altdorf** to assist the party in the pursuit of [[Professor Udo Stradovski]]. Her explicit orders are to **assist, not initiate investigations**. A devout Solkanite — she describes her role not as a judge but as an **executioner**, and her worldview is starkly black and white: discipline, purity, and perfection in all aspects of life.
 
 ## Personality
 Cold, disciplined, relentless. She made no effort to hide her low opinion of the party as a whole. She listened to [[Pilpoul Ivri|Pilpoul]]'s reckless accusation against her with a steely glare and then, pointedly, gestured for them to sit down and talk. She recorded every detail the party shared with meticulous precision. She has a low tolerance for sidetrack and was pounding on doors at first light the next morning, declaring daylight was burning.
@@ -29,8 +29,8 @@ Cold, disciplined, relentless. She made no effort to hide her low opinion of the
 
 ## Relationships
 - **University of Altdorf** — her dispatching authority
-- **[[Fraternal Order of Witch-Hunters]]** — her order
-- **[[Solkan]]** — her god
+- **Fraternal Order of Witch-Hunters** — her order
+- **Solkan** — her god
 - **[[Lucas Pollack]]** — fellow witch hunter, left behind in [[Ferlangen]]
 - **Party** — ostensibly allied, personally disdainful; most tolerant of [[Boris Dorchen|Boris]]
 
@@ -92,11 +92,11 @@ On the road to the [[Pewter Merchant]], she allowed [[Pilpoul Ivri|Pilpoul]] to 
 - Her horse was **critically wounded** in the opening volley of the second ambush; she abandoned it and took cover with both pistols drawn
 - When the **monstrous wolf** charged, she **stood her ground and kept firing** — but it was on her before she could land a shot
 - The beast **tore a ragged flap of flesh from her cheek and broke her jaw** with a sickening crack, leaving her face a ruin; she stayed conscious and defiant, managing to raise her pistol even as it loomed over her (the shot deflected)
-- [[Berin Garibaldi|Berin]] stabilised the bleeding and broken bones with bandages and prayers to [[Myrmidia]]; she will need a proper surgeon in [[Wolfenburg]]
+- [[Berin Garibaldi|Berin]] stabilised the bleeding and broken bones with bandages and prayers to [[Knights of the Blazing Sun|Myrmidia]]; she will need a proper surgeon in [[Wolfenburg]]
 - Afterward she **thanked [[Boris Dorchen|Boris]]** through clenched, broken teeth for the arrow that drove the wolf off — then **pushed him away** and went to see to the horses, unwilling to let anyone see how shaken she was. The first real crack in her composure the party has witnessed.
 
 ## Session 26 — A Reckoning Owed
-- Recovered overnight at the [[Wayside Shrine]] camp despite her broken jaw and torn cheek; [[Berin Garibaldi|Berin]] healed her wounded horse with a prayer to [[Myrmidia]]
+- Recovered overnight at the [[Wayside Shrine]] camp despite her broken jaw and torn cheek; [[Berin Garibaldi|Berin]] healed her wounded horse with a prayer to [[Knights of the Blazing Sun|Myrmidia]]
 - When [[Berin Garibaldi|Berin]] proposed baiting a counter-ambush after [[Astrid Hofhaimer]]'s noon ultimatum, **Asper cocked her pistol and declared she owed the great wolf a reckoning** — fully committed to the fight to come
 
 ## Session 29 — Arrival in Wolfenburg

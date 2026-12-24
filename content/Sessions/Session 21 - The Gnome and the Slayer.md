@@ -125,7 +125,7 @@ Gromril explained that he was looking for passage to [[Wolfenburg]] and had been
 - **[[Gromril van Aelst]]** — gnome merchant; in [[Ferlangen]] collecting promissory notes; hired the party to escort his coach to [[Wolfenburg]] for **10 GC**; identified [[Klaus von Kolditz]] and [[Anton Kristov]] as traffickers
 - **[[Mangold]]** — dwarf slayer; orange mohawk, tattooed arms; Gromril's bodyguard; charges thieves on instinct, returns with the recovered purse
 - **[[Lefty Longshanks|Lefty]]** — halfling coach driver in Gromril's employ (mentioned, not yet met)
-- **Brewery waitress** at [[Sam Bugman's Brewery]] — sold [[Beardtangle]] and [[Bugman's Best]]; offered the hangover remedy on the way out
+- **Brewery waitress** at [[Sam Bugman's Brewery]] — sold Beardtangle and Bugman's Best; offered the hangover remedy on the way out
 - **Sandwich-board man** — drifting advert for the brewery on First Strasse / Wallstrasse
 - **Mentioned:** **[[Derich Kölderer]]** — physician newly registered at the [[Physicians' Guild (Ferlangen)|Physicians' Guild]] roughly a month ago
 - **Mentioned:** **[[Klaus von Kolditz]]** — antiques dealer; suspected human trafficker

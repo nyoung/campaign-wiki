@@ -22,9 +22,9 @@ aliases: [Session 26]
 
 ## Summary
 
-The battered caravan made camp for the night at the [[Wayside Shrine]] — an old temple to [[Taal]] amid a ring of standing stones — still nursing the wounds of the second ambush. [[Danderich Flisshausten|Sir Danderich]]'s horse was dead, [[Christina Asper|Asper]]'s mount gravely wounded, and [[Ganav]] raging about the shattered clavicle that, before he fell in with this group, he had never even needed to know the name of. The halflings cooked a rabbit stew from meat shared by **[[Mathis Haack]]**, the self-described forest warden — though [[Boris Dorchen|Boris]] still read him as a poacher at best.
+The battered caravan made camp for the night at the [[Wayside Shrine]] — an old temple to Taal amid a ring of standing stones — still nursing the wounds of the second ambush. [[Danderich Flisshausten|Sir Danderich]]'s horse was dead, [[Christina Asper|Asper]]'s mount gravely wounded, and [[Ganav]] raging about the shattered clavicle that, before he fell in with this group, he had never even needed to know the name of. The halflings cooked a rabbit stew from meat shared by **[[Mathis Haack]]**, the self-described forest warden — though [[Boris Dorchen|Boris]] still read him as a poacher at best.
 
-The party walled the wagons with makeshift branch barricades and set a four-shift watch. [[Berin Garibaldi|Berin]] "interrogated" the captured [[Howling Ones]] prisoner by reading [[Myrmidia|the books of Myrmidia]] at him at length; [[Boris Dorchen|Boris]] gagged the man with one of [[Mungo Mudfoot|Mungo]]'s socks before he could call out — but not before he whispered one name as a warning: **Astrid**, someone the party very much did not want to meet.
+The party walled the wagons with makeshift branch barricades and set a four-shift watch. [[Berin Garibaldi|Berin]] "interrogated" the captured [[Howling Ones]] prisoner by reading [[Knights of the Blazing Sun|the books of Myrmidia]] at him at length; [[Boris Dorchen|Boris]] gagged the man with one of [[Mungo Mudfoot|Mungo]]'s socks before he could call out — but not before he whispered one name as a warning: **Astrid**, someone the party very much did not want to meet.
 
 Through the night the forest worked at them: human-made howls, shadowy figures snapping branches by hand to amplify the sound, and **white-fletched arrows** thumping into the wagons every twenty minutes — never hitting anything vital, just grinding the caravan toward exhaustion. [[Boris Dorchen|Boris]] climbed a tree and spotted the trick; [[Mangold]] woke half-strangling Boris before signalling four or five scouts at the perimeter; [[Herman Wurt|Herman]] nearly panicked until [[Berin Garibaldi|Berin]] steadied him in Battle Tongue. On the third watch [[Ganav]] recognised the exhaustion tactic for what it was and quietly **countered it with care** — stoking the fire to keep the sleepers warm rather than raising an alarm. Then the great bone-shaking wolf howl returned, and this time real wolves answered it from every side. On the final watch [[Hildegarde]] refused to merely endure it: she fired one of the bandits' own arrows back into the dark, drawing mocking laughter — and was entirely unbothered, having made her point.
 
@@ -40,7 +40,7 @@ Back at camp, [[Gromril van Aelst|Gromril]] explained what the notes were — de
 - Branch **barricades** woven around the wagons; **four-shift watch** set on Boris's plan, approved by [[Danderich Flisshausten|Danderich]] (who lent [[Herman Wurt|Herman]] and [[Heidi Ubermann|Heidi]] to the rotation)
 
 ### The Prisoner and the Name "Astrid"
-- [[Berin Garibaldi|Berin]] "interrogated" the captured prisoner by reading the books of [[Myrmidia]] at him for hours
+- [[Berin Garibaldi|Berin]] "interrogated" the captured prisoner by reading the books of [[Knights of the Blazing Sun|Myrmidia]] at him for hours
 - [[Boris Dorchen|Boris]] gagged him with one of [[Mungo Mudfoot|Mungo]]'s socks — but the prisoner first whispered a warning: **"Astrid"**, someone they did not want to meet
 
 ### A Night of Psychological Warfare
@@ -54,7 +54,7 @@ Back at camp, [[Gromril van Aelst|Gromril]] explained what the notes were — de
 
 ### Morning — Mathis Vanishes, the Parlay
 - Dawn revealed **[[Mathis Haack]] had slipped away** in the night without a word
-- [[Berin Garibaldi|Berin]] healed [[Christina Asper|Asper]]'s wounded horse with a prayer of thanks to [[Myrmidia]] on her holy day
+- [[Berin Garibaldi|Berin]] healed [[Christina Asper|Asper]]'s wounded horse with a prayer of thanks to [[Knights of the Blazing Sun|Myrmidia]] on her holy day
 - A voice offered **parlay**; [[Ganav]] confirmed the [[Howling Ones]] would not break its sanctity
 - **[[Berin Garibaldi|Berin]] and [[Hildegarde]] met [[Astrid Hofhaimer]]** — orange eyes, pinpoint pupils, **right arm bandaged and bloody** (matching the wolf-arm [[Boris Dorchen|Boris]] shot in Session 25)
 - Her demand: surrender [[Gromril van Aelst|Gromril]]'s **promissory notes** by **noon**, or face harassment all the way to [[Dassel]]; she dismissed every overture and rode off
@@ -110,7 +110,7 @@ Back at camp, [[Gromril van Aelst|Gromril]] explained what the notes were — de
 
 ## Memorable Moments
 - **[[Ganav]], on his injury:** *"Before I was with you I didn't even know what a clavicle was. I didn't need to know what a clavicle was."* — followed by a heartfelt lament that he should have stayed with the bandits, who at least never broke his clavicle.
-- **[[Berin Garibaldi|Berin]]'s "interrogation"** — reading the books of [[Myrmidia]] at a bound prisoner until [[Boris Dorchen|Boris]] mercifully gagged him with [[Mungo Mudfoot|Mungo]]'s sock.
+- **[[Berin Garibaldi|Berin]]'s "interrogation"** — reading the books of [[Knights of the Blazing Sun|Myrmidia]] at a bound prisoner until [[Boris Dorchen|Boris]] mercifully gagged him with [[Mungo Mudfoot|Mungo]]'s sock.
 - **[[Hildegarde]]** firing an arrow back into the howling dark purely to make a point — and finding the whole thing rather fun.
 
 ## Title

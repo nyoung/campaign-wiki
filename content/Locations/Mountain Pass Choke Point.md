@@ -13,7 +13,7 @@ A natural ambush point on the rocky highland road between [[Hasselhund]] and [[D
 
 ## Description
 
-A **narrow pass** with a sheer cliff on one side and dense old-growth forest on the other, choked with rocky outcroppings and boulders. Rocky debris on both sides of the road prevents wagons from turning around — once a caravan is committed to the climb, it cannot easily retreat. A **[[Ruined Watchtower]]** crowns the high ground above, giving archers a commanding field of fire over anyone below. The trail forks into a **less-steep left path and a steeper, more direct right path** up the hill. Heavy rains wash rock and timber down across the road, worsening the going.
+A **narrow pass** with a sheer cliff on one side and dense old-growth forest on the other, choked with rocky outcroppings and boulders. Rocky debris on both sides of the road prevents wagons from turning around — once a caravan is committed to the climb, it cannot easily retreat. A **Ruined Watchtower** crowns the high ground above, giving archers a commanding field of fire over anyone below. The trail forks into a **less-steep left path and a steeper, more direct right path** up the hill. Heavy rains wash rock and timber down across the road, worsening the going.
 
 ## History with the Party
 

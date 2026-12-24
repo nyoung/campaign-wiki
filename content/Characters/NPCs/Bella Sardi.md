@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Human
 career: Soldier (Averland State Army)
 faction:
-location: "Travelling with the party; at [[Levudaldorf]] (Session 45)"
+location: "[[The Sisters' Second Outpost]] on the road to [[Grenzburg]], with the party (Session 49)"
 status: alive
 disposition: friendly
 first_seen: "[[Session 45 - This Is a Twofer]]"

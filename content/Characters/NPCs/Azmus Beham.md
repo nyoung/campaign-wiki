@@ -4,7 +4,7 @@ hub: "Wolfenburg"
 species: Human
 career: Temple Proprietor (Temple of the All Gods)
 faction:
-location: "[[Temple of the All Gods (Wolfenburg)]]"
+location: "Unknown; left [[Wolfenburg]] by the East Gate (Session 42)"
 status: alive
 disposition: suspicious
 first_seen: "[[Session 33 - Plot Twist]]"
@@ -39,10 +39,11 @@ Jovial and sales-driven right up until the subject of missing bodies came up —
 - **The party suspects him of writing the note signed "A.B."** found with two linen-wrapped corpses in the sewers — initials matching his own. A suspicion only *(Session 38)*
 - **Locked the party into the catacombs** after letting them down, despite their promise to return within about an hour *(Session 38)*
 - The cavern the bodies lead to is a **dead-end ghoul nest**; the bodies are being **fed to ghouls**, not stored *(Session 39)*
-- The party has **not yet confronted him**. They are weighing taking the accusation to the **priests of Mórr** at the [[Garden of Mórr]], since he is **a powerful man** and their own standing with the law is shaky *(Session 39)*
+- **He has left Wolfenburg.** His farewell note was signed "A.B." in the same hand as the note on the corpses (Session 41), and a captured [[Black Cloak Lurkers Below|Lurker]] said he had paid them to move bodies and left by the East Gate with a handcart of chests (Session 42)
+- As of Session 39 the party had **not yet confronted him**. They are weighing taking the accusation to the **priests of Mórr** at the [[Garden of Mórr]], since he is **a powerful man** and their own standing with the law is shaky *(Session 39)*
 
 ## Open Questions
-- **Is he "A.B."?** The note ("Lurkers … more bodies by Festag. — A.B.") sat under four old Ostland silver coins beside two well-kept corpses, dragged there by a barefoot adult — and he locked the party in right after
+- **Is he "A.B."?** *(Almost certainly: see Sessions 41 and 42.)* The note ("Lurkers … more bodies by Festag. — A.B.") sat under four old Ostland silver coins beside two well-kept corpses, dragged there by a barefoot adult — and he locked the party in right after
 - Why did he **let them down at all**, and why did he **lock them in**?
 - What does he actually know about the missing bodies and the river tunnel beneath the catacombs?
 - Who is the "local artist" who painted the heretical Shallya shrine, and who commissioned it?

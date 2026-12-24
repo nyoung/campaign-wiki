@@ -35,7 +35,8 @@ At the [[Dwarf Hall of Wolfenburg]], clan elder [[Borin Anvilhart]] told the par
 - [x] Find the linen-wrapped bodies *(Session 38)*
 - [x] Finish the fight in [[The Ghoul Cavern]] *([[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]]: all ghouls dead)*
 - [x] Search the cavern: **a dead-end ghoul nest**; two dead Lurkers; a **[[Forged Dwarf Key]]** *(Session 39)*
-- [ ] Identify the **barefoot dragger** and the author of the note signed **"A.B."**
+- [x] Identify the author of the note signed **"A.B."** — almost certainly [[Azmus Beham]]
+- [ ] Identify the **barefoot dragger**
 - [ ] Recover the **stolen dwarven key**
 - [ ] Return the **borrowed key** to [[Borin Anvilhart]] **within 48 hours** of [[Session 37 - Especially the Hugs|Session 37]]
 - [x] Follow the sewer branch to the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]] *(Session 39: reached its laundry drain)*
@@ -73,7 +74,7 @@ At the [[Dwarf Hall of Wolfenburg]], clan elder [[Borin Anvilhart]] told the par
 - **The stranded spirits are laid to rest.** [[Ewalt Wrangel]] used a spirit board, found them **detached from their bodies**, and performed the **last rites** (about twenty minutes). First name: **Melchior Pellen**, **less than three months** in the ground; his **niche was empty**. All questioned spirits were interred **within three years**, under [[Azmus Beham]]
 - **The second note.** At the temple gate: **"You've made this town too warm for me… — A.B."**, **in the same hand** (per Wrangel) as the note under the silver coins. With it, a **silver amethyst ring** and a **certificate from the Vermillion Pawn** in Middenheim — see [[Silver Amethyst Ring]]
 - **Wrangel's theory:** **necromancy or something deeper** cut the spirits loose; he **needs his library**. Ghouls, he says, are *not* a necromancer's work
-- **Still open:** who is **"A.B."** and where has he gone; **who dragged the bodies uphill** and where they came from; **who is meant to collect the ring**
+- **"A.B."** is almost certainly [[Azmus Beham]] (see Session 42). **Still open:** where he has gone; **who dragged the bodies uphill** and where they came from; **who is meant to collect the ring**
 
 ## Session 42 — I Almost Killed You All
 - **[[Azmus Beham]] left Wolfenburg by the East Gate that morning**, with a handcart of chests ([[Petra Voss]]'s account). He paid the [[Black Cloak Lurkers Below|Lurkers]] to dump bodies in the Wolfen at 3 a.m. and then stopped paying

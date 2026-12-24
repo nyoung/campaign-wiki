@@ -30,7 +30,7 @@ A court in [[Middenheim]] where legal trials are held. Site of [[Klaus Grebel]]'
 - [[Middenheim]]
 
 ## History
-- 18 Nachexen 2512: [[Klaus Grebel]] tried here for the Heresy of Arctus. Found guilty; sentenced to 3 months community service under the [[Cult of Shallya]].
+- 18 Nachexen 2512: [[Klaus Grebel]] tried here for the [[Heresy of Arctus of Carolberg|Heresy of Arctus]]. Found guilty; sentenced to 3 months community service under the [[Cult of Shallya]].
 
 ## Notes
 - [[Pilpoul Ivri|Pilpoul]] fined 5 shillings, sixpence for grandstanding during cross-examination

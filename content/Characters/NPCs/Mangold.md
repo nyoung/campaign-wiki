@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Dwarf
 career: Slayer
 faction:
-location: "[[Ferlangen]] (transient — escorting [[Gromril van Aelst]])"
+location: "[[Wolfenburg]] (arrived Session 29)"
 status: alive
 disposition: neutral
 first_seen: "[[Session 21 - The Gnome and the Slayer]]"

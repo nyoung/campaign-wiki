@@ -13,7 +13,7 @@ aliases: ["Temple of Verena, Ferlangen"]
 # Temple of Verena (Ferlangen)
 
 ## Description
-A marble-fronted temple of [[Verena]] in [[Ferlangen]]. The seat of the **[[Abbess of Verena (Ferlangen)|Abbess]]** who oversees the Verenan side of the [[Find Professor Stradovski|Stradovski]] investigation in the region. The temple maintains a **library** that holds at least basic theological references on the dark gods. The Abbess receives field reports from [[Christina Asper]] and [[Lucas Pollack]] and pays the party's wages.
+A marble-fronted temple of Verena in [[Ferlangen]]. The seat of the **[[Abbess of Verena (Ferlangen)|Abbess]]** who oversees the Verenan side of the [[Find Professor Stradovski|Stradovski]] investigation in the region. The temple maintains a **library** that holds at least basic theological references on the dark gods. The Abbess receives field reports from [[Christina Asper]] and [[Lucas Pollack]] and pays the party's wages.
 
 ## Notable Features
 - Marble facade

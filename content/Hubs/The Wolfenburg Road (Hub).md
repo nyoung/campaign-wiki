@@ -6,7 +6,7 @@ tags: [hub]
 
 # The Wolfenburg Road — Hub
 
-> The current leg toward Wolfenburg (Sessions 22–26): the Howling Ones ambushes, Hasselhund, the Wayside Shrine.
+> The road to Wolfenburg (Sessions 22–28): the Howling Ones ambushes, Hasselhund, the Wayside Shrine.
 
 > [!note] Auto-generated
 > This page is built by `_build_hubs.py` from the `hub:` field on each note. To re-file an entity, change its `hub:` value and re-run the script.

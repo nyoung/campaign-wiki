@@ -7,7 +7,7 @@ faction: "[[The Watch]]"
 location: "[[City Watch Headquarters (Wolfenburg)]], [[Wolfenburg]]"
 status: alive
 disposition: neutral (warming — professional)
-first_seen: "[[Session 31 - Surgical Theater]]"
+first_seen: "[[Session 30 - Hanging Judge]]"
 tags: [character, npc]
 aliases: []
 ---
@@ -15,7 +15,7 @@ aliases: []
 # Captain Crais
 
 ## Description
-Captain of the Wolfenburg City Watch, headquartered at the Courts in the central plaza — which doubles as the [[Wolfenburg Courthouse]]. **Remembers his friends and his enemies, and treats people accordingly.** Weary, blunt, and professional; he trades information rather than merely receiving it.
+A large, heavily built man with a scar on his chin. Captain of the Wolfenburg City Watch, headquartered at the Courts in the central plaza — which doubles as the [[Wolfenburg Courthouse]]. **Remembers his friends and his enemies, and treats people accordingly.** Weary, blunt, and professional; he trades information rather than merely receiving it.
 
 ## Role / Occupation
 Leads the Watch's investigation into [[Jaie Schraeder]]'s murder and holds the recovered evidence, including Classical-language documents naming [[Professor Udo Stradovski]]. He is also the party's **official point of contact under the consultancy status** they were granted after cashing in the [[The Howling Ones Bounty|Howling Ones bounty]].
@@ -31,11 +31,15 @@ Professional and forthcoming when treated well, and genuinely dangerous to be on
 - [[Christina Asper]] and [[Lucas Pollack]] carry enough weight with him to get the party released on their word
 
 ## History with the Party
-**First encountered directly in [[Session 31 - Surgical Theater|Session 31]]**, when Watch guards caught the party inside the sealed [[Schraeder's House]] crime scene and marched them to him. Furious that they had overstepped the gate-fee waiver he had issued, he relented after [[Berin Garibaldi|Berin]] reminded him of their Howling Ones service and offered to translate the Watch's Classical documents — a task the Watch could not do without relying on the despised witch hunters. He allowed them to examine the evidence box in exchange.
+**First met in [[Session 30 - Hanging Judge|Session 30]]**, when the notes call him only "the Watch Captain". He walked out to [[Mungo Mudfoot|Mungo]]'s wagon beyond the North Gate to check the ~20 severed [[Howling Ones]] heads, had five gold crowns paid out, took the bandits' coded notes and the werewolf's teeth as evidence, and granted the party **consultancy status** with free passage through the gates.
+
+**In [[Session 31 - Surgical Theater|Session 31]]**, the party met him again when Watch guards caught the party inside the sealed [[Schraeder's House]] crime scene and marched them to him. Furious that they had overstepped the gate-fee waiver he had issued, he relented after [[Berin Garibaldi|Berin]] reminded him of their Howling Ones service and offered to translate the Watch's Classical documents — a task the Watch could not do without relying on the despised witch hunters. He allowed them to examine the evidence box in exchange.
 
 Since then the relationship has run **professional and reciprocal**, and survived the party being arrested in front of him.
 
 ## Known Information
+- Unsurprised by werewolves: Wolfenburg has dealt with them for centuries, and the Wolf's Bane at the gates is no decoration (Session 30)
+- Not to be confused with **[[Watch Captain Tringen Melber]]** of [[Middenheim]]
 - Both of [[Jaie Schraeder]]'s servants' bodies were **too badly burned for formal identification**
 - Schraeder's own body was found **stabbed and robbed on the road toward Kislev**, staged to resemble a bandit attack
 - Holds an **evidence box** of half-burned documents from Schraeder's townhouse, including Classical-language papers explicitly naming [[Professor Udo Stradovski]]
@@ -51,6 +55,7 @@ Since then the relationship has run **professional and reciprocal**, and survive
 - **What did [[Christina Asper]] and [[Lucas Pollack]] say to him privately** to get the party released in [[Session 37 - Especially the Hugs|Session 37]]? The party never heard it
 
 ## Appearances
+- [[Session 30 - Hanging Judge]]
 - [[Session 31 - Surgical Theater]]
 - [[Session 35 - The Heist of the Heist]]
 - [[Session 37 - Especially the Hugs]]

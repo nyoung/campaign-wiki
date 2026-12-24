@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Human
 career: Knight (Ordo Sancti Inquisita)
 faction: "[[Ordo Sancti Inquisita]]"
-location: "[[Levudaldorf]], with Danderich (Session 45)"
+location: "[[The Sisters' Second Outpost]] on the road to [[Grenzburg]], with the party (Session 49)"
 status: alive
 disposition: neutral
 first_seen: "[[Session 05 - The Road North]]"

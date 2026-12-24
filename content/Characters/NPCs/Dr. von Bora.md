@@ -4,7 +4,7 @@ hub: "Wolfenburg"
 species: Human
 career: Scholar (Doctor of Spirituality, University of Altdorf)
 faction:
-location: "Travelling east with the party; at [[Levudaldorf]] (Session 45)"
+location: "[[The Sisters' Second Outpost]] on the road to [[Grenzburg]], with the party (Session 49)"
 status: alive
 disposition: friendly
 first_seen: "Mentioned in [[Session 29 - Wolfenburg]]; met in [[Session 30 - Hanging Judge]]"
@@ -14,7 +14,7 @@ tags: [character, npc]
 # Dr. von Bora
 
 ## Description
-Weathered and tanned, with a well-trimmed beard and practical clothing that stands in sharp contrast to the opulence of the [[Aman Estate]] where he's currently staying. A surprise to meet in person — not the pampered academic the setting suggests.
+Weathered and tanned, with a well-trimmed beard and practical clothing that stands in sharp contrast to the opulence of the [[Amman Estate]] where he's currently staying. A surprise to meet in person — not the pampered academic the setting suggests.
 
 ## Role / Occupation
 A doctor of spirituality (not medicine) from the University of Altdorf, seeking bodyguards and a secretary for a research expedition to the Kislev–Ostland border to conduct a spiritual ethnography of the peoples living there. Advertised via the town crier.
@@ -27,7 +27,7 @@ A doctor of spirituality (not medicine) from the University of Altdorf, seeking 
 ## History with the Party
 **[[Session 29 - Wolfenburg|Session 29]]:** Named by the town crier as seeking secretarial guards; [[Gammer Isolde Ulricht]] wrote the party a letter of introduction to him.
 
-**[[Session 30 - Hanging Judge|Session 30]]:** The party called on him at the [[Aman Estate]]. He agreed to accompany them to [[Ganav]]'s hearing and lend what influence he could, after Berin vouched for Ganav's skill as a healer and warned him privately about [[Christina Asper]]'s zealotry.
+**[[Session 30 - Hanging Judge|Session 30]]:** The party called on him at the [[Amman Estate]]. He agreed to accompany them to [[Ganav]]'s hearing and lend what influence he could, after Berin vouched for Ganav's skill as a healer and warned him privately about [[Christina Asper]]'s zealotry.
 
 ## Known Information
 - Academic title, not medical — clarified this himself when the party assumed otherwise

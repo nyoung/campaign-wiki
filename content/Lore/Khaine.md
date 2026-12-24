@@ -29,5 +29,5 @@ The party have not yet learned more — the temple's library was willing to conf
 - [[Berin Garibaldi]] — research at the [[Temple of Verena (Ferlangen)|Temple of Verena]] library, [[Session 19 - Ferlangen|Session 19]]
 
 ## Notes
-- Further research is likely to require either a less squeamish library, a temple of [[Sigmar]] or [[Ulric]], or a witch-hunter willing to talk
+- Further research is likely to require either a less squeamish library, a temple of Sigmar or Ulric, or a witch-hunter willing to talk
 - [[Christina Asper|Asper]] herself almost certainly knows more — but is not currently sharing

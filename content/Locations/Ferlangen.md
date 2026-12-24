@@ -18,7 +18,7 @@ A small walled town of grey stone rising out of the flat eastern Ostland plain. 
 
 ## Notable Features
 - **Single south gate**, triple-depth and turreted, overhung with murder holes and double portcullis
-- **Gate ritual:** every traveller must touch a portable stone altar of [[Sigmar]] before being granted entry
+- **Gate ritual:** every traveller must touch a portable stone altar of Sigmar before being granted entry
 - **External fortified caravanserai** outside the gate — where [[Mungo Mudfoot|Mungo]] parked the wagon and animals
 - A second wall is being added on certain sections of the existing wall — visible mortarwork
 - Town criers actively advertise rewards for cult members and post official denials regarding Kislevite revolutionary activity
@@ -36,7 +36,7 @@ A small walled town of grey stone rising out of the flat eastern Ostland plain. 
 
 ## Factions Present
 - [[Temple of Verena]]
-- [[Fraternal Order of Witch-Hunters]]
+- Fraternal Order of Witch-Hunters
 - Merchants Guild of Ferlangen (per the Abbess: senior members are devoted patrons of the temple)
 - **[[Howling Ones]]** cult — actively hunted; bounty advertised by criers
 - Town watch / gate guards (administering the Sigmar altar ritual)

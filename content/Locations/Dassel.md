@@ -12,7 +12,7 @@ A small, permanent hamlet of transient farm buildings clustered around a well-po
 
 ## History with the Party
 
-**[[Session 28 - A Knight to Dismember]]:** The party arrived at sunset after the werewolf ambush, announcing the [[Howling Ones]] defeated and the road clear. Skeptical local farmers were convinced by [[Hildegarde]]'s werewolf fang and [[Sir Danderich Flisshausten|Danderich]]'s armour, and bought the party a round of drinks in celebration. [[Hildegarde]] and [[Ganav]] performed a song and dance at the inn, earning a discounted large room. The party rose at sunrise the next morning and set off for [[Wolfenburg]], with [[Gromril van Aelst|Gromril]] paying out the escort contract in full en route.
+**[[Session 28 - A Knight to Dismember]]:** The party arrived at sunset after the werewolf ambush, announcing the [[Howling Ones]] defeated and the road clear. Skeptical local farmers were convinced by [[Hildegarde]]'s werewolf fang and [[Danderich Flisshausten|Danderich]]'s armour, and bought the party a round of drinks in celebration. [[Hildegarde]] and [[Ganav]] performed a song and dance at the inn, earning a discounted large room. The party rose at sunrise the next morning and set off for [[Wolfenburg]], with [[Gromril van Aelst|Gromril]] paying out the escort contract in full en route.
 
 ## Known Information (player-side)
 

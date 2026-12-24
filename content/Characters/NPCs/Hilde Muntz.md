@@ -4,7 +4,7 @@ hub: "Wolfenburg"
 species: Human
 career: Shallyan Initiate (former thief)
 faction: "[[Cult of Shallya]]"
-location: "Travelling east with the party and [[Christina Asper|Asper]]; at [[Levudaldorf]] (Session 45)"
+location: "[[The Sisters' Second Outpost]] on the road to [[Grenzburg]], with the party (Session 49)"
 status: alive
 disposition: cooperative
 first_seen: "[[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan]]"

@@ -106,3 +106,9 @@ Grew up in Altdorf's cooperage district. His family was ruined by corrupt tax co
 - Session 23: Leapt from the wagon during the ambush and bellowed a magnificent **bluff about cannons, black-powder batteries, and master gunners** (with no cannon to back it); moments later an arrow **drove straight through his mouth and jaw** — cracking teeth, lacerating his tongue, punching out through the angle of his jaw — and yet, by sheer will, he kept moving
 - Session 24: Gravely wounded; the surrendering outlaw [[Ganav|Hawkeye]] and [[Berin Garibaldi|Berin]] performed emergency field surgery that **saved his life** (arrow extracted, head braced) — though he would "likely never sing again"; reached into his pocket to grasp the were-rabbit's foot [[Hildegarde]] had slipped him
 - Sessions 25–26: **Incapacitated and recovering** in the wagon with his head braced — present but unable to take an active part in the road battles or the night at the [[Wayside Shrine]]
+
+## Sessions 27–35
+- **[[Session 27 - Fight!|Session 27]]:** Dipped [[Hildegarde]]'s bolts in ink and mimicked the bandits' own retreat signal, confusing the nearest outlaws
+- **[[Session 28 - A Knight to Dismember|Session 28]]:** Helped [[Ganav]] bring [[Mungo Mudfoot|Mungo]]'s runaway wagon under control
+- **[[Session 29 - Wolfenburg|Session 29]]:** Left at the [[Temple of Verena (Wolfenburg)|Temple of Verena]] in [[Wolfenburg]] for care. He has not travelled with the party since
+- **[[Session 35 - The Heist of the Heist|Session 35]]:** Hildegarde took down a poster offering three gold crowns for him; he doesn't know

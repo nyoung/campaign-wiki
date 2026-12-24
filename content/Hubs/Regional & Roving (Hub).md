@@ -11,13 +11,22 @@ tags: [hub]
 > [!note] Auto-generated
 > This page is built by `_build_hubs.py` from the `hub:` field on each note. To re-file an entity, change its `hub:` value and re-run the script.
 
+## Sessions
+- [[Session 45 - This Is a Twofer]]
+- [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
+
 ## Locations
 - [[Altdorf]]
+- [[Averland]]
 - [[Erengrad Road]]
 - [[Forest of Shadows]]
 - [[Four Seasons Coach Line]]
 - [[Grenzburg]]
 - [[Grey Mountains]]
+- [[Kislev]]
 - [[Laurelorn Forest]]
 - [[Levudaldorf]]
 - [[Marienburg]]

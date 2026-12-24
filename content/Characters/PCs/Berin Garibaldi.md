@@ -77,7 +77,7 @@ Berin's background spans two careers that sit in unusual harmony: horse trader a
 ## Relationships
 - [[Temple of Verena]] — added to party's warrant by a Verena priestess in Beeckerhoven
 - [[Orazio]] — his warhorse; their bond is genuine and particular (he calls to the horse in "the language of their bond" and Orazio answers)
-- [[Knights of the Blazing Sun]] / [[Myrmidia]] — his order and goddess; his faith is practical and ever-present
+- [[Knights of the Blazing Sun]] / Myrmidia — his order and goddess; his faith is practical and ever-present
 - [[Hildegarde]] — saved her life at the [[Forest Inn]] (Session 15); later taught her basic combat drills (Session 18)
 - [[Pilpoul Ivri|Pilpoul]] — performed the field surgery that saved his life (Session 24)
 - [[Ganav|Hawkeye]] — captured outlaw he took under an oath of parole as a ward of his honour (Session 24); Hawkeye was unsettled by Berin's bird-of-prey amulet
@@ -98,20 +98,20 @@ Berin's background spans two careers that sit in unusual harmony: horse trader a
 - **Session 10:** Estimated from military knowledge that 8–10 men would be needed to hold the [[Medical Union]] compound. When the melee broke out, charged [[Orazio]] at the gate, climbed the wall, and opened the gate from above.
 - **Session 11:** Ended the compound fight by **invoking a writ of arrest in the name of the [[Knights of the Blazing Sun]]**, cowing the guards into surrender. [[Orazio]] reared and critically struck [[Sebald Brenz]]. Exposed the [[Church of Morr]] paperwork as a crude forgery (signed with an "X"); stabilised the gravely wounded [[Hugo (Medical Union)|Hugo]]; examined a dissected corpse; showed [[Manfred Teuschel]] the minted coin.
 - **Session 12:** Read the wrecked coach correctly (no ambush — it had simply mired in mud ruts). Grew uneasy studying the [[Seuchenbuch|Plague Book]] — its formulas require plague materials, pointing toward [[Seuchenshof]]. Examined the [[Haleth Shrine]]; judged the wife sale "more customary than commercial."
-- **Session 13:** Studied the carvings at the [[Temple to Liadriel|Liadriel inn-temple]] (not genuine elvish script). Explained mutation to [[Hildegarde]] as dark humours falling out of balance — "the soul is a fortress." Gave farmers minor healing and learned three riders had bypassed the toll. At the [[Forest Inn]], inspected its defences, noted the **total absence of animals**, and — handed a spiced cider by [[Gunter]] — poured it out as an offering to [[Myrmidia]] rather than drink it. Kept watch all night in the stable with [[Orazio]].
+- **Session 13:** Studied the carvings at the [[Temple to Liadriel|Liadriel inn-temple]] (not genuine elvish script). Explained mutation to [[Hildegarde]] as dark humours falling out of balance — "the soul is a fortress." Gave farmers minor healing and learned three riders had bypassed the toll. At the [[Forest Inn]], inspected its defences, noted the **total absence of animals**, and — handed a spiced cider by [[Gunter]] — poured it out as an offering to [[Knights of the Blazing Sun|Myrmidia]] rather than drink it. Kept watch all night in the stable with [[Orazio]].
 - **Session 14:** Stood a meditative vigil (sword across his knees, plate helm on). Descended first into the **bone cellar**, confirming the stripped bones were cattle and fowl. When the abduction erupted, called [[Orazio]] to him "in the language of their bond," mounted under fire, and charged the kidnappers.
 - **Session 15:** Drove [[Orazio]] through the gate in a thundering charge and **pinned [[Melmoth]]'s skilled swordsman to the wall with lethal force**, then **slew and beheaded Melmoth**, mounting the head on the gatepost. **Cut a strip from his own cloak to staunch [[Hildegarde]]'s near-fatal neck wound, saving her life**, then tended [[Orazio]]. His firm interrogation broke [[Torben Pieknich]], exposing Stradovski's betrayal.
 - **Session 16:** Argued the party could not be Torben's unbiased judges. Defused the [[Skjaldberg]] militia's suspicion by recognising the "Drakwald Hunters" as a sports team; took a gut-punch trying to break up the inn brawl with knightly authority. Took the night watch and discovered every corpse — and Melmoth's head — had been reclaimed by the ghouls overnight.
 - **Session 17:** Surrendered the Khaine tome to the Royal Wolf militia; laid [[Melmoth]]'s dark sword and the tome before [[Christina Asper]]. Sparred the militia captain (his sword against a cavalry hammer).
 - **Session 18:** Offered to stand as innkeeper [[Anton Petz]]'s champion in a judicial duel; confronted [[Christina Asper|Asper]] over neglecting her Solkanite duty (comparing her unfavourably to [[Condradine]]); loosened his sword to cow the Grunwald farmer into freeing [[Herga]]; taught [[Hildegarde]] basic combat drills on the road.
-- **Session 19:** Noticed the odd feed-storage at the [[Fist of Amber]]; verified [[Marretta Schongauer]]'s sealed letter was genuine; researched the cult symbols in the [[Temple of Verena (Ferlangen)|Verenan library]] and identified **[[Khaine]], god of murder**; saluted [[Myrmidia]] at the Sigmar gate-altar before complying.
+- **Session 19:** Noticed the odd feed-storage at the [[Fist of Amber]]; verified [[Marretta Schongauer]]'s sealed letter was genuine; researched the cult symbols in the [[Temple of Verena (Ferlangen)|Verenan library]] and identified **[[Khaine]], god of murder**; saluted [[Knights of the Blazing Sun|Myrmidia]] at the Sigmar gate-altar before complying.
 - **Session 20:** Proposed surrendering the [[Stradovski Vellum Papers|treatise]] to the temple (overruled by Pilpoul); formally apologised to [[Christina Asper|Asper]]; donated to the [[Temple of Shallya (Ferlangen)|Temple of Shallya]] and asked about the [[Wolfenburg]] disease cluster; bought a set of Averland-sun armour; trained [[Orazio]] to come when called.
 - **Session 21:** Wisely declined the dwarven ale (asked for wine, met with a blank stare); extracted the drunken party from [[Sam Bugman's Brewery]] (collecting a hangover remedy); was pelted with vegetables seeking help; charged into the alley brawl with the flat of his blade; was nearly beheaded by [[Mangold]] before [[Gromril van Aelst|Gromril]] stopped him; introduced himself formally as a Knight of the Blazing Sun and arranged the [[Wolfenburg]] escort.
 - **Session 22:** Rode with [[Boris Dorchen|Boris]] to the [[Fist of Amber]] and bought wine while gathering intelligence from [[Marretta Schongauer]] (Howling Ones werewolves; von Kolditz's trafficking).
-- **Session 23:** Read the cut-through-hills terrain as perfect ambush ground and **warned [[Danderich Flisshausten|Danderich]] directly — who dismissed it moments before the first volley fell**. [[Orazio]] refused the slope, sensing the hidden archers. Cut down a fleeing bandit, ran down and captured the last one alive, then tended the wounded draft horses with his farrier's kit and prayed to [[Myrmidia]].
-- **Session 24:** With the surrendering outlaw [[Ganav|Hawkeye]], **performed the field surgery that saved [[Pilpoul Ivri|Pilpoul]]'s life** (cloak as a clean surface, sterile linens, farrier's pliers to draw the arrow), praying to [[Myrmidia]] throughout and carrying real guilt for failing to protect him. **Vouched for Hawkeye, accepted his oath of parole**, and won the argument to keep him alive as a ward of his honour. Scouted the hillside (near-invisible camouflage, a wolf symbol), treated a draft horse, and drew from [[Gromril van Aelst|Gromril]] the truth of the **promissory notes** — concluding someone with inside knowledge was directing the bandits.
+- **Session 23:** Read the cut-through-hills terrain as perfect ambush ground and **warned [[Danderich Flisshausten|Danderich]] directly — who dismissed it moments before the first volley fell**. [[Orazio]] refused the slope, sensing the hidden archers. Cut down a fleeing bandit, ran down and captured the last one alive, then tended the wounded draft horses with his farrier's kit and prayed to [[Knights of the Blazing Sun|Myrmidia]].
+- **Session 24:** With the surrendering outlaw [[Ganav|Hawkeye]], **performed the field surgery that saved [[Pilpoul Ivri|Pilpoul]]'s life** (cloak as a clean surface, sterile linens, farrier's pliers to draw the arrow), praying to [[Knights of the Blazing Sun|Myrmidia]] throughout and carrying real guilt for failing to protect him. **Vouched for Hawkeye, accepted his oath of parole**, and won the argument to keep him alive as a ward of his honour. Scouted the hillside (near-invisible camouflage, a wolf symbol), treated a draft horse, and drew from [[Gromril van Aelst|Gromril]] the truth of the **promissory notes** — concluding someone with inside knowledge was directing the bandits.
 - **Session 25:** Led the advance on foot behind his shield, urging the party to spread out; pressed up the arrow-swept slope alone, bluffing that the bandits' leader was already taken; struck down an outlaw. Afterward **stabilised [[Christina Asper|Asper]]'s broken jaw and torn cheek**, judged [[Ganav]]'s arrow too deep to remove without a [[Wolfenburg]] surgeon, captured and intimidated the last outlaw (threat of the Sigmarite Templars), deflected Danderich's demand to hang the prisoners, and chose the defensible [[Wayside Shrine]] for the night.
-- **Session 26:** Built branch barricades around the wagons; "interrogated" the prisoner by reading the books of [[Myrmidia]] at him for hours; steadied [[Herman Wurt|Herman]] on watch in Battle Tongue; healed [[Christina Asper|Asper]]'s wounded horse on Myrmidia's holy day. Rode out with [[Hildegarde]] to **parlay with [[Astrid Hofhaimer]]** (met only contempt); floated allying with the rival merchant **Hofbauer**; and devised the **decoy-and-counter-ambush plan** the party rallied behind.
+- **Session 26:** Built branch barricades around the wagons; "interrogated" the prisoner by reading the books of [[Knights of the Blazing Sun|Myrmidia]] at him for hours; steadied [[Herman Wurt|Herman]] on watch in Battle Tongue; healed [[Christina Asper|Asper]]'s wounded horse on Myrmidia's holy day. Rode out with [[Hildegarde]] to **parlay with [[Astrid Hofhaimer]]** (met only contempt); floated allying with the rival merchant **Hofbauer**; and devised the **decoy-and-counter-ambush plan** the party rallied behind.
 
 ## Appearances
 - [[Session 08 - The Minter's Wife]] *(joins the party)*
@@ -133,11 +133,54 @@ Berin's background spans two careers that sit in unusual harmony: horse trader a
 - [[Session 24 - Hawkeye]]
 - [[Session 25 - Asper and the Wolf]]
 - [[Session 26 - A Night in the Country]]
+- [[Session 27 - Fight!]]
+- [[Session 28 - A Knight to Dismember]]
+- [[Session 29 - Wolfenburg]]
+- [[Session 30 - Hanging Judge]]
+- [[Session 31 - Surgical Theater]]
+- [[Session 32 - A Tooth For a Tooth]]
+- [[Session 33 - Plot Twist]]
+- [[Session 34 - I Believe You Dropped Your Hat]]
+- [[Session 35 - The Heist of the Heist]]
+- [[Session 36 - Most Discreet Ambush Ever]]
+- [[Session 37 - Especially the Hugs]]
+- [[Session 38 - A Sacrifice I Am Willing to Make]]
+- [[Session 39 - Vacate It for a Week, or Vacate It Permanently]]
+- [[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan]]
+- [[Session 41 - Too Warm for Me]]
+- [[Session 43 - A Mighty Gift]]
+- [[Session 44 - Not Today, Unfortunately]]
+- [[Session 45 - This Is a Twofer]]
+- [[Session 46 - Faith, Gunpowder and Steel]]
+- [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
+
+## Sessions 27–41
+- **[[Session 27 - Fight!|Session 27]]:** Charged [[Orazio]] across the stream at the archers with a battle cry to Myrmidia. Orazio was the only animal on the field that did not flee the wolf's howl
+- **[[Session 28 - A Knight to Dismember|Session 28]]:** Spent Resolve to master his terror and rode straight at the wolf. **Burned a point of Resilience for good** to land the blow that cleaved the werewolf's hand to the wrist
+- **[[Session 29 - Wolfenburg|Session 29]]:** Talked his way into the [[Wolfenburg]] guest register over a toll dispute and found **[[Elfrieda Teuschel]]**'s name. Bribed street children to watch for her
+- **[[Session 30 - Hanging Judge|Session 30]]:** **Saved [[Ganav]] from the gallows**: invoked a rarely used statute, paid three gold crowns and took legal custody of him. Warned [[Dr. von Bora|von Bora]] in Classical about [[Christina Asper|Asper]]'s zealotry
+- **[[Session 31 - Surgical Theater|Session 31]]:** Read [[Schraeder's House]] as searched twice and translated the hidden page of [[Professor Udo Stradovski|Stradovski]]'s research. Talked [[Captain Crais]] down after the arrest by offering to translate the Watch's documents
+- **[[Session 32 - A Tooth For a Tooth|Session 32]]:** Finished transcribing the charred documents for the Watch. At the [[Garden of Mórr]] he established that all three victims died **before** the fire, [[Jaie Schraeder|Schraeder]] by one expert sword thrust
+- **[[Session 33 - Plot Twist|Session 33]]:** Researched the minor spirits housed at the [[Temple of the All Gods (Wolfenburg)|Temple of the All Gods]] and noticed the freshly painted, twisted Shallya there
+- **[[Session 34 - I Believe You Dropped Your Hat|Session 34]]:** Posed as a merchant house's agent and got the clerk talking about [[Klaus von Kolditz|von Kolditz]]. Won the party loaned vestments at the [[Temple of Myrmidia (Wolfenburg)|Temple of Myrmidia]], and spoke of his own wish to reconsecrate the desecrated catacombs
+- **[[Session 35 - The Heist of the Heist|Session 35]]:** Told [[Captain Crais]] that the "Breytenbach" body was a plant, and paid [[Reiner Kolber]] to keep watching Teuschel
+- **[[Session 36 - Most Discreet Ambush Ever|Session 36]]:** Revealed a drugging substance he had carried for many nights. In the dockside brawl a blow rang off the **breastplate under his robes**; he took a man's leg out from under him, then tiptoed around the blood
+- **[[Session 37 - Especially the Hugs|Session 37]]:** Cut through the hired stevedores, one in the groin. Stayed with [[Hildegarde]] to face the Watch and was marched to the courthouse
+- **[[Session 38 - A Sacrifice I Am Willing to Make|Session 38]]:** Read out the note signed "A.B." In the ghoul cavern, blessed by Myrmidia, he resisted the elder ghoul's venom and **put his sword through its eye**
+- **[[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]]:** Down to 1 Wound, he turned to defend Hildegarde. Prayed over the disturbed dead. **Myrmidia rejected his blessing** on the prisoner ruse
+- **[[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]]:** Persuaded [[Ewalt Wrangel]] to come down into the sewers. Preached in the [[Temple of Shallya (Wolfenburg)|Temple of Shallya]] courtyard as a distraction and knotted the sheets that lowered [[Hilde Muntz]] down the drain
+- **[[Session 41 - Too Warm for Me|Session 41]]:** Redrew the defaced Myrmidian symbols in the catacombs, denounced the man holding [[Marla Hengist|Marla]], and **rode the hearse out of the North Gate** with Hilde in the coffin. He stayed with her at the burial site and so missed [[Session 42 - I Almost Killed You All|Session 42]]
 
 ## [[Session 43 - A Mighty Gift|Session 43]]
 - **Rejoined the party** after leaving [[Hilde Muntz]] at the burial pits, and guessed from their state what had happened
 - Examined [[Gerd Breytenbach|Gerd]]: **Theology (challenging)** read Nurgle in the dreams; **Medicine** found the signs of a flesh-eating disease and fungal fever. Took Gerd's **seven crowns** for his mother
 - **Prayed a Blessing of Conscience** on [[Nina Trielffen|Nina]] (Fortune point) and warned her of a servant of the Fly Lord in the temple
+
+## [[Session 44 - Not Today, Unfortunately|Session 44]]
+- Watched the [[Shallyan Orphanage]] from the street while Hildegarde and [[Ganav]] were inside: no children in the yard, no deliveries, the gate always locked, no rear alley
+- Still holds an unused invitation from [[Dr Hartmut Imhot]]
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - **Interviewed [[Bella Sardi]]**, who greeted him as *cousin* and claims to be the granddaughter of one Enzio. He has never met his family (save a man he suspects is his uncle), showed no recognition, and gave her a hard time before handing over the contract

@@ -3,8 +3,8 @@ type: npc
 hub: "Regional & Roving"
 species: Human
 career: Witch Hunter
-faction: "[[Fraternal Order of Witch-Hunters]]"
-location: "Travelling east with the party; at [[Levudaldorf]] (Session 45)"
+faction: "Fraternal Order of Witch-Hunters"
+location: "[[The Sisters' Second Outpost]] on the road to [[Grenzburg]], with the party (Session 49)"
 status: alive
 disposition: neutral
 first_seen: Mentioned in "[[Session 17 - Asper-ated]]"; met in "[[Session 20 - Never Mention Prostitutes]]"
@@ -15,7 +15,7 @@ aliases: [Pollack]
 # Lucas Pollack
 
 ## Description
-A man in his **early forties**, **graying hair**, **heavy stubble**, hung with **an air of detached disillusionment** that seems to drape him like a second coat. A witch hunter of the [[Fraternal Order of Witch-Hunters]], paired with [[Christina Asper]] in [[Ferlangen]]. First met in person over dinner at [[Frau Busch's Boarding House]] in [[Session 20 - Never Mention Prostitutes|Session 20]].
+A man in his **early forties**, **graying hair**, **heavy stubble**, hung with **an air of detached disillusionment** that seems to drape him like a second coat. A witch hunter of the Fraternal Order of Witch-Hunters, paired with [[Christina Asper]] in [[Ferlangen]]. First met in person over dinner at [[Frau Busch's Boarding House]] in [[Session 20 - Never Mention Prostitutes|Session 20]].
 
 ## Role / Occupation
 Per [[Christina Asper]], Pollack was **left behind in [[Ferlangen]]** to track [[Professor Udo Stradovski|Stradovski]]'s movements through the region while Asper came west to meet the incoming party at the [[Royal Wolf Inn]]. Per the [[Abbess of Verena (Ferlangen)|Abbess of Verena]], he has produced **no useful leads** in the city.
@@ -25,7 +25,7 @@ Where [[Christina Asper|Asper]] is sharp, recording, exact, Pollack is the oppos
 
 ## Relationships
 - **[[Christina Asper]]** — colleague; she answered "Hardly" when [[Boris Dorchen|Boris]] asked how well she knew him — they are paired professionally, not personally close
-- **[[Fraternal Order of Witch-Hunters]]** — his order
+- **Fraternal Order of Witch-Hunters** — his order
 
 ## History with the Party
 Mentioned in [[Session 17 - Asper-ated|Session 17]] and [[Session 19 - Ferlangen|Session 19]]; **first met in person** in [[Session 20 - Never Mention Prostitutes|Session 20]] at [[Frau Busch's Boarding House]], when [[Christina Asper|Asper]] brought him to dinner. Briefly introduced; listened to the party share the news of the [[Wolfenburg]] disease cluster but offered no observable reaction beyond mild interest.
@@ -48,8 +48,8 @@ Mentioned in [[Session 17 - Asper-ated|Session 17]] and [[Session 19 - Ferlangen
 - Executed a bandit who attempted to surrender, signalling plainly that **no quarter would be given**; a sharp contrast to his usual detached passivity
 - The burst of reckless aggression first seen in Session 25 continues, now edged with something colder
 
-## Session 28 — The Killing Blow
-- Continued his run of reckless, cold aggression — drove his sword into the transformed werewolf's leg with enough force to shatter bone, delivering the **killing blow** that ended the fight
+## Session 28 — The Blow That Dropped the Wolf
+- Continued his run of reckless, cold aggression — drove his sword into the transformed werewolf's leg with enough force to shatter bone, landing the **blow that dropped it** (the body later vanished and healed) and that ended the fight
 - Guided the party through [[Wolfenburg]]'s streets to the Temple of Verena the following session
 
 ## Session 36 — At the Docks

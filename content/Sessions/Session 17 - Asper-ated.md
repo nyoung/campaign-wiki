@@ -24,7 +24,7 @@ aliases: [Session 17]
 
 ## Summary
 
-The party arrived at the [[Royal Wolf Inn|Royal Wolf]], a fortified inn and militia compound just south of the village of [[Schoten]] in [[Ostland]]. After clearing a militia interrogation (they were suspected of being Nordland spies), [[Berin Garibaldi|Berin]] surrendered the Khainite tome that had been weighing on his conscience to the militia. Inside the common room they met [[Christina Asper]], a strikingly young Solkanite witch hunter dispatched from the University of Altdorf to assist in the pursuit of [[Professor Udo Stradovski]]. [[Pilpoul Ivri|Pilpoul]] promptly accused her of complicity in Stradovski's escape, was talked down, and the party exchanged intelligence with her — Asper in turn demanded and received [[Hildegarde]]'s Khainite-marked crossbow and black mask. The next day the party travelled east in Asper's company, caught their first glimpse of the [[Sea of Claws]], and arrived at the [[Pewter Merchant]] inn, where a nervous innkeeper named [[Anton Petz]] was facing a ruinous hundred-crown fine for a "noble" stabbed in his establishment. The body turned out to be a commoner in ill-fitting noble's clothing — a man who had presented himself as the merchant "Masten Feltt." A witch hunter had also been present at the inn the night of the killing. That witch hunter was Christina Asper.
+The party arrived at the [[Royal Wolf Inn|Royal Wolf]], a fortified inn and militia compound just south of the village of [[Schoten]] in [[Ostland]]. After clearing a militia interrogation (they were suspected of being Nordland spies), [[Berin Garibaldi|Berin]] surrendered the Khainite tome that had been weighing on his conscience to the militia. Inside the common room they met [[Christina Asper]], a strikingly young Solkanite witch hunter dispatched from the University of Altdorf to assist in the pursuit of [[Professor Udo Stradovski]]. [[Pilpoul Ivri|Pilpoul]] promptly accused her of complicity in Stradovski's escape, was talked down, and the party exchanged intelligence with her — Asper in turn demanded and received [[Hildegarde]]'s Khainite-marked crossbow and black mask. The next day the party travelled east in Asper's company, caught their first glimpse of the Sea of Claws, and arrived at the [[Pewter Merchant]] inn, where a nervous innkeeper named [[Anton Petz]] was facing a ruinous hundred-crown fine for a "noble" stabbed in his establishment. The body turned out to be a commoner in ill-fitting noble's clothing — a man who had presented himself as the merchant "Masten Feltt." A witch hunter had also been present at the inn the night of the killing. That witch hunter was Christina Asper.
 
 ## Key Events
 
@@ -39,7 +39,7 @@ The party arrived at the [[Royal Wolf Inn|Royal Wolf]], a fortified inn and mili
 
 - A solitary figure in the dark vestments of a witch hunter sat in the far corner of the common room, sipping spiced wine, studying the newcomers coolly
 - [[Hoffman Jannitzer]] recognised her immediately: **[[Christina Asper]]**, sent by the **University of Altdorf** to assist in the pursuit of [[Professor Udo Stradovski|Stradovski]]
-- Strikingly young — perhaps mid-twenties — wide-brimmed hat perfectly starched into a flawless circle, silver fist entwined with serpents (the symbol of [[Solkan]]) gleaming on her chest
+- Strikingly young — perhaps mid-twenties — wide-brimmed hat perfectly starched into a flawless circle, silver fist entwined with serpents (the symbol of Solkan) gleaming on her chest
 - The party surmised that someone so young achieving full witch hunter rank had done so through exceptional ability alone
 
 ### Pilpoul's Ill-Advised Accusation
@@ -88,7 +88,7 @@ Asper's own intelligence:
 - [[Falconius Thorncobble|Connie]] calculated the four-day journey to [[Ferlangen]] would require at least **twelve pies**
 - [[Mungo Mudfoot]] entertained [[Boris Dorchen|Boris]] for the better part of the day with an extraordinarily detailed drawing he called a **"pie chart"** — a meticulous illustration of various meat and beet pies rendered with loving care
 - [[Pilpoul Ivri|Pilpoul]] spent much of the travel drawing [[Christina Asper]] out on her Solkanite beliefs; she spoke at length about discipline, purity, and perfection; described her role not as a judge but as an **executioner**; her worldview was starkly black and white
-- The road climbed out of the forest and the iron-grey expanse of the [[Sea of Claws]] appeared on the horizon — most of the party were seeing a body of water that stretched beyond sight for the first time, and they fell briefly silent
+- The road climbed out of the forest and the iron-grey expanse of the Sea of Claws appeared on the horizon — most of the party were seeing a body of water that stretched beyond sight for the first time, and they fell briefly silent
 
 ### Arrival at the Pewter Merchant
 

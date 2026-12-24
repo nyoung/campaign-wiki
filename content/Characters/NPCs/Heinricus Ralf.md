@@ -17,7 +17,7 @@ tags: [character, npc]
 A Sigmarite priest. Called as a theological expert witness for the prosecution.
 
 ## Role / Occupation
-Sigmarite priest; expert witness on the Heresy of Arctus of Carolberg.
+Sigmarite priest; expert witness on the [[Heresy of Arctus of Carolberg]].
 
 ## Personality
 Authoritative in his theological knowledge. Did not attend the plaza speech himself — testified based on affidavits and discussions with knights of Sigmar.

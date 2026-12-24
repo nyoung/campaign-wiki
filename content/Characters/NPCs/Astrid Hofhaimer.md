@@ -4,7 +4,7 @@ hub: "The Wolfenburg Road"
 species: Human
 career: "Leader of the Howling Ones"
 faction: "[[Howling Ones]]"
-location: "[[Wolfenburg]] (last seen departing through the city gates)"
+location: "The forest south of the plank road to [[Grenzburg]]; driven off wounded (Session 49)"
 status: alive
 disposition: hostile
 first_seen: "[[Session 26 - A Night in the Country]]"
@@ -25,7 +25,7 @@ Cold, contemptuous, and entirely in control. She dismissed every overture [[Beri
 
 ## Relationships
 - **[[Howling Ones]]** — leads the band harassing the caravan; her bowmen obey her
-- **[[Gromril van Aelst|Gromril]]** — wants his **promissory notes**; will not be bought off with anything else
+- **[[Gromril van Aelst|Gromril]]** — wants his **[[Gromril's Promissory Notes|promissory notes]]**; will not be bought off with anything else
 - **The party** — issued them a noon ultimatum; treats them with cold contempt
 
 ## History with the Party
@@ -44,13 +44,13 @@ Cold, contemptuous, and entirely in control. She dismissed every overture [[Beri
 
 ## Session 27 — The Wolf Returns
 - The wolf entered the battle on the road between [[Hasselhund]] and [[Dassel]] — partially healed (the same leg wound from [[Session 25 - Asper and the Wolf|Session 25]]), but functional
-- Its howl caused **terror across the entire battlefield**: every horse present bolted except [[Berin Garibaldi|Berin]]'s [[Orazio]], who stood firm alone; [[Herman Wurt|Herman]]'s horse [[Vortex]] was already down from a critical arrow and could not run
+- Its howl caused **terror across the entire battlefield**: every horse present bolted except [[Berin Garibaldi|Berin]]'s [[Orazio]], who stood firm alone; [[Herman Wurt|Herman]]'s horse Vortex was already down from a critical arrow and could not run
 - Lunged directly at [[Herman Wurt|Herman]], who was on foot in the mud after his horse was struck; the session ended with the wolf attacking him
 - The party still has not said aloud what Astrid is — but the clues now include a second shared wounding and an identical howl
 
 ## Session 28 — Transformation and Escape
 - The wolf **killed [[Herman Wurt]]**, tearing out his throat, then **transformed on the spot into a hybrid humanoid-wolf form** — direct on-screen confirmation that this creature is a true werewolf
-- Entered a frenzy, savaging the party's horses, before [[Berin Garibaldi|Berin]] (permanently burning a point of resilience) and **[[Lucas Pollack|Pollack]]** (killing blow to the leg) brought it down, apparently lifeless, in its hybrid form
+- Entered a frenzy, savaging the party's horses, before [[Berin Garibaldi|Berin]] (permanently burning a point of resilience) and **[[Lucas Pollack|Pollack]]** (a shattering blow to the leg) brought it down, apparently lifeless, in its hybrid form
 - When the party returned to deal with the body, it had **vanished** — only a blood trail and rapidly lengthening tracks leading into the forest, healing and outpacing pursuit
 - The party has still not spoken **Astrid's** name aloud in connection to the wolf, but the identification (matching wound, matching howl, now a witnessed transformation) is essentially certain
 

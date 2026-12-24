@@ -24,23 +24,23 @@ aliases: [Session 28]
 
 ## Summary
 
-The road skirmish from [[Session 27 - Fight!|Session 27]] continued in driving rain. [[Sir Danderich Flisshausten|Danderich]] crushed the bandit line in the northeast; [[Berin Garibaldi|Berin]] fought close with outlaws near the river while [[Orazio]] sensed something far worse than bandits in the northern woods. [[Mungo Mudfoot|Mungo]]'s horse bolted, and while [[Ganav]] and [[Pilpoul Ivri|Pilpoul]] fought to bring the wagon back under control, [[Herman Wurt]] tried to prove himself against the giant wolf alone — and was knocked face-first into the river.
+The road skirmish from [[Session 27 - Fight!|Session 27]] continued in driving rain. [[Danderich Flisshausten|Danderich]] crushed the bandit line in the northeast; [[Berin Garibaldi|Berin]] fought close with outlaws near the river while [[Orazio]] sensed something far worse than bandits in the northern woods. [[Mungo Mudfoot|Mungo]]'s horse bolted, and while [[Ganav]] and [[Pilpoul Ivri|Pilpoul]] fought to bring the wagon back under control, [[Herman Wurt]] tried to prove himself against the giant wolf alone — and was knocked face-first into the river.
 
-[[Berin Garibaldi|Berin]] called on [[Myrmidia]] and spent a point of resolve to master his terror, spurring [[Orazio]] directly at the wolf. [[Boris Dorchen|Boris]] shifted his aim to the bandits at the treeline and took an arrow to the leg for it, fired straight back by a wounded outlaw. Then the wolf struck: it tore out **[[Herman Wurt]]'s throat**, killing him instantly — and as it stood over the body, it rose onto its hind legs and **transformed into a hybrid humanoid-wolf form**, plunging into a frenzy that savaged the party's horses.
+[[Berin Garibaldi|Berin]] called on [[Knights of the Blazing Sun|Myrmidia]] and spent a point of resolve to master his terror, spurring [[Orazio]] directly at the wolf. [[Boris Dorchen|Boris]] shifted his aim to the bandits at the treeline and took an arrow to the leg for it, fired straight back by a wounded outlaw. Then the wolf struck: it tore out **[[Herman Wurt]]'s throat**, killing him instantly — and as it stood over the body, it rose onto its hind legs and **transformed into a hybrid humanoid-wolf form**, plunging into a frenzy that savaged the party's horses.
 
-[[Berin Garibaldi|Berin]] permanently burned a point of resilience to land a blow that cleaved the werewolf's hand to the wrist; **[[Lucas Pollack|Pollack]]** finished it with a leg strike that shattered bone and dropped it, unresponsive, in the mud. The surviving bandits broke and fled. [[Sir Danderich Flisshausten|Danderich]] mourned Herman and paid for his grave, which [[Ganav]] dug with Sigmarite rites spoken over it; [[Hildegarde]] took a fang from the fallen creature as a trophy. When the party looked back, the **werewolf's body had vanished** — only a blood trail and rapidly lengthening tracks leading into the forest, healing and outpacing them as they gave chase.
+[[Berin Garibaldi|Berin]] permanently burned a point of resilience to land a blow that cleaved the werewolf's hand to the wrist; **[[Lucas Pollack|Pollack]]** finished it with a leg strike that shattered bone and dropped it, unresponsive, in the mud. The surviving bandits broke and fled. [[Danderich Flisshausten|Danderich]] mourned Herman and paid for his grave, which [[Ganav]] dug with Sigmarite rites spoken over it; [[Hildegarde]] took a fang from the fallen creature as a trophy. When the party looked back, the **werewolf's body had vanished** — only a blood trail and rapidly lengthening tracks leading into the forest, healing and outpacing them as they gave chase.
 
-A coded scrap of paper found on the literate bandit near the parlay point turned out, once [[Gromril van Aelst|Gromril]] deciphered it, to be a **scout's tally of the caravan's strength** — confirmation that someone had been feeding the [[Howling Ones]] information about them, likely from [[Ferlangen]]. The party spent an uneventful defensive night in a roadside cave and reached **[[Dassel]]** by sunset the next day, where [[Hildegarde]]'s werewolf fang and [[Sir Danderich Flisshausten|Danderich]]'s armour convinced the skeptical locals that the road was clear — earning the party free drinks and a discount room after Hildegarde and Ganav's impromptu tavern performance.
+A coded scrap of paper found on the literate bandit near the parlay point turned out, once [[Gromril van Aelst|Gromril]] deciphered it, to be a **scout's tally of the caravan's strength** — confirmation that someone had been feeding the [[Howling Ones]] information about them, likely from [[Ferlangen]]. The party spent an uneventful defensive night in a roadside cave and reached **[[Dassel]]** by sunset the next day, where [[Hildegarde]]'s werewolf fang and [[Danderich Flisshausten|Danderich]]'s armour convinced the skeptical locals that the road was clear — earning the party free drinks and a discount room after Hildegarde and Ganav's impromptu tavern performance.
 
 ## Events
 
 ### The Ambush Continues
-- [[Sir Danderich Flisshausten|Danderich]] crushes bandit resistance in the northeast; [[Berin Garibaldi|Berin]] fights close-quarters near the river while [[Orazio]] senses something far worse than bandits from the northern woods
+- [[Danderich Flisshausten|Danderich]] crushes bandit resistance in the northeast; [[Berin Garibaldi|Berin]] fights close-quarters near the river while [[Orazio]] senses something far worse than bandits from the northern woods
 - [[Mungo Mudfoot|Mungo]]'s horse panics and bolts; [[Ganav]] and [[Pilpoul Ivri|Pilpoul]] work to bring the wagon back under control
 - [[Herman Wurt]] attempts to fight the giant wolf alone and is knocked face-first into the shallow river
 
 ### The Wolf Transforms
-- [[Berin Garibaldi|Berin]] spends a resolve point invoking [[Myrmidia]] and spurs [[Orazio]] directly at the wolf; barely lands a strike
+- [[Berin Garibaldi|Berin]] spends a resolve point invoking [[Knights of the Blazing Sun|Myrmidia]] and spurs [[Orazio]] directly at the wolf; barely lands a strike
 - [[Boris Dorchen|Boris]] shifts fire to bandits at the treeline; a wounded outlaw pulls Boris's own arrow from a companion and fires it back, striking Boris in the leg
 - The wolf **tears out [[Herman Wurt]]'s throat**, killing him instantly
 - The wolf's corpse rises onto its hind legs and transforms into a **hybrid humanoid-wolf form** — "form two of the boss," per [[Hildegarde]]
@@ -52,7 +52,7 @@ A coded scrap of paper found on the literate bandit near the parlay point turned
 - Surviving bandits break and flee into the woods
 
 ### Aftermath of the Ambush
-- [[Sir Danderich Flisshausten|Danderich]] confirms the dead, mourns [[Herman Wurt]], and pays ten shillings for a grave
+- [[Danderich Flisshausten|Danderich]] confirms the dead, mourns [[Herman Wurt]], and pays ten shillings for a grave
 - [[Ganav]] digs the grave and speaks Sigmarite condolences over [[Herman Wurt]]'s body
 - [[Hildegarde]] extracts a fang from the fallen werewolf as a trophy
 - [[Boris Dorchen|Boris]] searches the dead: battered blades, makeshift shields, ~60 arrows
@@ -70,14 +70,14 @@ A coded scrap of paper found on the literate bandit near the parlay point turned
 - The caravan reaches **[[Dassel]]** at sunset
 
 ### Arrival in Dassel
-- [[Ganav]] and [[Berin Garibaldi|Berin]] announce the [[Howling Ones]] defeated and the road clear; skeptical farmers are convinced by [[Hildegarde]]'s werewolf fang and [[Sir Danderich Flisshausten|Danderich]]'s armour
+- [[Ganav]] and [[Berin Garibaldi|Berin]] announce the [[Howling Ones]] defeated and the road clear; skeptical farmers are convinced by [[Hildegarde]]'s werewolf fang and [[Danderich Flisshausten|Danderich]]'s armour
 - The grateful locals buy the party a round of drinks
 - [[Hildegarde]] and [[Ganav]] perform a song and dance at the inn, earning a discounted large room
 
 ## NPCs Encountered
 
 - **[[Herman Wurt]]** *(deceased)* — killed by the wolf; buried at the roadside with Sigmarite rites
-- **[[Sir Danderich Flisshausten]]** — mourned Herman; paid for his grave; convinced Dassel's locals with his armour
+- **[[Danderich Flisshausten|Sir Danderich Flisshausten]]** — mourned Herman; paid for his grave; convinced Dassel's locals with his armour
 - **[[Lucas Pollack]]** — delivered the killing blow to the werewolf
 - **[[Mangold]]** — slipped in the mud charging into the fray
 - **[[Mungo Mudfoot]]** — agreed to transport the severed heads for a cut of Hildegarde's bounty share
@@ -113,5 +113,5 @@ A coded scrap of paper found on the literate bandit near the parlay point turned
 
 - **The giant wolf leaps at [[Herman Wurt]], tearing out his throat** — killing the knight who had stood his ground alone against the beast.
 - **The slain wolf rises onto its hind legs**, transforming into a "form two" hybrid humanoid-wolf — Hildegarde's words, mid-battle.
-- **[[Berin Garibaldi|Berin]]** burns a point of resilience permanently to land a critical strike, cleaving the werewolf's hand to the wrist, crying out to [[Myrmidia]].
+- **[[Berin Garibaldi|Berin]]** burns a point of resilience permanently to land a critical strike, cleaving the werewolf's hand to the wrist, crying out to [[Knights of the Blazing Sun|Myrmidia]].
 - **The party returns to deal with the werewolf's body and finds it vanished** — only a blood trail leading into the forest.

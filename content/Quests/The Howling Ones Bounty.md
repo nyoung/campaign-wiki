@@ -27,10 +27,10 @@ Inside the city, town criers were proclaiming the bounty on the **Howling Ones**
 - The **road from [[Ferlangen]] to [[Wolfenburg]]** is the named theatre of operation — confirmed independently by the [[Physicians' Guild (Ferlangen)|Physicians' Guild]] administrator in [[Session 21 - The Gnome and the Slayer|Session 21]]
 
 ## Steps / Progress
-- [ ] Establish what the cult actually does and who its members are
-- [ ] Identify whether the highwaymen and the cult are the same group, allies, or merely sharing a name
-- [ ] Pursue leads as opportunities arise
-- [ ] Collect bounties
+- [x] Collect the bounty on the road bandits: 20 heads, **5 GC**, in [[Wolfenburg]] ([[Session 30 - Hanging Judge|Session 30]])
+- [x] Establish whether the highwaymen and the cult are the same group: by [[Pankratz Zucker]]'s account there are **two** Howling Ones, his own true cult and [[Astrid Hofhaimer]]'s band ([[Session 47 - The Hand That Feeds It|Session 47]])
+- [ ] Hand in the eight heads from the plank road (two human, six beastman) at [[Grenzburg]]
+- [ ] Deal with Astrid, who is wounded but still at large
 
 ## Sessions Involved
 - [[Session 19 - Ferlangen]]
@@ -43,6 +43,10 @@ Inside the city, town criers were proclaiming the bounty on the **Howling Ones**
 - [[Session 27 - Fight!]]
 - [[Session 28 - A Knight to Dismember]]
 - [[Session 30 - Hanging Judge]]
+- [[Session 32 - A Tooth For a Tooth]]
+- [[Session 47 - The Hand That Feeds It]]
+- [[Session 48 - Wolves of Unusual Size]]
+- [[Session 49 - The Head Count]]
 
 ## Related NPCs
 - **[[Astrid Hofhaimer]]** — the cult's **named local leader** (revealed Session 26); rode to parlay demanding Gromril's promissory notes, her right arm bandaged and bloody
@@ -72,7 +76,13 @@ Inside the city, town criers were proclaiming the bounty on the **Howling Ones**
 - **[[Session 28 - A Knight to Dismember|Session 28]]** — the wolf **kills [[Herman Wurt]]**, then **transforms on the spot into a hybrid humanoid-wolf form**, direct confirmation this is a true werewolf. Beaten down by [[Berin Garibaldi|Berin]] and [[Lucas Pollack|Pollack]], its body then **vanishes**, healing and outpacing pursuit into the forest. A coded scout's tally found on a dead bandit confirms an **informant** fed the cult intelligence, likely out of [[Ferlangen]]. Party reaches [[Dassel]] with ~20 severed heads for bounty
 - **[[Session 30 - Hanging Judge|Session 30]]** — the party cashes in the bounty at [[Wolfenburg]]: the Watch Captain personally verifies the 20 heads and pays **five gold crowns**. They also hand over the bandits' coded notes and the werewolf's teeth as evidence; the Watch Captain confirms **Wolfenburg has dealt with werewolves for centuries** (the Wolf's Bane at the gates is no decoration) and grants the party official **consultancy status**, with free passage through the city gates
 
+## Session 32–49 Updates
+- **[[Session 32 - A Tooth For a Tooth|Session 32]]** — [[Astrid Hofhaimer]] cornered [[Hildegarde]] inside [[Wolfenburg]] in human form, took back the werewolf's fang, and walked out past the gate's wolf's mane without a flicker. The Watch says the Howling Ones are divided among themselves
+- **[[Session 47 - The Hand That Feeds It|Session 47]]** — [[Pankratz Zucker]] described **two groups using one name**: the true cult, led by the **wulfen** Anders Biedenkopf and Elixabet Murnau, and Astrid's murderous band. Astrid is a **lapou**, a chaotic werewolf of the Blood God. See [[Lycanthropy]]
+- **[[Session 48 - Wolves of Unusual Size|Session 48]]** — beastmen and outlaws ambushed the wagon on the plank road; [[Ganav]] recognised a man from Astrid's band
+- **[[Session 49 - The Head Count|Session 49]]** — Astrid came herself as a wolf, was wounded by [[Boris Dorchen|Boris]] and Ganav, and was driven off by a tawny wulfen. Ganav's dying comrade confirmed that **she ordered the attack and has allied with the beastmen**. Boris bagged **two human and six beastman heads**
+
 ## Notes
 - The wolf on the cliff in [[Session 19 - Ferlangen|Session 19]] may or may not be related — symbolic at minimum
 - **Werewolves** — confirmed by [[Marretta Schongauer]] in confidence; **first encountered directly in [[Session 25 - Asper and the Wolf|Session 25]]**; **transformation directly witnessed in [[Session 28 - A Knight to Dismember|Session 28]]**, confirming the creature is a true werewolf that heals and escapes rather than dies
-- **[[Astrid Hofhaimer]]** is the first cult member the party can put a name and a face to, and is presumed (though never yet stated aloud by the party) to be the werewolf itself. Bounty for the road-level bandits has now been **collected (Session 30)**; Astrid herself remains at large
+- **[[Astrid Hofhaimer]]** is the first cult member the party can put a name and a face to, and is presumed (though never yet stated aloud by the party) to be the werewolf itself. Bounty for the road-level bandits has now been **collected (Session 30)**; Astrid herself remains at large (last seen in [[Session 49 - The Head Count|Session 49]])

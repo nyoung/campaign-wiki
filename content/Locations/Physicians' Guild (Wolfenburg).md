@@ -19,7 +19,7 @@ A professional establishment in Wolfenburg where secretaries work in a shared bu
 
 ## Notable NPCs
 - Danel Koberger — clerk, took over after [[Jaie Schraeder]]'s death
-- Professor Melancthon — former guildmaster, retired to Altdorf ~5 years ago
+- [[Professor Melancthon]] — former guildmaster, retired to Altdorf ~5 years ago
 - [[Jaie Schraeder]] — murdered former secretary
 
 ## Connected Locations

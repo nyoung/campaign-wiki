@@ -98,8 +98,8 @@ The tide turned. [[Berin Garibaldi|Berin]] drove [[Orazio]] through the brush an
 ## NPCs Encountered
 
 - **[[Igor]]** — pit fighter at [[The Dangling Mutant]]; burly, taunting, pummelled every challenger to near-death; the evening's entertainment
-- **[[Innkeeper of The Dangling Mutant]]** (unnamed) — claimed ignorance when Hildegarde showed him a suspicious coin; dismissive
-- **[[Berin Garibaldi|Berin]]** confirmed via stable hands: [[Hofbauer Bodelstein]] caravan **one day ahead**
+- **Innkeeper of [[The Dangling Mutant]]** (unnamed) — claimed ignorance when Hildegarde showed him a suspicious coin; dismissive
+- **[[Berin Garibaldi|Berin]]** confirmed via stable hands: Hofbauer Bodelstein caravan **one day ahead**
 - **[[Danderich Flisshausten]]** — dismissed Berin's ambush warning; immediately proven catastrophically wrong
 - **[[Mangold]]** — charged the cliff alone; returned to heave the overturned coach upright single-handed
 - **[[Lefty Longshanks|Lefty]]** — survived the coach crash, rolled clear

@@ -13,7 +13,7 @@ aliases: [The Hemp Merchant]
 # Hemp Merchant
 
 ## Description
-A medium-size coaching inn at the junction where the [[Ostland]] coast road meets a well-kept track running north into the forest. Its sign shows a coil of rope over an anchor. When the party arrived in [[Session 18 - The Hemp Merchant|Session 18]], the compound was swarming with **Imperialist Engineer Pioneer Corps** soldiers and [[Landsturm]] militia, with supply wagons rumbling in and out of the northern track even as dusk settled.
+A medium-size coaching inn at the junction where the [[Ostland]] coast road meets a well-kept track running north into the forest. Its sign shows a coil of rope over an anchor. When the party arrived in [[Session 18 - The Hemp Merchant|Session 18]], the compound was swarming with **Imperialist Engineer Pioneer Corps** soldiers and Landsturm militia, with supply wagons rumbling in and out of the northern track even as dusk settled.
 
 ## Notable Features
 - Stabling — overcrowded in Session 18, requiring [[Berin Garibaldi|Berin]] to improvise space for seven horses and a wagon
@@ -30,7 +30,7 @@ A medium-size coaching inn at the junction where the [[Ostland]] coast road meet
 
 ## Factions Present
 - **Imperialist Engineer Pioneer Corps** — upgrading the road and bridges to [[Norden]] under direct Imperial orders
-- [[Landsturm]] militia — called up and stationed here; insignia mean a year of lost taxes per man
+- Landsturm militia — called up and stationed here; insignia mean a year of lost taxes per man
 
 ## Connected Locations
 - [[Pewter Merchant]] — west along the coast road

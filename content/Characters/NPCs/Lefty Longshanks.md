@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Halfling
 career: Coach Driver
 faction:
-location: "caravan south of [[Ferlangen]]"
+location: "[[Wolfenburg]] (arrived Session 29)"
 status: alive
 disposition: neutral
 first_seen: Mentioned in "[[Session 21 - The Gnome and the Slayer]]"

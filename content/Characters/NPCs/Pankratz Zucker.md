@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Human
 career: Priest of Taal (renegade); cultist
 faction: "[[Howling Ones]]"
-location: "In the party's custody, chained in Mungo's wagon on the road to [[Grenzburg]]"
+location: "A prison hole at [[The Sisters' Second Outpost]], in the party's custody (Session 49)"
 status: alive
 disposition: hostile
 first_seen: "[[Session 46 - Faith, Gunpowder and Steel]]"

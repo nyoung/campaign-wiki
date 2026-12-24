@@ -87,8 +87,7 @@ they matter:
   precise number in the whole campaign, and it accounts for roughly half the 20-head
   bounty on its own.
 - **Horse casualties run higher than recorded**, and the table itself lost count. Beyond
-  [[Danderich Flisshausten|Danderich]]'s horse (spine severed, [[Session 25 - Asper and
-  the Wolf|S25]]), a **second horse bled out and died** later the same session, and
+  [[Danderich Flisshausten|Danderich]]'s horse (spine severed, [[Session 25 - Asper and the Wolf|S25]]), a **second horse bled out and died** later the same session, and
   [[Lucas Pollack|Pollack]]'s horse died at some point in S27–28 ("the other horse that
   died here"). By the end of S28 the table argued over whether one or two horse bodies
   remained on the field and settled on one — the true toll across the whole arc is
@@ -216,8 +215,7 @@ All from [[Session 27 - Fight!|S27]] unless noted:
 ### Others
 - [[Rolf]], [[Session 15 - Stradovski's Guide to Selling Out Your Friends|S15]]
   *(narrative only)* — decapitates a stunned ghoul in a single bite
-- [[Pilpoul Ivri|Pilpoul]], [[Session 15 - Stradovski's Guide to Selling Out Your
-  Friends|S15]] *(narrative only, probable)* — critical sling stone leaves a ghoul
+- [[Pilpoul Ivri|Pilpoul]], [[Session 15 - Stradovski's Guide to Selling Out Your Friends|S15]] *(narrative only, probable)* — critical sling stone leaves a ghoul
   "stunned and crumpling"
 - [[Hildegarde]], [[Session 14 - The Fall of Condradine|S14]] *(narrative only, indirect)*
   — her bolt hits [[Condradine]]'s leg; Condradine leaps for the rope, misses, and falls
@@ -234,15 +232,13 @@ All from [[Session 27 - Fight!|S27]] unless noted:
   [[Session 25 - Asper and the Wolf|S25]] *(transcript)*: shot through the arm by
   [[Boris Dorchen|Boris]]; the wolf "manages to defend himself in one round" and limps
   off, Boris audibly annoyed at losing the kill ("Come on, since I wanted to get the
-  kill"). [[Session 28 - A Knight to Dismember|S28]] *(transcript)*: [[Berin Garibaldi|
-  Berin]] burns a point of resilience **permanently**, rolls for a critical, and the GM
+  kill"). [[Session 28 - A Knight to Dismember|S28]] *(transcript)*: [[Berin Garibaldi|Berin]] burns a point of resilience **permanently**, rolls for a critical, and the GM
   narrates the hit in full — *"cleaving its hand lengthwise almost to the wrist... split
   like a grotesque lobster claw."* [[Lucas Pollack|Pollack]] then drops it unresponsive
   with a leg-shattering strike — the body vanishes into the forest, healing, before
   anyone can confirm the kill
 - **[[Hugo (Medical Union)|Hugo]]** — three toes torn off by [[Rolf]] and a severe axe cut
-  to the torso from [[Boris Dorchen|Boris]] ([[Session 11 - Rolf's Rampage and the Writ of
-  Arrest|S11]], narrative only). Nearly died; **stabilised by [[Berin Garibaldi|Berin]]**
+  to the torso from [[Boris Dorchen|Boris]] ([[Session 11 - Rolf's Rampage and the Writ of Arrest|S11]], narrative only). Nearly died; **stabilised by [[Berin Garibaldi|Berin]]**
 - **The elder ghoul** ([[Session 38 - A Sacrifice I Am Willing to Make|S38]], transcript-verified) —
   the closest thing on the ledger to a kill that isn't one. A **cutting critical to its left
   arm** (it dropped a sharpened tibia), a **scream-stun** from [[Hildegarde]], a **sling crit
@@ -254,8 +250,7 @@ All from [[Session 27 - Fight!|S27]] unless noted:
 - **The Wolfenburg docks** ([[Session 36 - Most Discreet Ambush Ever|S36]]–
   [[Session 37 - Especially the Hugs|S37]], transcript-verified) — [[Boris Dorchen|Boris]]
   incapacitated the opposing crew single-handed from elevation, putting an arrow through
-  the boat captain's knee and another into a stevedore's arm bone; [[Berin Garibaldi|
-  Berin]] shattered one man's leg and killed **Gunther** with a cut to the groin. The crew
+  the boat captain's knee and another into a stevedore's arm bone; [[Berin Garibaldi|Berin]] shattered one man's leg and killed **Gunther** with a cut to the groin. The crew
   were confirmed to be pulling their punches against the party the entire fight
 
 ## Taken alive
@@ -264,8 +259,7 @@ All from [[Session 27 - Fight!|S27]] unless noted:
    [[Session 11 - Rolf's Rampage and the Writ of Arrest|S11]], delivered to the
    [[Temple of Verena]]
 2. [[Urs Huber]] — [[Session 11 - Rolf's Rampage and the Writ of Arrest|S11]], surrendered
-3. [[Torben Pieknich]] — [[Session 15 - Stradovski's Guide to Selling Out Your Friends|
-   S15]], handed to the [[Skjaldberg]] militia
+3. [[Torben Pieknich]] — [[Session 15 - Stradovski's Guide to Selling Out Your Friends|S15]], handed to the [[Skjaldberg]] militia
 4. The [[Session 23 - Ambush!|S23]] bandit *(transcript-confirmed)* — knocked unconscious
    by [[Berin Garibaldi|Berin]] with flat blade and pommel. **Became [[Ganav]]**
 5. The [[Session 25 - Asper and the Wolf|S25]] bandit *(transcript-confirmed)* — surrenders

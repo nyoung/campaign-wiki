@@ -39,7 +39,7 @@ In [[Session 20 - Never Mention Prostitutes|Session 20]], [[Hildegarde]] obtaine
 - [x] Obtain initial list of trafficking merchants (held in memory only)
 - [x] Cross-source the names — [[Klaus von Kolditz]] and [[Anton Kristov]] independently confirmed by [[Gromril van Aelst]] in [[Session 21 - The Gnome and the Slayer|Session 21]]
 - [x] Establish where the kidnappings actually happen — **countryside, by night raiders**, not city streets ([[Session 21 - The Gnome and the Slayer|Session 21]])
-- [ ] Verify any of the named merchants independently — possibly via [[Karl Helpmann]] (who paid no attention to Stradovski but may know the trafficking circuit)
+- [x] Verify any of the named merchants independently — [[Marretta Schongauer]] confirmed [[Klaus von Kolditz|von Kolditz]] ([[Session 22 - Meddling Kids|Session 22]])
 - [ ] Investigate the recent disappearances of working girls — were they sold, killed, or taken for experiments?
 - [ ] Connect (or rule out a connection between) the missing girls and [[Professor Udo Stradovski|Stradovski]]'s methods
 - [ ] Decide whether to act on the merchant list (denounce to the Verenan Abbess? press the Merchants Guild?) without exposing the source
@@ -47,6 +47,11 @@ In [[Session 20 - Never Mention Prostitutes|Session 20]], [[Hildegarde]] obtaine
 ## Sessions Involved
 - [[Session 20 - Never Mention Prostitutes]]
 - [[Session 21 - The Gnome and the Slayer]]
+- [[Session 22 - Meddling Kids]]
+- [[Session 26 - A Night in the Country]]
+- [[Session 34 - I Believe You Dropped Your Hat]]
+- [[Session 37 - Especially the Hugs]]
+- [[Session 46 - Faith, Gunpowder and Steel]]
 
 ## Related NPCs
 - **High-class brothel worker** (anonymous by request) — source of the merchant list and the missing-girls report
@@ -70,3 +75,10 @@ In [[Session 20 - Never Mention Prostitutes|Session 20]], [[Hildegarde]] obtaine
 ## Notes
 - This investigation may converge with the [[Find Professor Stradovski|Stradovski]] quest if the missing girls turn out to be his subjects
 - It also overlaps with the broader picture of [[Ferlangen]]'s slave-trade reputation
+
+## Session 22–46 Updates
+- **[[Session 22 - Meddling Kids|Session 22]]** — [[Marretta Schongauer]] confirmed that [[Klaus von Kolditz|von Kolditz]] moves people in and out of Kislev and is cutting off her trade contacts. [[Hildegarde]] found **eight to ten private watchmen** on his warehouses and workers who truly knew nothing. Her questions about the missing girls at the city gates got no answers
+- **[[Session 26 - A Night in the Country|Session 26]]** — [[Gromril van Aelst|Gromril]] named von Kolditz as his suspect for the paymaster behind the road attacks
+- **[[Session 34 - I Believe You Dropped Your Hat|Session 34]]** — a bribed clerk in [[Wolfenburg]] said von Kolditz leaks caravan movements to the [[Howling Ones]], so his own shipments arrive untouched
+- **[[Session 37 - Especially the Hugs|Session 37]]** — [[Elfrieda Teuschel]] confirmed the arrangement, and that she had put [[Professor Udo Stradovski|Stradovski]] in touch with him
+- **[[Session 46 - Faith, Gunpowder and Steel|Session 46]]** — [[Steffan Truchsess]] avoids von Kolditz because of the rumours of human trafficking

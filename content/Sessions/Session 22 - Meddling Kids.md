@@ -23,15 +23,15 @@ aliases: [Session 22]
 
 ## Summary
 
-With the Bear Claws thugs bound and at their mercy in the alleyway, the party turned their attention to extracting what they could. [[Pilpoul Ivri|Pilpoul]] led the interrogation with sweetcakes, beer, and philosophical musings while [[Boris Dorchen|Boris]] audibly wished for simpler methods. The thugs confirmed they were Bear Claws — identifiable by bear-paw tattoos on forearms and hands — hired for several dozen crowns to steal [[Gromril van Aelst]]'s wallet by a balding, dark-haired bearded man who oversaw the watchmen around the [[Illium Warehouse]]. [[Hildegarde]] pressed them on [[Professor Udo Stradovski|Stradovski]] and [[Elfrieda Teuschel]] but drew blanks. A city watchman arrived, took the prisoners, and walked off with [[Boris Dorchen|Boris]]'s rope and manacles without apology or reward.
+With the Bear Claws thugs bound and at their mercy in the alleyway, the party turned their attention to extracting what they could. [[Pilpoul Ivri|Pilpoul]] led the interrogation with sweetcakes, beer, and philosophical musings while [[Boris Dorchen|Boris]] audibly wished for simpler methods. The thugs confirmed they were Bear Claws — identifiable by bear-paw tattoos on forearms and hands — hired for several dozen crowns to steal [[Gromril van Aelst]]'s wallet by a balding, dark-haired bearded man who oversaw the watchmen around the Illium Warehouse. [[Hildegarde]] pressed them on [[Professor Udo Stradovski|Stradovski]] and [[Elfrieda Teuschel]] but drew blanks. A city watchman arrived, took the prisoners, and walked off with [[Boris Dorchen|Boris]]'s rope and manacles without apology or reward.
 
 The party split up. [[Boris Dorchen|Boris]] and [[Berin Garibaldi|Berin]] rode hard to the [[Fist of Amber]] to find [[Marretta Schongauer]]; [[Pilpoul Ivri|Pilpoul]] went to audit the Merchants Guild; [[Hildegarde]] investigated [[Klaus von Kolditz]]'s warehouses and questioned the city gates about missing girls. Boris and Berin arrived at the Fist of Amber at dusk and spent the evening with Marretta, who confirmed the Oeslander refugees were safe, named the **Howling Ones** as a multi-year threat with **werewolves among their number**, confirmed von Kolditz's deep involvement in human trafficking, and drafted a letter of endorsement for [[Karl Helpmann]]'s peddler store. [[Boris Dorchen|Boris]] paid for dinner.
 
 In [[Ferlangen]], [[Pilpoul Ivri|Pilpoul]]'s attempt at charm and then bribery at the Merchants Guild collapsed spectacularly, ending with an irate clerk and a theatrical exit. [[Hildegarde]]'s reconnaissance of von Kolditz's warehouses found eight to ten private watchmen on patrol but genuinely ignorant workers — the dirty work is clearly outsourced. Her attempts at the city gates to gather intelligence on the missing girls came to nothing.
 
-That evening, [[Pilpoul Ivri|Pilpoul]] and [[Hildegarde]] were accosted by [[Danderich Flisshausten]], who jabbed a finger at [[Pilpoul Ivri|Pilpoul]] and accused the party of responsibility for Heinz Benz's death and for abandoning [[The Forest Inn]] after the battle with [[Melmoth]]. [[Pilpoul Ivri|Pilpoul]] questioned whether the ghouls had personally named him; [[Hildegarde]] argued that the party had purged Melmoth's evil, turned his weapons over to witch hunters, and reported the danger to [[Skjaldberg]]'s garrison. Danderich refused to hear any of it and stormed off promising they would pay.
+That evening, [[Pilpoul Ivri|Pilpoul]] and [[Hildegarde]] were accosted by [[Danderich Flisshausten]], who jabbed a finger at [[Pilpoul Ivri|Pilpoul]] and accused the party of responsibility for Heinz Benz's death and for abandoning [[Forest Inn|The Forest Inn]] after the battle with [[Melmoth]]. [[Pilpoul Ivri|Pilpoul]] questioned whether the ghouls had personally named him; [[Hildegarde]] argued that the party had purged Melmoth's evil, turned his weapons over to witch hunters, and reported the danger to [[Skjaldberg]]'s garrison. Danderich refused to hear any of it and stormed off promising they would pay.
 
-The following morning, [[Boris Dorchen|Boris]] returned with considerable satisfaction, noting that the two socially awkward party members had gathered intelligence while the two charming ones had struck out. At [[Karl Helpmann's Peddler Store]], Marretta's letter of endorsement produced useful news: the runaway serfs had already found passage south with the **Hofbauer Bodelstein** trading company — but Helpmann had glimpsed a secretive dark-haired woman and a large pit-fighter type being quietly smuggled aboard one of their wagons. [[Elfrieda Teuschel]] and her companion had left the same day the party arrived in Ferlangen, heading south toward [[Wolfenburg]] via [[Dassel]].
+The following morning, [[Boris Dorchen|Boris]] returned with considerable satisfaction, noting that the two socially awkward party members had gathered intelligence while the two charming ones had struck out. At [[Helpmann's General Goods|Karl Helpmann's Peddler Store]], Marretta's letter of endorsement produced useful news: the runaway serfs had already found passage south with the **Hofbauer Bodelstein** trading company — but Helpmann had glimpsed a secretive dark-haired woman and a large pit-fighter type being quietly smuggled aboard one of their wagons. [[Elfrieda Teuschel]] and her companion had left the same day the party arrived in Ferlangen, heading south toward [[Wolfenburg]] via [[Dassel]].
 
 At the south gate, a substantial caravan assembled: [[Gromril van Aelst]] and [[Mangold]] with their coach driven by [[Lefty Longshanks|Lefty]]; [[Christina Asper]], [[Hoffman Jannitzer]], and [[Lucas Pollack]] (now in battered full plate); and [[Danderich Flisshausten]] with his Sigmarite knights, who made it wordlessly clear they intended to travel the same road. Danderich claimed the vanguard position without asking. The caravan rolled south toward [[Wolfenburg]], the Howling Ones somewhere ahead, the Inquisition riding uncomfortably close behind.
 
@@ -42,7 +42,7 @@ At the south gate, a substantial caravan assembled: [[Gromril van Aelst]] and [[
 - [[Boris Dorchen|Boris]] sighed and expressed his preference for more direct methods
 - Thugs confirmed: members of the **Bear Claws** gang — identifiable by bear-paw tattoos on forearms and hands
 - Hired for **several dozen crowns** to steal [[Gromril van Aelst]]'s wallet specifically
-- Their contact: a **balding, dark-haired man with a beard** who oversaw watchmen around the [[Illium Warehouse]]
+- Their contact: a **balding, dark-haired man with a beard** who oversaw watchmen around the Illium Warehouse
 - No knowledge of [[Professor Udo Stradovski|Stradovski]] or [[Elfrieda Teuschel]]
 - A city watchman arrived, took the prisoners, and departed with [[Boris Dorchen|Boris]]'s rope and manacles — no reward for street thugs
 
@@ -76,7 +76,7 @@ At the south gate, a substantial caravan assembled: [[Gromril van Aelst]] and [[
 
 ### Danderich Confronts Pilpoul and Hildegarde
 - [[Danderich Flisshausten]] stepped into their path and jabbed a finger at [[Pilpoul Ivri|Pilpoul]]'s chest
-- Accused the party of responsibility for **Heinz Benz's death** and of abandoning [[The Forest Inn]] undefended
+- Accused the party of responsibility for **Heinz Benz's death** and of abandoning [[Forest Inn|The Forest Inn]] undefended
 - Evidence cited: innkeeper [[Van Moll]]'s note and the inn's own registry, bearing the party's signatures as last guests
 - [[Pilpoul Ivri|Pilpoul]]'s response: questioned whether the ghouls personally named him when calling for brains
 - [[Hildegarde]] argued the party had purged Melmoth's evil, turned his weapons over to witch hunters, and reported the danger to [[Skjaldberg]]
@@ -118,8 +118,8 @@ At the south gate, a substantial caravan assembled: [[Gromril van Aelst]] and [[
 - [[Ferlangen]] (street / alley — continued from Session 21)
 - [[Fist of Amber]] — Boris and Berin overnight; Marretta Schongauer's table
 - [[Klaus von Kolditz|Klaus von Kolditz's warehouses]] — Hildegarde reconnaissance
-- [[Merchants Guild]] (Ferlangen) — Pilpoul's catastrophic visit
-- [[Karl Helpmann's Peddler Store]] — letter of endorsement delivered; Elfrieda intel received
+- Merchants Guild (Ferlangen) — Pilpoul's catastrophic visit
+- [[Helpmann's General Goods|Karl Helpmann's Peddler Store]] — letter of endorsement delivered; Elfrieda intel received
 - [[Ferlangen]] south gate — caravan assembly and departure
 
 ## Quests

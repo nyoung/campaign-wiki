@@ -15,7 +15,7 @@ aliases: [Smuts]
 # Jan Smuts
 
 ## Description
-Proprietor of the [[Hemp Merchant]] coaching inn at the junction of the Ostland coast road and the track running north. When the party arrived, he was run ragged — the inn swarming with **Imperialist Engineer Pioneer Corps** soldiers and [[Landsturm]] — and barely had time to breathe between tables.
+Proprietor of the [[Hemp Merchant]] coaching inn at the junction of the Ostland coast road and the track running north. When the party arrived, he was run ragged — the inn swarming with **Imperialist Engineer Pioneer Corps** soldiers and Landsturm — and barely had time to breathe between tables.
 
 ## Role / Occupation
 Innkeeper. Handling a coaching inn under military occupation.

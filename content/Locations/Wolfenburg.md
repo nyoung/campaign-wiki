@@ -31,7 +31,7 @@ Provincial capital of [[Ostland]], astride a wide river in a farmed valley. Squa
 ## Notable NPCs
 - **[[Gammer Isolde Ulricht]]** — high priestess of the Temple of Shallya; the party's key contact, finally met in [[Session 29 - Wolfenburg|Session 29]]
 - **Dr. von Bora** — scholar of spirituality, seeking bodyguards for a Kislev-border expedition
-- **Magistrate Gawinus** — "the hanging judge"; presides at the courthouse
+- **[[Magistrate Gawinus]]** — "the hanging judge"; presides at the courthouse
 - **[[Elfrieda Teuschel]]** — confirmed to have entered the city (guest register); reconfirmed present in Session 30, street urchins now searching for her
 
 ## Factions Present

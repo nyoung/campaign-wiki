@@ -89,10 +89,10 @@ Departing the chaotic [[Hemp Merchant]] at first light, the party found that [[C
 ### The Gate Ritual
 
 - [[Mungo Mudfoot|Mungo]] elected to stay at the **fortified inn outside the walls** with the wagon and animals — and was immediately distracted by a **female halfling** sitting outside, the first moot folk he'd seen since [[Middenheim]]
-- The party joined the queue at the gate, where guards required every traveller to **touch a portable stone altar of [[Sigmar]]** before being allowed entry
-- [[Boris Dorchen|Boris]] whispered a quiet prayer to [[Ulric]] as he pressed his hand to the stone
+- The party joined the queue at the gate, where guards required every traveller to **touch a portable stone altar of Sigmar** before being allowed entry
+- [[Boris Dorchen|Boris]] whispered a quiet prayer to Ulric as he pressed his hand to the stone
 - [[Pilpoul Ivri|Pilpoul]] seized it with both hands
-- [[Berin Garibaldi|Berin]] offered a solemn salute to [[Myrmidia]] before complying
+- [[Berin Garibaldi|Berin]] offered a solemn salute to [[Knights of the Blazing Sun|Myrmidia]] before complying
 - [[Hildegarde]] asked the guard a series of earnest questions before being ushered through
 - All passed without incident
 

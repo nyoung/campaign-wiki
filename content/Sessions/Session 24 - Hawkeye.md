@@ -25,7 +25,7 @@ aliases: [Session 24]
 
 The surrendering outlaw turned immediately from self-preservation to the gravely wounded [[Pilpoul Ivri|Pilpoul]]. One look at the arrow embedded through the man's throat and jaw and he declared that without immediate field surgery, Pilpoul would not survive the night. [[Berin Garibaldi|Berin]] dismounted at once, spread his cloak across a log as a clean surface, and produced sterile linens while the outlaw directed the effort — calmly, without pretence of certainty. Together they snipped the shaft with farrier's pliers, drew the arrowhead through cleanly, sat Pilpoul upright when blood pooled too fast, and fashioned a head-brace from sapling branches and bandages. The outlaw muttered that the man would likely never sing again. [[Berin Garibaldi|Berin]] offered prayers to Myrmidia in the classical tongue throughout.
 
-When [[Hildegarde]] arrived and saw the state of [[Pilpoul Ivri|Pilpoul]], she nearly shoved the stranger aside. Convinced he was only buying time, she fumbled with the brace herself and nearly obstructed the airway. The outlaw's sharp tongue did not help. [[Berin Garibaldi|Berin]] intervened: he vouched for the stranger's skill, accepted the man's oath of parole, and made clear that without him, Pilpoul would already be dead. [[Hildegarde]] relented — keeping her hand on her mace — and slipped her lucky [[were-rabbit's foot]] into [[Pilpoul Ivri|Pilpoul]]'s pocket. His hand reached in slowly to grasp it.
+When [[Hildegarde]] arrived and saw the state of [[Pilpoul Ivri|Pilpoul]], she nearly shoved the stranger aside. Convinced he was only buying time, she fumbled with the brace herself and nearly obstructed the airway. The outlaw's sharp tongue did not help. [[Berin Garibaldi|Berin]] intervened: he vouched for the stranger's skill, accepted the man's oath of parole, and made clear that without him, Pilpoul would already be dead. [[Hildegarde]] relented — keeping her hand on her mace — and slipped her lucky were-rabbit's foot into [[Pilpoul Ivri|Pilpoul]]'s pocket. His hand reached in slowly to grasp it.
 
 When [[Berin Garibaldi|Berin]] presented the prisoner to the company, [[Danderich Flisshausten|Danderich]] demanded summary execution and [[Christina Asper|Asper]] made no effort to hide her irritation. [[Hoffman Jannitzer|Hoffman]] stepped in to insist the man be brought before courts in [[Wolfenburg]]. Berin argued that the outlaw's medical skill and knowledge of local bandits made him invaluable; Hoffman backed him. The prisoner would travel as a ward of Berin's honour.
 
@@ -60,7 +60,7 @@ The road south brought them to a **mountain pass choke point** [[Ganav|Hawkeye]]
 - The outlaw's sharp remarks ("if wit were a coin, she would still be begging") worsened the confrontation
 - [[Berin Garibaldi|Berin]] intervened: vouched for the outlaw's skill, accepted the man's **oath of parole**, insisted without him Pilpoul would already be dead
 - [[Hildegarde]] relented — kept her hand on her mace, eyes fixed on the stranger
-- Slipped her **lucky [[were-rabbit's foot]]** into [[Pilpoul Ivri|Pilpoul]]'s pocket; his hand reached in slowly to grasp it
+- Slipped her **lucky were-rabbit's foot** into [[Pilpoul Ivri|Pilpoul]]'s pocket; his hand reached in slowly to grasp it
 
 ### The Prisoner Question — Danderich Demands Execution
 - [[Berin Garibaldi|Berin]] presented the prisoner to the full company

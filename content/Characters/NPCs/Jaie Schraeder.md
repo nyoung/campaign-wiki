@@ -31,7 +31,7 @@ In [[Session 32 - A Tooth For a Tooth|Session 32]] the party examined his body d
 - His townhouse burned the next day, killing servants Gerd Breytenbach and Louisa May
 - His body was found the day after that, stabbed and robbed, staged as a bandit killing, near the [[Forest Inn (Brein Kloff)|Forest Inn]] toward Kislev
 - Directly linked to [[Professor Udo Stradovski]] via a hidden copy of his disease research, found at the townhouse
-- Appointed to his post by Professor Melancthon, who retired abruptly to Altdorf five years ago
+- Appointed to his post by [[Professor Melancthon]], who retired abruptly to Altdorf five years ago
 - **Autopsy ([[Session 32 - A Tooth For a Tooth|Session 32]]):** killed by a single expert sword thrust through the heart, almost no defensive wounds; killed before the fire was set, not by it
 
 ## Open Questions

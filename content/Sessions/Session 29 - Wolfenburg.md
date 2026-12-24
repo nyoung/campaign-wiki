@@ -53,7 +53,7 @@ The day's real payoff came at the **[[Temple of Shallya (Wolfenburg)|Temple of S
 
 ### Splitting Up
 - The party reunites with **[[Christina Asper]]** and **[[Lucas Pollack]]** inside the walls; hears the town crier announce a **Dr. Hubertus von Bora** seeking secretarial guards at the House of Magdalena Amman
-- [[Pollack]] guides the party through the temple district to the **Temple of Verena**, where **[[Pilpoul Ivri]]** is left for care
+- [[Lucas Pollack|Pollack]] guides the party through the temple district to the **Temple of Verena**, where **[[Pilpoul Ivri]]** is left for care
 - **[[Ganav]]** is turned over to the court's bailiff to await a preliminary hearing
 - A temple clerk confirms the party's next payday is the 18th in Altdorf, and that **[[Augustus Steiner]]'s trial has been delayed at least another month**
 - The clerk mentions rumors of disturbed corpses in the catacombs beneath the **Temple of the All Gods**, and directs the party to the Physicians Guild

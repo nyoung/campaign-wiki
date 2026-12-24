@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Gnome
 career: Merchant
 faction:
-location: "[[Ferlangen]] (transient — bound for [[Wolfenburg]])"
+location: "[[Wolfenburg]] (arrived Session 29)"
 status: alive
 disposition: friendly
 first_seen: "[[Session 21 - The Gnome and the Slayer]]"
@@ -35,7 +35,7 @@ Calm under threat; quick to read a room. Patted his hidden case with quiet satis
 **[[Session 21 - The Gnome and the Slayer|Session 21]]:** First seen on the opposite side of the street from [[Sam Bugman's Brewery]] in [[Ferlangen]], walking alongside the unmistakable silhouette of the dwarf slayer [[Mangold]]. A thief cut his purse and ran; [[Mangold]] gave chase without a word, leaving Gromril to be herded by waiting thugs into a dead-end alley. The party intervened — [[Hildegarde]] called for calm, [[Boris Dorchen|Boris]] drew his sling and dagger, [[Berin Garibaldi|Berin]] came in with the flat of his blade, and a singing [[Pilpoul Ivri|Pilpoul]] left one thug catatonic with confusion — and beat the ambushers down. When [[Mangold]] returned with the recovered purse, Gromril introduced himself, named the merchants behind the attack, and confirmed two names from [[Hildegarde]]'s brothel intelligence: **[[Klaus von Kolditz]]** and **[[Anton Kristov]]**. He then hired the party to escort his coach to [[Wolfenburg]] for **10 GC**, with rendezvous at dawn outside the south gate.
 
 ## Known Information
-- **Gnome merchant** — trades in promissory notes / debt claims, among other things
+- **Gnome merchant** — trades in [[Gromril's Promissory Notes|promissory notes]] / debt claims, among other things
 - Currently in [[Ferlangen]] **collecting debts**, which made him a target
 - Bodyguard: **[[Mangold]]** (dwarf slayer)
 - Driver: **[[Lefty Longshanks|Lefty]]** (halfling)

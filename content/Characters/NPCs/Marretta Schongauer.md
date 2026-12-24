@@ -43,7 +43,7 @@ Cool, transactional, brisk. Pressed coins into Boris's hand and emphasised speed
 ## Session 22 — Intel at the Fist of Amber
 On the evening of **5 Jahrdrung**, [[Boris Dorchen|Boris]] and [[Berin Garibaldi|Berin]] rode to meet her at the [[Fist of Amber]]. She expressed quiet satisfaction that the two Oeslander refugees had been safely delivered south. When the conversation turned to the Howling Ones, she glanced around the room before leaning in and revealing that the cult includes **werewolves who use transformation as a weapon**. She confirmed that **[[Klaus von Kolditz]]** is deeply involved in human trafficking — moving people in and out of [[Kislev]] — and has been systematically cutting off her trade contacts to strangle her business. She named **[[Elfrieda Teuschel]]** and **Fugger** as smaller rivals.
 
-She then drafted and stamped a **letter of endorsement** for the party to use at [[Karl Helpmann's Peddler Store]]. [[Boris Dorchen|Boris]] paid for dinner for all three.
+She then drafted and stamped a **letter of endorsement** for the party to use at [[Helpmann's General Goods|Karl Helpmann's Peddler Store]]. [[Boris Dorchen|Boris]] paid for dinner for all three.
 
 **Note:** Her trade (moving desperate people south for a fee) appears to be the same sympathetic serf-relocation pipeline as [[Karl Helpmann]]'s operation — quite different from [[Klaus von Kolditz]]'s trafficking network. The brothel worker who named her in [[Session 20 - Never Mention Prostitutes|Session 20]] may have grouped all unconventional people-movers together.
 

@@ -4,7 +4,7 @@ hub: "Regional & Roving"
 species: Human
 career: Knight (Ordo Sancti Inquisita)
 faction: "[[Ordo Sancti Inquisita]]"
-location: "[[Levudaldorf]], at the Count's manor (Session 45)"
+location: "[[The Sisters' Second Outpost]] on the road to [[Grenzburg]], with the party (Session 49)"
 status: alive
 disposition: hostile
 first_seen: "[[Session 01 - The Sewer Horror]]"
@@ -44,7 +44,7 @@ Formal, methodical, and proud of his noble lineage. Forceful about his authority
 
 ## Session 22 — The Street Confrontation
 - Stepped into [[Pilpoul Ivri|Pilpoul]] and [[Hildegarde]]'s path in the street; jabbed a finger into Pilpoul's chest
-- Accused the party of **responsibility for Heinz Benz's death** and for abandoning [[The Forest Inn]] undefended after the battle with [[Melmoth]]
+- Accused the party of **responsibility for Heinz Benz's death** and for abandoning [[Forest Inn|The Forest Inn]] undefended after the battle with [[Melmoth]]
 - Evidence: innkeeper [[Van Moll]]'s note and the inn's own registry bearing the party's signatures as last guests
 - [[Pilpoul Ivri|Pilpoul]]'s response ("did the ghouls personally name me?") and [[Hildegarde]]'s counter-argument (party purged Melmoth, surrendered his weapons to witch hunters, reported to [[Skjaldberg]]) were both refused
 - Declared they **would pay**, then stormed off toward the church with his companions

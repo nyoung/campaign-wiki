@@ -23,7 +23,7 @@ aliases: [Session 18]
 
 ## Summary
 
-At the [[Pewter Merchant]], the party pressed [[Christina Asper]] about the murder and learned she had witnessed the killing — the "noble" was stabbed by the raider leader **Gustavus** during an argument over a young woman the raiders had expected to be handed over. Berin offered to stand as the innkeeper [[Anton Petz]]'s champion in a judicial duel. The party walked to the nearby **Grunwald farm** and freed **Herga**, a Nordland farm girl the Grunwald family had been holding with the intent to sell her as a servant — her account confirmed the "noble" was actually a commoner imposter and that the raiders hailed from the **Heidling farm** roughly fifteen miles north. They took a written affidavit from Herga, returned to the inn to a tearful [[Anton Petz|Petz]] who waived their room cost, and the next morning travelled east with [[Christina Asper|Asper]] toward the [[Hemp Merchant]]. On the road they passed the coroner at last making for the [[Pewter Merchant]]. At the Hemp Merchant they found an inn compound overrun with **Imperialist Engineer Pioneer Corps** and **[[Landsturm]]** soldiers upgrading the road and bridges north to **[[Norden]]** — far more activity than a simple infrastructure project. The proprietor **Jan Smuts** confirmed [[Professor Udo Stradovski|Stradovski]]'s passage on the 16th Nachexen, confirmed [[Elfrieda Teuschel]]'s group passed through just two nights ago paying with freshly minted crowns, and — most damning — identified the birthmark on the Pewter Merchant corpse as belonging to his own **servant boy**, who had vanished three or four days ago with a merchant named **Masten Feltt**.
+At the [[Pewter Merchant]], the party pressed [[Christina Asper]] about the murder and learned she had witnessed the killing — the "noble" was stabbed by the raider leader **Gustavus** during an argument over a young woman the raiders had expected to be handed over. Berin offered to stand as the innkeeper [[Anton Petz]]'s champion in a judicial duel. The party walked to the nearby **Grunwald farm** and freed **Herga**, a Nordland farm girl the Grunwald family had been holding with the intent to sell her as a servant — her account confirmed the "noble" was actually a commoner imposter and that the raiders hailed from the **Heidling farm** roughly fifteen miles north. They took a written affidavit from Herga, returned to the inn to a tearful [[Anton Petz|Petz]] who waived their room cost, and the next morning travelled east with [[Christina Asper|Asper]] toward the [[Hemp Merchant]]. On the road they passed the coroner at last making for the [[Pewter Merchant]]. At the Hemp Merchant they found an inn compound overrun with **Imperialist Engineer Pioneer Corps** and **Landsturm** soldiers upgrading the road and bridges north to **[[Norden]]** — far more activity than a simple infrastructure project. The proprietor **Jan Smuts** confirmed [[Professor Udo Stradovski|Stradovski]]'s passage on the 16th Nachexen, confirmed [[Elfrieda Teuschel]]'s group passed through just two nights ago paying with freshly minted crowns, and — most damning — identified the birthmark on the Pewter Merchant corpse as belonging to his own **servant boy**, who had vanished three or four days ago with a merchant named **Masten Feltt**.
 
 ## Events
 
@@ -33,7 +33,7 @@ At the [[Pewter Merchant]], the party pressed [[Christina Asper]] about the murd
 - [[Berin Garibaldi|Berin]] compared Asper unfavourably to **[[Condradine]]**, noting that both seemed to spend far too little time doing good for others — Asper's jaw tightened, her eyes narrowed, but she said nothing
 - The desperate [[Anton Petz]] pleaded with the party to stay and help him make his case to the arriving coroner, fearing he would lose his inn
 - [[Berin Garibaldi|Berin]] suggested a **judicial duel** and offered to stand as Petz's champion — the innkeeper accepted with trembling gratitude, though the prospect of involving Asper still filled him with visible dread
-- [[Berin Garibaldi|Berin]] then confronted Asper directly — accused her of neglecting her duty, called her behaviour contemptible for a follower of [[Solkan]], and demanded she return the corrupt artefacts to be cleansed and destroyed at a proper settlement
+- [[Berin Garibaldi|Berin]] then confronted Asper directly — accused her of neglecting her duty, called her behaviour contemptible for a follower of Solkan, and demanded she return the corrupt artefacts to be cleansed and destroyed at a proper settlement
 - Asper dismissed every charge with icy calm — the murder was a **provincial matter** beneath her mission — but revealed what she had witnessed that night:
   - The raiders had expected the merchant to hand over **a young woman**
   - The merchant denied knowing them
@@ -75,7 +75,7 @@ At the [[Pewter Merchant]], the party pressed [[Christina Asper]] about the murd
 
 - By evening the coast road met a well-kept track running north into the forest
 - At the junction stood the **[[Hemp Merchant]]** inn — sign: a coil of rope over an anchor
-- The compound was **swarming with Imperialist Engineer Pioneer Corps soldiers and [[Landsturm]] militia**, with supply wagons rumbling in and out of the northern track even as dusk settled
+- The compound was **swarming with Imperialist Engineer Pioneer Corps soldiers and Landsturm militia**, with supply wagons rumbling in and out of the northern track even as dusk settled
 - [[Christina Asper]] dismounted, handed her reins to a visibly terrified stable boy, and walked away without a backward glance
 - [[Berin Garibaldi|Berin]] stayed behind to help the overwhelmed boy improvise space for the party's **seven horses and wagon**, chatting him up in the process — confirming **[[Professor Udo Stradovski|Stradovski]] had stayed at the inn on the 16th Nachexen**, during a local founding celebration, travelling alone with the same brown horse bearing a white blaze
 
@@ -94,7 +94,7 @@ At the [[Pewter Merchant]], the party pressed [[Christina Asper]] about the murd
   - The officers were aware of Asper and unconcerned
 - Scale indicators:
   - Artisans and engineers called up from across the Empire under **direct Imperial orders**
-  - [[Landsturm]] insignia mean a year of lost taxes per man — enormously expensive
+  - Landsturm insignia mean a year of lost taxes per man — enormously expensive
   - This is something far larger than a simple road improvement
 
 ### Jan Smuts — Stradovski, Elfrieda, and the Servant Boy

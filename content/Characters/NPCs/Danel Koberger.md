@@ -21,7 +21,7 @@ Guild clerk. Felt passed over for promotion in favor of Schraeder, though he ack
 
 ## Relationships
 - Colleague of the late [[Jaie Schraeder]]
-- Reported to Professor Melancthon (former guildmaster, retired to Altdorf)
+- Reported to [[Professor Melancthon]] (former guildmaster, retired to Altdorf)
 
 ## History with the Party
 Interviewed by the party in [[Session 31 - Surgical Theater|Session 31]], after they had Hildegarde healed and Ganav's embedded arrowhead surgically removed at the Guild. Provided the full timeline of Schraeder's disappearance and death: the letter from Schraeder's supposedly dead father, the townhouse fire, and the discovery of Schraeder's body near the Forest Inn toward Kislev. Hildegarde read him as truthful and not withholding information. Directed the party to the Shallyan Orphanage for the eastern-gate disease pattern.

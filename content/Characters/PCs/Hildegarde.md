@@ -115,6 +115,22 @@ Hildegarde has lived on the streets of Middenheim all her life. She knows no oth
 - Session 25: Scanned the trail for traps and pitfalls during the second ambush; kept the wounded [[Ganav|Hawkeye]] in front of her where she could watch him; took custody of the captured outlaw under a not-quite-steady crossbow
 - Session 26: Stood the final watch with [[Hoffman Jannitzer]] and, refusing to merely endure the harassment, **fired one of the bandits' own arrows back into the howling dark** purely to make a point (and found it rather fun); rode out with Berin to parlay with [[Astrid Hofhaimer]]; favoured a convincing forgery to buy the caravan time
 
+## Sessions 27–40
+- **[[Session 27 - Fight!|Session 27]]:** Behind the decoy satchel of worthless papers with [[Ganav]]. Was given [[Boris Dorchen|Boris]]'s horse Buttercup. [[Pilpoul Ivri|Pilpoul]] reloaded her crossbow with ink-dipped bolts
+- **[[Session 28 - A Knight to Dismember|Session 28]]:** Took a **fang from the fallen werewolf**, which convinced [[Dassel]] that the road was clear. Sang and danced with Ganav for a discounted room
+- **[[Session 29 - Wolfenburg|Session 29]]:** Scared off a mob of street children by lowering her mask and screaming, and became **"the Banshee of the Northern Gate"**
+- **[[Session 30 - Hanging Judge|Session 30]]:** Shadowed [[Christina Asper|Asper]] by night to the [[Witch Hunters Guild]]. **Ganav proposed to her in court**; she punched him in the jaw once he was free and set her terms: at least five children
+- **[[Session 31 - Surgical Theater|Session 31]]:** Healed at the [[Physicians' Guild (Wolfenburg)|Physicians' Guild]]
+- **[[Session 32 - A Tooth For a Tooth|Session 32]]:** **Cornered by [[Astrid Hofhaimer]]** in human form, who took back the fang, pressed it into her own jaw, and told her she was *"on my list to kill... but not today"*
+- **[[Session 33 - Plot Twist|Session 33]]:** Recognised the twisted Shallya from [[Professor Udo Stradovski|Stradovski]]'s private office. Her question about missing bodies broke [[Azmus Beham]]'s composure. Repaid [[Hoffman Jannitzer]] four crowns
+- **[[Session 34 - I Believe You Dropped Your Hat|Session 34]]:** Followed [[Deke Kudgel Brand|"Kudgel" Brand]] under a hay cart in borrowed robes and handed him back his hat. Broke the news of Gerd's death to [[Madame Reitenbach]]
+- **[[Session 35 - The Heist of the Heist|Session 35]]:** Took down the wanted poster for [[Pilpoul Ivri|Pilpoul]]. Played cards badly on purpose with [[Fiedler]] at [[The Pig and Tack]] and charmed [[Anselm Rathsky]] into talking
+- **[[Session 36 - Most Discreet Ambush Ever|Session 36]]:** Wore [[Melmoth's Mask]] to tail [[Elfrieda Teuschel|Teuschel]] and was spotted at once. Leapt a flight of stairs, broke a headlock by throwing her steel-capped hat, boarded the moving barge and swung her mace at Teuschel
+- **[[Session 37 - Especially the Hugs|Session 37]]:** **Negotiated Teuschel's surrender while pinned in [[Ansgar Knochenbrecher|Ansgar]]'s bear hug**, and told him she would remember *"especially the hugs."* Argued the party's case before [[Captain Crais]]
+- **[[Session 38 - A Sacrifice I Am Willing to Make|Session 38]]:** A spirit's hand passed through her shoulder and cost her a Wound. Found the linen-wrapped bodies and read the tracks around them. **Screamed in the elder ghoul's ear** to stun it, then burst its last eye with her mace
+- **[[Session 39 - Vacate It for a Week, or Vacate It Permanently|Session 39]]:** **Killed the elder ghoul** with a coup de grace *(her player was away; another player ran her)*. Took a dead Lurker's cloak as a disguise
+- **[[Session 40 - A Wonderfully Thought-Out, Half-Baked Plan|Session 40]]:** Won [[Hilde Muntz]]'s trust with Asper's handkerchief and learned from [[Marla Hengist|Marla]] that [[Gerd Breytenbach|Gerd]] was hidden in the temple. Told only Boris. Landed a critical on a Steel Fist thug's head at the bridge
+
 ## [[Session 41 - Too Warm for Me|Session 41]]
 - **Took a Dark Deal** (her first) on a re-roll while trying to circle behind the man holding [[Marla Hengist|Marla]], and **gained a Corruption point**; the roll failed anyway
 - **Learned from [[Hilde Muntz]]** a sequence of **thief hand-signs** for [[Nina Trielffen|Nina]]; pulled Hilde aside in the catacombs and got the story of [[Gerd Breytenbach|Gerd]]'s burned household
@@ -127,6 +143,10 @@ Hildegarde has lived on the streets of Middenheim all her life. She knows no oth
 ## [[Session 43 - A Mighty Gift|Session 43]]
 - **Healed.** Her old neck wound mended in the miracle of [[Shallya's Tears]]
 - Gave [[Nina Trielffen|Nina]] Hilde Muntz's hand-sign; **led the interview of [[Gerd Breytenbach|Gerd]]** (Charm 56); asked Gammer about the Medical Union; showed Gerd the portrait of [[Professor Udo Stradovski|Stradovski]]; gave her confiscated dagger to [[Marla Hengist|Marla]]
+
+## [[Session 44 - Not Today, Unfortunately|Session 44]]
+- Went into the [[Shallyan Orphanage]] as **"Berilder"**, an entertainer hoping to adopt with Ganav. Came across so badly in the interview that the doctors **refused them**
+- Saw no scabs or stitching on the children. Left in crocodile tears hoping to snoop, but [[Josef Skarn]] was waiting at the door
 
 ## [[Session 45 - This Is a Twofer|Session 45]]
 - Defended [[Bella Sardi]] against Berin's interrogation ("you were a lot more magnanimous with Ganav")
